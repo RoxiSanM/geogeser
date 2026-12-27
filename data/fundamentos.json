@@ -1,0 +1,109 @@
+{
+ "title": "Fundamentos",
+ "sections": [
+  {"id":"metodo","title":"El método en 5 pasos","emoji":"🧭","intro":"Antes de adivinar, mira siempre en este orden. Cada paso descarta medio mundo.",
+   "items":[
+    {"k":"1. Lado de la carretera","v":"¿Los coches van por la izquierda o por la derecha? Izquierda = Reino Unido, Irlanda, Malta, Chipre, Japón, Tailandia, Malasia, Indonesia, India, Sri Lanka, Australia, Nueva Zelanda, Sudáfrica, Kenia, Uganda, Tanzania, Botsuana, Namibia, Lesoto, Esuatini, Hong Kong, Macao, Singapur, Bangladés, Nepal, Bután, Pakistán, Bermudas, Islas Vírgenes de EE.UU., Malvinas, Pitcairn y las islas británicas pequeñas."},
+    {"k":"2. Idioma y alfabeto","v":"Un cartel te dice el idioma; el idioma te dice el país o la región. Aprende a reconocer alfabetos de un vistazo (ver página de alfabetos)."},
+    {"k":"3. Paisaje y clima","v":"Tropical, desierto, taiga, mediterráneo, alpino... Combinado con el lado de la carretera, suele dejar 2 o 3 países."},
+    {"k":"4. Infraestructura","v":"Líneas de la carretera, bolardos, postes, señales, matrículas. Son los 'metas' clásicos y los más fiables."},
+    {"k":"5. Coche y cámara","v":"La generación de la cámara y el coche de Google (barras, antena, pick-up) confirman el país y a veces la zona."}
+   ]},
+  {"id":"camaras","title":"Generaciones de cámara","emoji":"📷","intro":"Google ha usado varias cámaras. La calidad de imagen te dice cuándo y, a veces, dónde se grabó.",
+   "items":[
+    {"k":"Gen 1 (2007-2008)","v":"Imagen muy borrosa y de baja resolución, colores lavados. Solo en zonas de EE.UU., Australia, Japón, Francia e Italia antiguas."},
+    {"k":"Gen 2 (2008-2011)","v":"Calidad media, colores algo apagados, a veces halo en el cielo. Mucha cobertura antigua en Europa, Brasil, México, Sudáfrica, Australia, Japón."},
+    {"k":"Gen 3 (2011-2017)","v":"Buena calidad; el cielo puede tener un ligero borrón. Se ven a veces barras del techo del coche. La más común en todo el mundo."},
+    {"k":"Gen 4 (2017-hoy)","v":"Imagen nítida y colores muy vivos, horizonte muy limpio. Si se ve el coche, suele ser con un sombreado o antena concreta por país."},
+    {"k":"Trekker y a pie","v":"Cobertura de mochila: senderos, islas, bases antárticas. Suele notarse el paso lento y la altura baja."}
+   ]},
+  {"id":"coche","title":"El coche de Google: pistas por país","emoji":"🚗","intro":"Mira hacia abajo. Lo que se ve del coche cambia según el país.",
+   "items":[
+    {"k":"Pick-up (caja visible)","v":"Kenia, Uganda, Ghana (barras negras), Nigeria (escolta), Senegal, Botsuana. Mongolia a veces con coche visible."},
+    {"k":"Antena corta","v":"Rusia y muchas zonas de Gen 4 de Europa del Este, Kazajistán."},
+    {"k":"Snorkel (tubo negro)","v":"Kenia y Uganda en Gen 4."},
+    {"k":"Coche blanco con rack","v":"Zonas de Japón (Gen 3) y de EE.UU."},
+    {"k":"Sin coche visible","v":"Casi toda Europa occidental, Japón Gen 4, Corea, Australia, Nueva Zelanda, Brasil."},
+    {"k":"Barco o moto","v":"Cobertura fluvial en Brasil y Amazonas; cobertura en moto en algunas islas."}
+   ]},
+  {"id":"lineas","title":"Líneas de la carretera","emoji":"🛣️","intro":"El color de la línea central y de las líneas de borde es uno de los metas más rápidos.",
+   "items":[
+    {"k":"Centro amarillo + bordes blancos","v":"América (EE.UU., Canadá, México, Centroamérica, Colombia, Perú, Chile, Argentina, Brasil), Corea del Sur, Tailandia, Filipinas, Noruega (parcial), Finlandia no (blanco)."},
+    {"k":"Centro blanco + bordes blancos","v":"Casi toda Europa, Japón (mezcla), Australia, Nueva Zelanda, Rusia, Turquía, Indonesia, Malasia."},
+    {"k":"Bordes amarillos","v":"Sudáfrica, Esuatini, Botsuana, Namibia (África austral), Irlanda (discontinuos), Israel, Chipre."},
+    {"k":"Línea amarilla discontinua junto a la blanca","v":"Nueva Zelanda (prohibido adelantar)."},
+    {"k":"Marcas amarillas en aparcamientos y bordillos","v":"Suiza, Liechtenstein."},
+    {"k":"Sin líneas","v":"Mucho del este de Europa rural, África, Asia rural; no descarta nada por sí solo."}
+   ]},
+  {"id":"bolardos","title":"Bolardos (hitos de borde)","emoji":"🪧","intro":"Los postes pequeños del borde de la carretera son casi un DNI del país.",
+   "items":[
+    {"k":"Blanco con reflectante rojo","v":"Francia (banda roja), Países Bajos (rojo/blanco), Dinamarca (fino con franja roja), Australia (rojo y blanco), Uruguay."},
+    {"k":"Blanco con cabeza negra","v":"Italia, Grecia, Alemania y Austria (reflectante rectangular), Turquía, Nueva Zelanda, Estonia."},
+    {"k":"Blanco con cabeza roja","v":"Hungría (banda roja ancha), Polonia (banda roja + reflectante naranja, sección plana)."},
+    {"k":"Blanco con naranja","v":"Chequia y Eslovaquia (naranja/negro), Polonia."},
+    {"k":"Amarillo","v":"Islandia (alto), Suecia (naranja-amarillo, de plástico)."},
+    {"k":"Negro con blanco","v":"Noruega."},
+    {"k":"Amarillo con reflectante blanco (España)","v":"España tiene bolardos blancos con reflectante amarillo en una cara; Portugal parecidos."}
+   ]},
+  {"id":"senales","title":"Colores de señales de dirección","emoji":"🪧","intro":"El fondo de la señal que indica una ciudad cambia según el país.",
+   "items":[
+    {"k":"Verde","v":"EE.UU., Canadá, Australia, Sudáfrica, Japón, Corea, Tailandia, Malasia (autopistas), Polonia, Hungría, Italia (autopistas), Suecia (autopistas), Chequia/Eslovaquia/Croacia/Eslovenia (autopistas), Brasil, Argentina."},
+    {"k":"Azul","v":"Italia (carreteras normales), Países Bajos, Suecia, Finlandia, Austria, Rumanía, Ucrania, Rusia, Lituania, Letonia, Turquía, Grecia (locales), Portugal/España/Francia (autopistas)."},
+    {"k":"Amarillo","v":"Alemania, Luxemburgo, Noruega, Chequia, Eslovaquia, Croacia, Eslovenia (locales), Serbia, Montenegro, Macedonia del Norte."},
+    {"k":"Blanco","v":"Francia, Bélgica, España (locales), Reino Unido (locales), Dinamarca (texto rojo), Estonia, Islandia, Suiza (locales)."}
+   ]},
+  {"id":"stop","title":"La señal de STOP","emoji":"🛑","intro":"Casi siempre es un octógono rojo, pero el texto cambia.",
+   "items":[
+    {"k":"STOP","v":"Europa, Norteamérica, Australia y la mayoría del mundo (aunque no hablen inglés)."},
+    {"k":"ALTO","v":"México, Guatemala, Costa Rica, Panamá (Centroamérica)."},
+    {"k":"PARE","v":"Sudamérica hispana (Argentina, Chile, Perú, Colombia, Ecuador, Bolivia, Uruguay), República Dominicana, Puerto Rico, Brasil (PARE también en portugués)."},
+    {"k":"ARRÊT","v":"Quebec (Canadá)."},
+    {"k":"Triángulo invertido 止まれ","v":"Japón, única señal de stop triangular."},
+    {"k":"Octógono con alfabeto local","v":"Tailandia, Corea (정지), países árabes (قف), Israel (mano abierta sin texto)."}
+   ]},
+  {"id":"alfabetos","title":"Alfabetos de un vistazo","emoji":"🔤","intro":"No hace falta leerlos: basta con reconocer su forma.",
+   "items":[
+    {"k":"Cirílico","v":"Rusia (ы, э, ё), Ucrania (і, ї, є), Bielorrusia (ў), Bulgaria (ъ frecuente + franja UE), Serbia (ђ ћ љ њ), Macedonia (ѓ ќ ѕ), Mongolia (ө ү), Kazajistán (қ ғ ң ұ), Kirguistán (ң ө ү)."},
+    {"k":"Griego","v":"Grecia (derecha) y Chipre (izquierda). Letras Σ Δ Λ Ω Θ."},
+    {"k":"Árabe","v":"Jordania, EAU, Catar, Omán, Irak, Egipto, Túnez (con francés), Líbano (con francés). Letras unidas con puntos."},
+    {"k":"Hebreo","v":"Israel: letras cuadradas separadas, sin puntos, se lee de derecha a izquierda."},
+    {"k":"Tailandés / Lao","v":"Curvas con pequeños círculos al inicio de los trazos; Lao es más redondeado. Tailandia (izquierda), Laos (derecha)."},
+    {"k":"Jemer","v":"Camboya: letras altas con muchos picos y 'dientes'."},
+    {"k":"Devanagari","v":"India (hindi, marathi) y Nepal: línea horizontal continua encima de las palabras."},
+    {"k":"Bengalí","v":"Bangladés y Bengala: parecido al devanagari pero más curvado y triangular."},
+    {"k":"Tamil / Cingalés","v":"Alfabetos redondos del sur de India y Sri Lanka; el cingalés es el más 'rizado'."},
+    {"k":"Chino","v":"Caracteres cuadrados; simplificado = China; tradicional = Taiwán, Hong Kong, Macao."},
+    {"k":"Japonés","v":"Mezcla de kanji (chinos) con hiragana (curvo: の, は) y katakana (anguloso: カ, タ)."},
+    {"k":"Coreano","v":"Hangul: bloques con círculos y líneas rectas (한, 국)."},
+    {"k":"Vietnamita","v":"Latino con dos acentos apilados (ế, ộ) y đ."},
+    {"k":"Turco","v":"Latino con ı sin punto, ğ, ş."},
+    {"k":"Latino con 'cosas raras'","v":"ñ España; ã õ ç Portugal/Brasil; ø å Noruega/Dinamarca; ä ö å Suecia/Finlandia; ð þ Islandia; õ Estonia; ā ē ī Letonia; ė ų Lituania; ł ż ą ę Polonia; ř ů Chequia; ľ ô Eslovaquia; ő ű Hungría; ș ț Rumanía; ë ç Albania; ħ ż Malta; ß Alemania."}
+   ]},
+  {"id":"matriculas","title":"Matrículas: colores que lo dicen todo","emoji":"🚙","intro":"Aunque estén borrosas, el color de la matrícula se ve.",
+   "items":[
+    {"k":"Amarilla delante y detrás","v":"Países Bajos, Luxemburgo, Israel, Colombia (con ciudad escrita), Tanzania, Laos."},
+    {"k":"Blanca delante, amarilla detrás","v":"Reino Unido, Chipre, Hong Kong, Kenia, Uganda, Jersey, Gibraltar (a veces)."},
+    {"k":"Negra con texto blanco","v":"Malasia, Indonesia (antiguas), Singapur, Argentina (antiguas), Liechtenstein, Túnez, Macao."},
+    {"k":"Texto rojo","v":"Bélgica."},
+    {"k":"Franja azul UE a la izquierda","v":"Todos los países de la UE (y Reino Unido antiguas). Sin franja = Suiza, Noruega (bandera), Andorra, San Marino, Mónaco, Islandia (bandera)."},
+    {"k":"Franja azul Mercosur arriba","v":"Brasil, Argentina, Uruguay (nuevas)."},
+    {"k":"Bordes rojos","v":"Austria (arriba y abajo), Dinamarca (borde fino alrededor)."},
+    {"k":"Roja","v":"Nepal, Bután (privados)."},
+    {"k":"Azul claro","v":"Egipto (privados); China (azul fuerte)."},
+    {"k":"Por estado o provincia","v":"EE.UU., Canadá, Australia, México, India (código de estado), Alemania (código de ciudad), Francia (nº de departamento), Turquía (nº de provincia), Rusia (nº de región)."}
+   ]},
+  {"id":"dominios","title":"Dominios y prefijos: por qué importan","emoji":"🌐","intro":"Los carteles de tiendas y camiones llevan webs y teléfonos. Es la pista más 'gratis' que existe.",
+   "items":[
+    {"k":"Dominio web (.es, .fr, .jp)","v":"Es el código ISO del país. Trampas: Reino Unido usa .uk (.co.uk), Australia .com.au, Brasil .com.br, Argentina .com.ar, Nueva Zelanda .co.nz, Sudáfrica .co.za, Japón .co.jp, Colombia .com.co, EE.UU. casi siempre .com."},
+    {"k":"Prefijo telefónico","v":"+1 Norteamérica y Caribe; +7 Rusia/Kazajistán; +20-+27 África; +30-+49 Europa; +51-+58 Sudamérica; +60-+66 Sudeste Asiático; +81 Japón; +82 Corea; +86 China; +90 Turquía; +91 India; +971 EAU."},
+    {"k":"Formato de teléfono","v":"España 9 dígitos (6xx/9xx), Francia 10 dígitos empezando por 0 (06...), Reino Unido 07..., Alemania 0xxx muy largos, EE.UU. (xxx) xxx-xxxx, Brasil (xx) 9xxxx-xxxx."}
+   ]},
+  {"id":"recursos","title":"Recursos para seguir estudiando","emoji":"📚","intro":"Esta guía es un resumen. Para profundizar, con imágenes de cada pista:",
+   "items":[
+    {"k":"Plonk It","v":"plonkit.net/guide: la guía completa, país por país, con fotos de cada meta. Esta guía sigue su lista de países."},
+    {"k":"GeoHints","v":"geohints.com: comparativas visuales de bolardos, postes, matrículas y coches de todo el mundo."},
+    {"k":"Geotips","v":"geotips.net: pistas rápidas por país."},
+    {"k":"Mapas de práctica","v":"'A Community World', 'An Arbitrary Rural World', 'A Diverse World' en GeoGuessr para practicar con ubicaciones reales."}
+   ]}
+ ]
+}

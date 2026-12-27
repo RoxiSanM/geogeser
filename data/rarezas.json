@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Tanzania",
+  "flag": "🇹🇿",
+  "continent": "africa",
+  "tld": ".tz",
+  "phone": "+255",
+  "drive": "Izquierda",
+  "coverage": "Cobertura limitada (Gen 3): carreteras principales, Dar es Salaam, Arusha, Zanzíbar.",
+  "plonkit": "https://www.plonkit.net/tanzania"
+ },
+ {
+  "name": "Reunión",
+  "flag": "🇷🇪",
+  "continent": "africa",
+  "tld": ".re",
+  "phone": "+262",
+  "drive": "Derecha",
+  "coverage": "Gen 3 y 4; buena cobertura.",
+  "plonkit": "https://www.plonkit.net/reunion"
+ },
+ {
+  "name": "Malí",
+  "flag": "🇲🇱",
+  "continent": "africa",
+  "tld": ".ml",
+  "phone": "+223",
+  "drive": "Derecha",
+  "coverage": "Cobertura muy escasa (Gen 3): zonas de Bamako y alguna carretera.",
+  "plonkit": "https://www.plonkit.net/mali"
+ },
+ {
+  "name": "Egipto",
+  "flag": "🇪🇬",
+  "continent": "africa",
+  "tld": ".eg",
+  "phone": "+20",
+  "drive": "Derecha",
+  "coverage": "Gen 3 y 4; cobertura limitada (El Cairo, Alejandría, zonas turísticas).",
+  "plonkit": "https://www.plonkit.net/egypt"
+ },
+ {
+  "name": "Antártida",
+  "flag": "🇦🇶",
+  "continent": "antartida",
+  "tld": ".aq",
+  "phone": "—",
+  "drive": "—",
+  "coverage": "Cobertura a pie o en vehículos especiales en algunas bases (Scott, McMurdo, Half Moon Island) y zonas de pingüinos.",
+  "plonkit": "https://www.plonkit.net/antarctica"
+ },
+ {
+  "name": "Pakistán",
+  "flag": "🇵🇰",
+  "continent": "asia",
+  "tld": ".pk",
+  "phone": "+92",
+  "drive": "Izquierda",
+  "coverage": "Cobertura oficial muy escasa (algunas zonas concretas, Gen 3).",
+  "plonkit": "https://www.plonkit.net/pakistan"
+ },
+ {
+  "name": "Irak",
+  "flag": "🇮🇶",
+  "continent": "asia",
+  "tld": ".iq",
+  "phone": "+964",
+  "drive": "Derecha",
+  "coverage": "Cobertura oficial muy escasa (principalmente Kurdistán iraquí: Erbil, Suleimaniya).",
+  "plonkit": "https://www.plonkit.net/iraq"
+ },
+ {
+  "name": "Territorio Británico del Océano Índico",
+  "flag": "🇮🇴",
+  "continent": "asia",
+  "tld": ".io",
+  "phone": "+246",
+  "drive": "Derecha",
+  "coverage": "Solo Diego García (base militar), cobertura mínima.",
+  "plonkit": "https://www.plonkit.net/british-indian-ocean-territory"
+ },
+ {
+  "name": "Svalbard",
+  "flag": "🇸🇯",
+  "continent": "europa",
+  "tld": ".sj (se usa .no)",
+  "phone": "+47",
+  "drive": "Derecha",
+  "coverage": "Gen 3 solo en Longyearbyen y alrededores.",
+  "plonkit": "https://www.plonkit.net/svalbard"
+ },
+ {
+  "name": "Bielorrusia",
+  "flag": "🇧🇾",
+  "continent": "europa",
+  "tld": ".by",
+  "phone": "+375",
+  "drive": "Derecha",
+  "coverage": "Gen 3 muy limitada (solo algunas ciudades y carreteras).",
+  "plonkit": "https://www.plonkit.net/belarus"
+ },
+ {
+  "name": "San Pedro y Miquelón",
+  "flag": "🇵🇲",
+  "continent": "norteamerica",
+  "tld": ".pm",
+  "phone": "+508",
+  "drive": "Derecha",
+  "coverage": "Gen 3; muy pequeño.",
+  "plonkit": "https://www.plonkit.net/saint-pierre-and-miquelon"
+ },
+ {
+  "name": "Martinica",
+  "flag": "🇲🇶",
+  "continent": "norteamerica",
+  "tld": ".mq",
+  "phone": "+596",
+  "drive": "Derecha",
+  "coverage": "Gen 3 y 4.",
+  "plonkit": "https://www.plonkit.net/martinique"
+ },
+ {
+  "name": "Islas menores de EE.UU.",
+  "flag": "🇺🇲",
+  "continent": "norteamerica",
+  "tld": ".um (sin uso)",
+  "phone": "+1",
+  "drive": "Derecha",
+  "coverage": "Cobertura mínima (Midway, Wake, Johnston): atolones con instalaciones militares.",
+  "plonkit": "https://www.plonkit.net/us-minor-outlying-islands"
+ },
+ {
+  "name": "Vanuatu",
+  "flag": "🇻🇺",
+  "continent": "oceania",
+  "tld": ".vu",
+  "phone": "+678",
+  "drive": "Derecha",
+  "coverage": "Gen 3; cobertura en Efate y alguna isla.",
+  "plonkit": "https://www.plonkit.net/vanuatu"
+ },
+ {
+  "name": "Islas Cocos (Keeling)",
+  "flag": "🇨🇨",
+  "continent": "oceania",
+  "tld": ".cc",
+  "phone": "+61",
+  "drive": "Izquierda",
+  "coverage": "Gen 3; West Island y Home Island.",
+  "plonkit": "https://www.plonkit.net/cocos-islands"
+ },
+ {
+  "name": "Islas Pitcairn",
+  "flag": "🇵🇳",
+  "continent": "oceania",
+  "tld": ".pn",
+  "phone": "+64",
+  "drive": "Izquierda",
+  "coverage": "Cobertura mínima a pie/quad en Adamstown.",
+  "plonkit": "https://www.plonkit.net/pitcairn-islands"
+ },
+ {
+  "name": "Islas Malvinas (Falkland)",
+  "flag": "🇫🇰",
+  "continent": "sudamerica",
+  "tld": ".fk",
+  "phone": "+500",
+  "drive": "Izquierda",
+  "coverage": "Gen 3; Stanley y pistas de grava.",
+  "plonkit": "https://www.plonkit.net/falkland-islands"
+ },
+ {
+  "name": "Georgia del Sur y Sandwich del Sur",
+  "flag": "🇬🇸",
+  "continent": "antartida",
+  "tld": ".gs",
+  "phone": "+500",
+  "drive": "—",
+  "coverage": "Cobertura a pie en Grytviken y King Edward Point.",
+  "plonkit": "https://www.plonkit.net/south-georgia-sandwich-islands"
+ }
+]

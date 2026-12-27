@@ -1,0 +1,1123 @@
+[
+ {
+  "id": "jp",
+  "name": "Japón",
+  "name_en": "Japan",
+  "flag": "🇯🇵",
+  "continent": "asia",
+  "region": "Asia Oriental",
+  "capital": "Tokio",
+  "tld": ".jp",
+  "phone": "+81",
+  "drive": "Izquierda",
+  "languages": [
+   "Japonés"
+  ],
+  "currency": "Yen (JPY)",
+  "script": "Kanji, hiragana y katakana",
+  "plates": "Blancas (o amarillas en coches pequeños 'kei') con kanji de la prefectura, número y hiragana.",
+  "coverage": "Gen 2, 3 y 4 por todo el país, también en pueblos diminutos; a veces coche con barra visible.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Líneas blancas y amarillas; calles estrechas sin acera con una línea blanca al lado. Muchísimos espejos convexos en cruces."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con cables por todas partes, con pegatinas y placas amarillas/negras de aviso."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de dirección verdes con japonés e inglés; señal de stop triangular roja invertida (止まれ). Carteles 'いらっしゃいませ' en tiendas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas bajas con tejado de tejas grises o chapa, máquinas expendedoras, combinis (7-Eleven, Lawson, FamilyMart)."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas boscosas, arrozales en los valles, costa con tetrápodos de hormigón."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Hokkaido",
+    "text": "Norte: muy llano, granjas grandes, flechas colgantes que marcan el borde de la carretera (para la nieve), poca densidad."
+   },
+   {
+    "name": "Honshu (Tokio, Osaka, Kioto)",
+    "text": "Centro: ciudades enormes, arrozales y montañas."
+   },
+   {
+    "name": "Kyushu y Shikoku",
+    "text": "Sur: más cálido, volcanes, palmeras, cultivos en terrazas."
+   },
+   {
+    "name": "Okinawa",
+    "text": "Islas subtropicales, casas de hormigón con tejado rojo, agua turquesa, bases de EE.UU."
+   }
+  ],
+  "tips": [
+   "Kanji + conducir por la izquierda + espejos en cada curva = Japón.",
+   "Señal de stop triangular invertida roja: solo Japón.",
+   "Flechas colgantes rojas/blancas apuntando a la carretera = Hokkaido."
+  ],
+  "plonkit": "https://www.plonkit.net/japan"
+ },
+ {
+  "id": "kr",
+  "name": "Corea del Sur",
+  "name_en": "South Korea",
+  "flag": "🇰🇷",
+  "continent": "asia",
+  "region": "Asia Oriental",
+  "capital": "Seúl",
+  "tld": ".kr",
+  "phone": "+82",
+  "drive": "Derecha",
+  "languages": [
+   "Coreano"
+  ],
+  "currency": "Won (KRW)",
+  "script": "Hangul",
+  "plates": "Blancas con números y un carácter hangul (12가 3456); taxis y comerciales amarillas.",
+  "coverage": "Gen 3 y 4; cobertura bastante completa salvo zonas militares.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Hangul: círculos y líneas (한국, 서울). Muy distinto a chino y japonés."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas y amarillas (doble amarilla central). Señales de dirección verdes con coreano e inglés."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón grises con muchos cables, parecidos a Japón."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Bloques de apartamentos altísimos numerados, iglesias con cruces rojas iluminadas, invernaderos de plástico en el campo."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas por todas partes, arrozales, ginseng bajo toldos negros."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Seúl y Gyeonggi",
+    "text": "Megaciudad, rascacielos, río Han."
+   },
+   {
+    "name": "Jeolla y Chungcheong (oeste)",
+    "text": "Agrícola, llano, costa con marismas."
+   },
+   {
+    "name": "Gyeongsang (sureste)",
+    "text": "Busan, Daegu, industria."
+   },
+   {
+    "name": "Jeju",
+    "text": "Isla volcánica con muros de piedra negra, mandarinas y estatuas 'dol hareubang'."
+   }
+  ],
+  "tips": [
+   "Hangul + cruces rojas en las iglesias = Corea del Sur.",
+   "Conduce por la derecha (a diferencia de Japón)."
+  ],
+  "plonkit": "https://www.plonkit.net/south-korea"
+ },
+ {
+  "id": "tw",
+  "name": "Taiwán",
+  "name_en": "Taiwan",
+  "flag": "🇹🇼",
+  "continent": "asia",
+  "region": "Asia Oriental",
+  "capital": "Taipéi",
+  "tld": ".tw",
+  "phone": "+886",
+  "drive": "Derecha",
+  "languages": [
+   "Chino mandarín"
+  ],
+  "currency": "Nuevo dólar taiwanés (TWD)",
+  "script": "Chino tradicional",
+  "plates": "Blancas con texto negro; formato ABC-1234.",
+  "coverage": "Gen 3 y 4; cobertura completa.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Chino tradicional (caracteres complejos, como 臺灣) con pinyin/inglés en señales."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas con líneas de borde y cajas de giro rojas/amarillas; miles de scooters. Señales de dirección verdes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de azulejo con rejas en ventanas, toldos metálicos, tejados de chapa, templos muy coloridos con dragones."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas verdes muy altas en el centro, llanura occidental con arrozales y palmeras de betel."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Taipéi)",
+    "text": "Densa, lluviosa, montañas cerca."
+   },
+   {
+    "name": "Oeste",
+    "text": "Llanura agrícola y ciudades industriales (Taichung, Tainan, Kaohsiung)."
+   },
+   {
+    "name": "Este (Hualien, Taitung)",
+    "text": "Costa espectacular, acantilados, poca gente."
+   }
+  ],
+  "tips": [
+   "Chino tradicional + scooters a mansalva + conducir por la derecha = Taiwán.",
+   "Hong Kong y Macao usan chino tradicional pero conducen por la izquierda."
+  ],
+  "plonkit": "https://www.plonkit.net/taiwan"
+ },
+ {
+  "id": "hk",
+  "name": "Hong Kong",
+  "name_en": "Hong Kong",
+  "flag": "🇭🇰",
+  "continent": "asia",
+  "region": "Asia Oriental",
+  "capital": "Hong Kong",
+  "tld": ".hk",
+  "phone": "+852",
+  "drive": "Izquierda",
+  "languages": [
+   "Cantonés",
+   "Inglés"
+  ],
+  "currency": "Dólar de Hong Kong (HKD)",
+  "script": "Chino tradicional y latino",
+  "plates": "Delante blanca y detrás amarilla (estilo británico); formato AB 1234.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA; marcas viales británicas, taxis rojos, autobuses de dos pisos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Rascacielos residenciales enormes y muy densos, montañas verdes detrás."
+   },
+   {
+    "k": "Idioma",
+    "v": "Chino tradicional + inglés en todas las señales."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Isla de Hong Kong y Kowloon",
+    "text": "Densidad extrema, neones, tranvías de dos pisos."
+   },
+   {
+    "name": "Nuevos Territorios e islas",
+    "text": "Pueblos, senderos, playas, Lantau."
+   }
+  ],
+  "tips": [
+   "Chino tradicional + conducir por la izquierda + taxis rojos = Hong Kong."
+  ],
+  "plonkit": "https://www.plonkit.net/hong-kong"
+ },
+ {
+  "id": "mo",
+  "name": "Macao",
+  "name_en": "Macau",
+  "flag": "🇲🇴",
+  "continent": "asia",
+  "region": "Asia Oriental",
+  "capital": "Macao",
+  "tld": ".mo",
+  "phone": "+853",
+  "drive": "Izquierda",
+  "languages": [
+   "Cantonés",
+   "Portugués"
+  ],
+  "currency": "Pataca (MOP)",
+  "script": "Chino tradicional y latino",
+  "plates": "Negras con texto blanco (MA-12-34).",
+  "coverage": "Gen 3; muy pequeño.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Carteles en chino y PORTUGUÉS ('Rua', 'Avenida') con calles de azulejos portugueses."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Casinos gigantes, calzada portuguesa, iglesias católicas."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; muy denso."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Península de Macao",
+    "text": "Casco histórico portugués."
+   },
+   {
+    "name": "Taipa y Cotai",
+    "text": "Casinos y hoteles enormes."
+   }
+  ],
+  "tips": [
+   "Chino + portugués = Macao, sin duda."
+  ],
+  "plonkit": "https://www.plonkit.net/macau"
+ },
+ {
+  "id": "cn",
+  "name": "China",
+  "name_en": "China",
+  "flag": "🇨🇳",
+  "continent": "asia",
+  "region": "Asia Oriental",
+  "capital": "Pekín",
+  "tld": ".cn",
+  "phone": "+86",
+  "drive": "Derecha",
+  "languages": [
+   "Chino mandarín"
+  ],
+  "currency": "Yuan (CNY)",
+  "script": "Chino simplificado",
+  "plates": "Azules con texto blanco (carácter de provincia + letra + 5 caracteres); verdes en eléctricos.",
+  "coverage": "Cobertura oficial muy escasa: algunas carreteras y zonas concretas (Gen 3), más fotos esféricas no oficiales.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Chino simplificado (caracteres más simples que Taiwán/HK)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la derecha; señales azules/verdes con chino y pinyin."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Muy variado; en la cobertura oficial dominan paisajes rurales y montañas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Cobertura oficial",
+    "text": "Pocas zonas: comprueba en el mapa de Plonkit dónde hay Street View real."
+   }
+  ],
+  "tips": [
+   "Chino simplificado + matrícula azul = China continental."
+  ],
+  "plonkit": "https://www.plonkit.net/china"
+ },
+ {
+  "id": "mn",
+  "name": "Mongolia",
+  "name_en": "Mongolia",
+  "flag": "🇲🇳",
+  "continent": "asia",
+  "region": "Asia Oriental",
+  "capital": "Ulán Bator",
+  "tld": ".mn",
+  "phone": "+976",
+  "drive": "Derecha",
+  "languages": [
+   "Mongol"
+  ],
+  "currency": "Tugrik (MNT)",
+  "script": "Cirílico mongol",
+  "plates": "Blancas con cirílico y números (1234 УБА).",
+  "coverage": "Gen 3 principalmente, con algo de Gen 4; muchas pistas de tierra; coche a veces visible.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Cirílico con letras Ө y Ү (únicas del mongol)."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Estepa infinita sin árboles ni vallas, yurtas (ger), caballos, montañas peladas; sin carreteras asfaltadas en gran parte."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Ulán Bator con bloques soviéticos y barrios de yurtas con vallas de madera."
+   },
+   {
+    "k": "Carretera",
+    "v": "Pistas múltiples paralelas en la estepa; asfalto solo en rutas principales."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Ulán Bator",
+    "text": "Capital con casi la mitad de la población."
+   },
+   {
+    "name": "Estepa y Gobi",
+    "text": "Desierto al sur, estepa al centro, montañas Altái al oeste."
+   }
+  ],
+  "tips": [
+   "Cirílico con Ө y Ү + estepa vacía = Mongolia."
+  ],
+  "plonkit": "https://www.plonkit.net/mongolia"
+ },
+ {
+  "id": "th",
+  "name": "Tailandia",
+  "name_en": "Thailand",
+  "flag": "🇹🇭",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Bangkok",
+  "tld": ".th",
+  "phone": "+66",
+  "drive": "Izquierda",
+  "languages": [
+   "Tailandés"
+  ],
+  "currency": "Baht (THB)",
+  "script": "Tailandés",
+  "plates": "Blancas con texto negro; letras tailandesas + números y la provincia debajo.",
+  "coverage": "Gen 3 y 4 con cobertura enorme; a veces se ve el coche o el 'Gen 4 con marco'.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Alfabeto tailandés (curvas con círculos pequeños, sin espacios entre palabras)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Líneas amarillas centrales y blancas de borde; señales de dirección verdes (o azules) con tailandés e inglés."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón cuadrados con cables; en la parte baja a menudo con pintura."
+   },
+   {
+    "k": "Señales",
+    "v": "Hitos kilométricos blancos con la parte superior negra; postes de borde con reflectantes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera sobre pilotes, templos dorados, casas-tienda, retratos del rey."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Arrozales, palmeras, montañas en el norte, costa e islas en el sur."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Chiang Mai)",
+    "text": "Montañas, bosques, templos; etnias montañesas."
+   },
+   {
+    "name": "Isan (noreste)",
+    "text": "Llano, seco, arrozales pobres, cerca de Laos (lao en carteles)."
+   },
+   {
+    "name": "Centro y Bangkok",
+    "text": "Llanura fluvial, canales, megaciudad."
+   },
+   {
+    "name": "Sur",
+    "text": "Plantaciones de caucho y palma, islas, mezquitas en el extremo sur."
+   }
+  ],
+  "tips": [
+   "Alfabeto tailandés + conducir por la izquierda = Tailandia (Laos usa un alfabeto parecido pero conduce por la derecha).",
+   "Hitos kilométricos con cabeza negra = Tailandia."
+  ],
+  "plonkit": "https://www.plonkit.net/thailand"
+ },
+ {
+  "id": "la",
+  "name": "Laos",
+  "name_en": "Laos",
+  "flag": "🇱🇦",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Vientián",
+  "tld": ".la",
+  "phone": "+856",
+  "drive": "Derecha",
+  "languages": [
+   "Lao"
+  ],
+  "currency": "Kip (LAK)",
+  "script": "Lao",
+  "plates": "AMARILLAS con texto negro (privados); azules (gobierno).",
+  "coverage": "Gen 3 y 4; cobertura limitada a ciudades y carreteras principales.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Alfabeto lao: parecido al tailandés pero más redondeado y simple."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la DERECHA (diferencia clave con Tailandia). Muchas pistas de tierra roja."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera sobre pilotes, templos, banderas de la hoz y el martillo junto a la nacional."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas boscosas, karst, Mekong, arrozales."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Vientián y Mekong",
+    "text": "Capital pequeña, llano, Tailandia enfrente."
+   },
+   {
+    "name": "Norte (Luang Prabang)",
+    "text": "Montaña, templos, niebla."
+   },
+   {
+    "name": "Sur (Pakse)",
+    "text": "Meseta de Bolaven, café, cascadas."
+   }
+  ],
+  "tips": [
+   "Matrícula amarilla + alfabeto tipo tailandés + conducir por la derecha = Laos."
+  ],
+  "plonkit": "https://www.plonkit.net/laos"
+ },
+ {
+  "id": "kh",
+  "name": "Camboya",
+  "name_en": "Cambodia",
+  "flag": "🇰🇭",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Nom Pen",
+  "tld": ".kh",
+  "phone": "+855",
+  "drive": "Derecha",
+  "languages": [
+   "Jemer"
+  ],
+  "currency": "Riel (KHR) y dólar",
+  "script": "Jemer",
+  "plates": "Blancas con texto azul y provincia en jemer arriba (ej. 1A-1234).",
+  "coverage": "Gen 3 y 4; cobertura por casi todo el país.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Alfabeto jemer: letras altas, angulosas y con muchos 'picos'."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la derecha; carreteras rectas de tierra roja o asfalto, muchas motos y tuk-tuks."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera sobre pilotes altos, carteles azules y blancos del Partido Popular (CPP) con 3 personas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Llano, arrozales, palmeras de azúcar (altas y despeinadas), Tonlé Sap."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Nom Pen y centro",
+    "text": "Capital con tráfico caótico, Mekong."
+   },
+   {
+    "name": "Siem Reap",
+    "text": "Angkor, turismo."
+   },
+   {
+    "name": "Costa (Sihanoukville, Kampot)",
+    "text": "Casinos chinos, pimienta, playas."
+   },
+   {
+    "name": "Noreste",
+    "text": "Más montañoso, plantaciones de caucho."
+   }
+  ],
+  "tips": [
+   "Carteles azules del partido con tres caras + alfabeto jemer = Camboya.",
+   "Palmeras de azúcar altas y escuálidas = Camboya."
+  ],
+  "plonkit": "https://www.plonkit.net/cambodia"
+ },
+ {
+  "id": "vn",
+  "name": "Vietnam",
+  "name_en": "Vietnam",
+  "flag": "🇻🇳",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Hanói",
+  "tld": ".vn",
+  "phone": "+84",
+  "drive": "Derecha",
+  "languages": [
+   "Vietnamita"
+  ],
+  "currency": "Dong (VND)",
+  "script": "Latino con diacríticos",
+  "plates": "Blancas con texto negro; número de provincia + letra (ej. 29A-123.45); motos pequeñas.",
+  "coverage": "Gen 4 reciente (2023-2024), cobertura amplia; en ocasiones con coche visible.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Alfabeto latino con muchísimos diacríticos apilados (ế, ộ, ữ, đ): inconfundible."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la derecha; mares de motos; líneas blancas y amarillas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas-tubo muy estrechas y altas, pintadas de colores, con balcones; banderas rojas con estrella amarilla y de la hoz y el martillo."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Arrozales, karst (Ha Long, Ninh Binh), delta del Mekong, montañas al norte."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Hanói, Sapa)",
+    "text": "Más frío, terrazas de arroz, karst."
+   },
+   {
+    "name": "Centro (Hue, Da Nang)",
+    "text": "Costa, dunas, Hoi An."
+   },
+   {
+    "name": "Sur (Ho Chi Minh, delta)",
+    "text": "Calor, canales, frutales."
+   }
+  ],
+  "tips": [
+   "Letras latinas con dos tildes encima = Vietnam, siempre.",
+   "Casas estrechas de 4 pisos y 3 metros de ancho = Vietnam."
+  ],
+  "plonkit": "https://www.plonkit.net/vietnam"
+ },
+ {
+  "id": "my",
+  "name": "Malasia",
+  "name_en": "Malaysia",
+  "flag": "🇲🇾",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Kuala Lumpur",
+  "tld": ".my",
+  "phone": "+60",
+  "drive": "Izquierda",
+  "languages": [
+   "Malayo",
+   "Inglés",
+   "Chino",
+   "Tamil"
+  ],
+  "currency": "Ringgit (MYR)",
+  "script": "Latino (y jawi, chino, tamil)",
+  "plates": "NEGRAS con texto blanco; formato ABC 1234 (letra inicial = estado).",
+  "coverage": "Gen 3 y 4; cobertura amplia en la península y Borneo.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Malayo en alfabeto latino ('Jalan' = calle, 'Kampung', 'Taman'); carteles también en chino y tamil."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Líneas blancas con líneas de borde; señales de dirección azules (locales) y verdes (autopistas); hitos kilométricos blancos con cabeza negra."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón; bastante limpieza."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas-tienda de 2 plantas, mezquitas, casas de madera sobre pilotes; zonas residenciales con casas adosadas iguales."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Palma aceitera en hileras interminables, selva, lluvia."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Península oeste",
+    "text": "KL, Penang, Johor: urbano e industrial."
+   },
+   {
+    "name": "Península este",
+    "text": "Más rural, musulmán, playas."
+   },
+   {
+    "name": "Borneo (Sabah, Sarawak)",
+    "text": "Selva, ríos, palma, menos densidad."
+   }
+  ],
+  "tips": [
+   "Matrícula negra + 'Jalan' + conducir por la izquierda = Malasia.",
+   "Indonesia también dice 'Jalan' y conduce por la izquierda, pero sus matrículas también son negras... fíjate: Indonesia tiene mucho más caos, mezquitas distintas y motos; Malasia es más ordenada."
+  ],
+  "plonkit": "https://www.plonkit.net/malaysia"
+ },
+ {
+  "id": "sg",
+  "name": "Singapur",
+  "name_en": "Singapore",
+  "flag": "🇸🇬",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Singapur",
+  "tld": ".sg",
+  "phone": "+65",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Malayo",
+   "Chino",
+   "Tamil"
+  ],
+  "currency": "Dólar de Singapur (SGD)",
+  "script": "Latino, chino, tamil",
+  "plates": "Negras con texto blanco (SBA 1234 A) o blancas delante/amarillas detrás.",
+  "coverage": "Gen 3 y 4; ciudad-estado completa.",
+  "clues": [
+   {
+    "k": "Arquitectura",
+    "v": "Bloques de vivienda pública (HDB) enormes y limpios, pasarelas cubiertas, árboles de lluvia perfectamente podados."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; carreteras impecables; señales de dirección verdes y blancas."
+   },
+   {
+    "k": "Idioma",
+    "v": "Inglés como principal con chino, malayo y tamil."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Centro",
+    "text": "Marina Bay, rascacielos."
+   },
+   {
+    "name": "Heartlands",
+    "text": "Bloques HDB con números enormes pintados."
+   }
+  ],
+  "tips": [
+   "Pasarelas cubiertas + bloques limpísimos + inglés = Singapur."
+  ],
+  "plonkit": "https://www.plonkit.net/singapore"
+ },
+ {
+  "id": "id",
+  "name": "Indonesia",
+  "name_en": "Indonesia",
+  "flag": "🇮🇩",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Yakarta",
+  "tld": ".id",
+  "phone": "+62",
+  "drive": "Izquierda",
+  "languages": [
+   "Indonesio"
+  ],
+  "currency": "Rupia (IDR)",
+  "script": "Latino",
+  "plates": "NEGRAS con texto blanco (ahora blancas con texto negro en las nuevas); formato B 1234 ABC (letra inicial = región).",
+  "coverage": "Gen 3 y 4; cobertura enorme en Java, Sumatra, Bali, Sulawesi, etc.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Indonesio: 'Jalan' (Jl.), 'Desa', 'Kabupaten', mucha k, ng, y palabras como 'dilarang'."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Calles estrechas de asfalto o hormigón, muchísimas motos; carriles en bordes sin acera."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con tejado de teja roja/naranja, warungs (puestos), mezquitas con cúpula, portales de pueblo ('gapura') pintados de rojo y blanco."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con cables; muchos con banderas rojiblancas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Arrozales en terrazas, volcanes, selva, palma aceitera en Sumatra/Kalimantan."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Java",
+    "text": "Densísima, volcanes, arrozales, Yakarta."
+   },
+   {
+    "name": "Bali",
+    "text": "Templos hindúes, ofrendas, estatuas, turismo."
+   },
+   {
+    "name": "Sumatra",
+    "text": "Palma, selva, menos densa."
+   },
+   {
+    "name": "Sulawesi y oriente",
+    "text": "Más pobre, iglesias cristianas en algunas zonas, casas de madera."
+   }
+  ],
+  "tips": [
+   "'Jl.' + motos + mezquitas + tejas naranja = Indonesia.",
+   "Pintura roja y blanca en bordillos y portales = Indonesia (colores de la bandera)."
+  ],
+  "plonkit": "https://www.plonkit.net/indonesia"
+ },
+ {
+  "id": "ph",
+  "name": "Filipinas",
+  "name_en": "Philippines",
+  "flag": "🇵🇭",
+  "continent": "asia",
+  "region": "Sudeste Asiático",
+  "capital": "Manila",
+  "tld": ".ph",
+  "phone": "+63",
+  "drive": "Derecha",
+  "languages": [
+   "Filipino",
+   "Inglés"
+  ],
+  "currency": "Peso filipino (PHP)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro o verde; formato ABC 1234.",
+  "coverage": "Gen 3 y 4; cobertura amplia en muchas islas.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la DERECHA (único del sudeste asiático continental cercano junto con Vietnam/Laos/Camboya). Líneas amarillas y blancas; triciclos y jeepneys."
+   },
+   {
+    "k": "Idioma",
+    "v": "Inglés y tagalo mezclados; 'Barangay', 'Brgy.', 'Sari-sari store'."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de bloques de hormigón sin pintar con tejado de chapa, tiendas sari-sari, iglesias católicas, cancha de baloncesto en cada barrio."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Tropical: cocoteros, arrozales, montañas, islas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Luzón",
+    "text": "Manila, terrazas de arroz al norte, volcanes."
+   },
+   {
+    "name": "Visayas",
+    "text": "Cebú, Bohol; islas y playas."
+   },
+   {
+    "name": "Mindanao",
+    "text": "Sur, mezquitas en el oeste, plátanos y piña."
+   }
+  ],
+  "tips": [
+   "Canchas de baloncesto + jeepneys + inglés = Filipinas.",
+   "Tropical y conduce por la derecha: Filipinas (Indonesia/Malasia conducen por la izquierda)."
+  ],
+  "plonkit": "https://www.plonkit.net/philippines"
+ },
+ {
+  "id": "in",
+  "name": "India",
+  "name_en": "India",
+  "flag": "🇮🇳",
+  "continent": "asia",
+  "region": "Asia del Sur",
+  "capital": "Nueva Delhi",
+  "tld": ".in",
+  "phone": "+91",
+  "drive": "Izquierda",
+  "languages": [
+   "Hindi",
+   "Inglés",
+   "y 20 oficiales más"
+  ],
+  "currency": "Rupia india (INR)",
+  "script": "Devanagari, tamil, bengalí, etc.",
+  "plates": "Blancas con texto negro (privados) o amarillas (comerciales); formato MH 12 AB 1234 (estado + distrito).",
+  "coverage": "Gen 4 (2022-2024) en gran parte del país; coche a veces visible.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Hindi (devanagari, con línea arriba), más alfabetos regionales (tamil, telugu, kannada, bengalí, gujarati) e inglés."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Caos de tuk-tuks, vacas, camiones decorados; hitos kilométricos amarillos y blancos/verdes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de hormigón con pintura desgastada, carteles comerciales por todas partes, templos, mezquitas; anuncios pintados en paredes."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Muy variado: llanura del Ganges, desierto de Rajastán, Himalaya, costa tropical de Kerala."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Delhi, Uttar Pradesh)",
+    "text": "Hindi, llano, polución, mucha población."
+   },
+   {
+    "name": "Sur (Tamil Nadu, Kerala, Karnataka)",
+    "text": "Alfabetos dravídicos redondos, cocoteros, más verde."
+   },
+   {
+    "name": "Oeste (Rajastán, Gujarat)",
+    "text": "Seco, desierto, turbantes de colores."
+   },
+   {
+    "name": "Este y noreste",
+    "text": "Bengalí, té de Assam, montañas."
+   }
+  ],
+  "tips": [
+   "Mira la matrícula: las dos primeras letras son el estado (MH Maharashtra, TN Tamil Nadu, KA Karnataka, DL Delhi).",
+   "Alfabeto tamil (muy redondo) = Tamil Nadu o Sri Lanka."
+  ],
+  "plonkit": "https://www.plonkit.net/india"
+ },
+ {
+  "id": "lk",
+  "name": "Sri Lanka",
+  "name_en": "Sri Lanka",
+  "flag": "🇱🇰",
+  "continent": "asia",
+  "region": "Asia del Sur",
+  "capital": "Sri Jayawardenapura Kotte",
+  "tld": ".lk",
+  "phone": "+94",
+  "drive": "Izquierda",
+  "languages": [
+   "Cingalés",
+   "Tamil",
+   "Inglés"
+  ],
+  "currency": "Rupia de Sri Lanka (LKR)",
+  "script": "Cingalés y tamil",
+  "plates": "Blancas (privados) o amarillas (comerciales) con texto negro; formato WP CAB-1234.",
+  "coverage": "Gen 3 y 4; cobertura por toda la isla.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Cingalés: alfabeto muy redondo y 'rizado' (ශ්‍රී ලංකා). Tamil en el norte y este."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA; tuk-tuks por todas partes; líneas blancas y amarillas; señales trilingües."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Tropical, cocoteros, arrozales, plantaciones de té en el centro montañoso."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con tejado de teja, estupas budistas blancas, estatuas de Buda en cruces."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Costa oeste y sur",
+    "text": "Colombo, Galle, turismo, playas."
+   },
+   {
+    "name": "Tierras altas (Kandy, Nuwara Eliya)",
+    "text": "Té, niebla, frío."
+   },
+   {
+    "name": "Norte y este (Jaffna, Trincomalee)",
+    "text": "Tamil, más seco, templos hindúes."
+   }
+  ],
+  "tips": [
+   "Alfabeto rizado + tuk-tuks + izquierda = Sri Lanka.",
+   "Estatuas de Buda en cruces y lugares públicos."
+  ],
+  "plonkit": "https://www.plonkit.net/sri-lanka"
+ },
+ {
+  "id": "bd",
+  "name": "Bangladés",
+  "name_en": "Bangladesh",
+  "flag": "🇧🇩",
+  "continent": "asia",
+  "region": "Asia del Sur",
+  "capital": "Daca",
+  "tld": ".bd",
+  "phone": "+880",
+  "drive": "Izquierda",
+  "languages": [
+   "Bengalí"
+  ],
+  "currency": "Taka (BDT)",
+  "script": "Bengalí",
+  "plates": "Verdes o blancas con texto bengalí.",
+  "coverage": "Gen 3 principalmente; cobertura limitada a ciudades y carreteras principales.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Bengalí: alfabeto con línea superior parecido al devanagari pero más curvo (বাংলা)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; rickshaws de pedales de colores; carreteras elevadas sobre arrozales."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Delta totalmente plano, ríos enormes, arrozales verdes, yute; muy densamente poblado."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de ladrillo rojo y hormigón, chimeneas de ladrilleras, tejados de chapa."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Daca",
+    "text": "Megaciudad caótica."
+   },
+   {
+    "name": "Sur (Sundarbans, Khulna)",
+    "text": "Manglares, canales."
+   },
+   {
+    "name": "Chittagong y sureste",
+    "text": "Colinas, puerto, campos de refugiados."
+   }
+  ],
+  "tips": [
+   "Bengalí + rickshaws de pedales + llano y verde = Bangladés (Bengala Occidental en India se parece, pero mira matrículas y carteles en inglés/hindi)."
+  ],
+  "plonkit": "https://www.plonkit.net/bangladesh"
+ },
+ {
+  "id": "np",
+  "name": "Nepal",
+  "name_en": "Nepal",
+  "flag": "🇳🇵",
+  "continent": "asia",
+  "region": "Asia del Sur",
+  "capital": "Katmandú",
+  "tld": ".np",
+  "phone": "+977",
+  "drive": "Izquierda",
+  "languages": [
+   "Nepalí"
+  ],
+  "currency": "Rupia nepalí (NPR)",
+  "script": "Devanagari",
+  "plates": "Rojas (privados) o negras (comerciales) con texto blanco en devanagari.",
+  "coverage": "Gen 3 y 4; cobertura limitada (Katmandú, Pokhara y algunas carreteras).",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Devanagari (como hindi) pero con matrículas rojas y bandera no rectangular."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas enormes, terrazas de cultivo, banderas de oración, ladrillo rojo."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; carreteras de montaña polvorientas, camiones Tata decorados."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Katmandú",
+    "text": "Valle denso, templos, polvo."
+   },
+   {
+    "name": "Pokhara y colinas",
+    "text": "Lagos, Annapurna."
+   },
+   {
+    "name": "Terai (sur)",
+    "text": "Llanura como India."
+   }
+  ],
+  "tips": [
+   "Matrícula roja + devanagari + Himalaya = Nepal."
+  ],
+  "plonkit": "https://www.plonkit.net/nepal"
+ },
+ {
+  "id": "bt",
+  "name": "Bután",
+  "name_en": "Bhutan",
+  "flag": "🇧🇹",
+  "continent": "asia",
+  "region": "Asia del Sur",
+  "capital": "Timbu",
+  "tld": ".bt",
+  "phone": "+975",
+  "drive": "Izquierda",
+  "languages": [
+   "Dzongkha"
+  ],
+  "currency": "Ngultrum (BTN)",
+  "script": "Tibetano",
+  "plates": "Rojas (privados) con texto blanco 'BP' o 'BT' + números.",
+  "coverage": "Gen 3 y 4; cobertura muy limitada en las carreteras principales.",
+  "clues": [
+   {
+    "k": "Arquitectura",
+    "v": "Todas las casas con el mismo estilo tradicional (ventanas de madera pintadas, tejados con hueco) por ley; dzongs; pinturas de falos en paredes."
+   },
+   {
+    "k": "Idioma",
+    "v": "Alfabeto tibetano (dzongkha) e inglés."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas boscosas muy verdes, banderas de oración, monasterios."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Oeste (Timbu, Paro)",
+    "text": "Capital y aeropuerto."
+   },
+   {
+    "name": "Centro y este",
+    "text": "Carretera lateral, pueblos aislados."
+   }
+  ],
+  "tips": [
+   "Arquitectura tradicional uniforme + alfabeto tibetano = Bután."
+  ],
+  "plonkit": "https://www.plonkit.net/bhutan"
+ }
+]

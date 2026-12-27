@@ -1,0 +1,2201 @@
+[
+ {
+  "id": "es",
+  "name": "España",
+  "name_en": "Spain",
+  "flag": "🇪🇸",
+  "continent": "europa",
+  "region": "Europa del Sur",
+  "capital": "Madrid",
+  "tld": ".es",
+  "phone": "+34",
+  "drive": "Derecha",
+  "languages": [
+   "Español",
+   "Catalán",
+   "Gallego",
+   "Euskera"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ñ, ¿ ¡)",
+  "plates": "Blancas, franja azul UE a la izquierda. Formato 1234 BBB (4 números + 3 consonantes).",
+  "coverage": "Gen 3 y Gen 4 en todo el país. Coche normalmente invisible; algo de Gen 2 antigua en zonas rurales.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas en bordes y centro. Mucho arcén. Señales de dirección blancas con texto negro y fondos azules en autovías."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante amarillo o blanco en la cara frontal; bordes de carretera marcados con hitos kilométricos blancos."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con huecos cuadrados ('postes huecos') muy típicos, también de madera. Tendido eléctrico de aspecto 'desordenado'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Olivares, viñedos, dehesa y mesetas secas en el centro y sur; verde y montañoso en el norte. Casas blancas en Andalucía."
+   },
+   {
+    "k": "Idioma",
+    "v": "Carteles en español con ñ. Catalán en Cataluña/Baleares/Valencia (ç, l·l), gallego en Galicia (x, ñ), euskera en País Vasco (tx, tz, k)."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de ceda el paso con borde rojo y texto 'CEDA EL PASO'. Carteles de calle en placas de azulejo o metal."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte verde",
+    "text": "Galicia, Asturias, Cantabria y País Vasco: verde intenso, lluvia, montaña, hórreos y casas con galerías."
+   },
+   {
+    "name": "Cataluña y Valencia",
+    "text": "Cartelería bilingüe en catalán/valenciano; costa mediterránea, naranjos en Valencia, pinos y riscos en Cataluña."
+   },
+   {
+    "name": "Andalucía",
+    "text": "Pueblos blancos, olivares interminables (Jaén), calor y luz intensa. Acento visible en topónimos árabes (Al-, Guad-)."
+   },
+   {
+    "name": "Meseta central",
+    "text": "Castilla: llano, seco, campos de cereal y girasol; pueblos de piedra con tejas rojas."
+   },
+   {
+    "name": "Islas",
+    "text": "Canarias: volcánico, matrículas normales pero carteles con 'TF' o 'GC'. Baleares: catalán, muros de piedra seca y costa."
+   }
+  ],
+  "tips": [
+   "Si ves un poste de hormigón con agujeros cuadrados, piensa en España (o Portugal).",
+   "Señales de salida de autovía blancas con flecha, no verdes como en Italia.",
+   "Carteles con la ñ te lo confirman al instante."
+  ],
+  "plonkit": "https://www.plonkit.net/spain"
+ },
+ {
+  "id": "pt",
+  "name": "Portugal",
+  "name_en": "Portugal",
+  "flag": "🇵🇹",
+  "continent": "europa",
+  "region": "Europa del Sur",
+  "capital": "Lisboa",
+  "tld": ".pt",
+  "phone": "+351",
+  "drive": "Derecha",
+  "languages": [
+   "Portugués"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ã, õ, ç)",
+  "plates": "Blancas con franja azul UE a la izquierda y, en las antiguas, franja amarilla a la derecha con el año. Formato AA-00-AA.",
+  "coverage": "Gen 3 y Gen 4. Coche normalmente no visible.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas. Muchas carreteras estrechas con muros de piedra. Señales de dirección blancas; autopistas con fondo azul."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón muy parecidos a los españoles, a menudo con hueco cuadrado. Muchas farolas antiguas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Alcornoques y eucaliptos, viñedos en el Duero, azulejos en fachadas, calzada de piedra (calçada portuguesa) en aceras."
+   },
+   {
+    "k": "Idioma",
+    "v": "Portugués: terminaciones en -ão, -ção, 'rua', 'praça'. Fíjate en las tildes ~ sobre a y o."
+   },
+   {
+    "k": "Señales",
+    "v": "Hitos kilométricos blancos con texto negro. Los nombres de calle suelen ir en placas de azulejo blanco y azul."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte",
+    "text": "Verde, montañoso, viñedos del Duero, casas de granito en Minho y Trás-os-Montes."
+   },
+   {
+    "name": "Centro y Lisboa",
+    "text": "Eucaliptos, pinares y colinas; Lisboa con tranvías y calles empinadas."
+   },
+   {
+    "name": "Alentejo",
+    "text": "Llano, seco, alcornoques dispersos y casas blancas con franja amarilla o azul."
+   },
+   {
+    "name": "Algarve",
+    "text": "Costa sur, chimeneas decorativas, turismo, naranjos y almendros."
+   },
+   {
+    "name": "Azores",
+    "text": "Islas volcánicas verdísimas, hortensias azules en los bordes de las carreteras, vacas, niebla y cráteres con lagos."
+   },
+   {
+    "name": "Madeira",
+    "text": "Isla muy abrupta: acantilados, terrazas de cultivo, plataneras, túneles y viaductos enormes."
+   }
+  ],
+  "tips": [
+   "Si dudas entre España y Portugal: las aceras de piedra blanca y negra y los azulejos apuntan a Portugal.",
+   "Matrícula con franja amarilla a la derecha = Portugal (coches antiguos)."
+  ],
+  "plonkit": "https://www.plonkit.net/portugal",
+  "extra_slugs": [
+   "azores",
+   "madeira"
+  ]
+ },
+ {
+  "id": "fr",
+  "name": "Francia",
+  "name_en": "France",
+  "flag": "🇫🇷",
+  "continent": "europa",
+  "region": "Europa Occidental",
+  "capital": "París",
+  "tld": ".fr",
+  "phone": "+33",
+  "drive": "Derecha",
+  "languages": [
+   "Francés"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (é, è, ç)",
+  "plates": "Blancas con franja azul UE a la izquierda y franja azul a la derecha con el número de departamento. Formato AA-123-AA.",
+  "coverage": "Gen 2, 3 y 4 por todo el país; cobertura inmensa.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; línea central discontinua. Hitos kilométricos con la parte superior pintada (amarillo = carretera departamental D, rojo = nacional N)."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con franja roja o reflectante rojo, mas pequeños que los de otros países."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de dirección blancas con borde negro; carteles de pueblo con borde rojo. Nombres de calle en placas azules con borde blanco (típico de París y muchas ciudades)."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón y de madera; a menudo doble poste en forma de 'A'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Muy variado: campos de cereal y colza, viñedos, bocage con setos en Normandía/Bretaña, Alpes y Pirineos, Provenza mediterránea."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Postigos (contraventanas) de madera en casi todas las casas, tejas rojas en el sur, pizarra en el norte."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte y Normandía",
+    "text": "Pizarra, ladrillo, setos, muy verde, cielo gris."
+   },
+   {
+    "name": "Bretaña",
+    "text": "Granito gris, carteles bilingües francés/bretón, costa rocosa."
+   },
+   {
+    "name": "Sur y Provenza",
+    "text": "Tejas rojas, cipreses, lavanda, olivos, luz fuerte."
+   },
+   {
+    "name": "Alsacia",
+    "text": "Casas con entramado de madera, nombres germánicos (-heim, -willer)."
+   },
+   {
+    "name": "Córcega",
+    "text": "Montaña, matorral mediterráneo, carteles con grafías corsas."
+   }
+  ],
+  "tips": [
+   "Mira el número de departamento en la matrícula: sirve para afinar la región (13 = Marsella, 33 = Burdeos, 75 = París, 69 = Lyon).",
+   "Hito blanco con la cabeza amarilla = carretera D (y el número te ayuda a localizar)."
+  ],
+  "plonkit": "https://www.plonkit.net/france"
+ },
+ {
+  "id": "mc",
+  "name": "Mónaco",
+  "name_en": "Monaco",
+  "flag": "🇲🇨",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Mónaco",
+  "tld": ".mc",
+  "phone": "+377",
+  "drive": "Derecha",
+  "languages": [
+   "Francés"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "Pequeñas, blancas con escudo rojo y blanco; sin franja UE.",
+  "coverage": "Gen 3 y 4; muy poca extensión.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Rascacielos pegados a la montaña, yates, túneles, todo muy limpio y lujoso."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de calle de estilo francés con el escudo del principado."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Monte-Carlo y La Condamine",
+    "text": "Casino, puerto y circuito de F1; casi todo el país es ciudad."
+   }
+  ],
+  "tips": [
+   "Si parece Niza pero con mucho más lujo y edificios altos en pendiente, es Mónaco."
+  ],
+  "plonkit": "https://www.plonkit.net/monaco"
+ },
+ {
+  "id": "ad",
+  "name": "Andorra",
+  "name_en": "Andorra",
+  "flag": "🇦🇩",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Andorra la Vella",
+  "tld": ".ad",
+  "phone": "+376",
+  "drive": "Derecha",
+  "languages": [
+   "Catalán"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "Blancas con escudo azul y amarillo a la izquierda, sin franja UE. Letras seguidas de 4 números.",
+  "coverage": "Gen 3 y Gen 4.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Valles pirenaicos estrechos, montañas altas, tiendas y gasolineras abundantes, edificios de piedra y pizarra."
+   },
+   {
+    "k": "Idioma",
+    "v": "Carteles en catalán ('Av.', 'carrer', 'Govern d'Andorra')."
+   },
+   {
+    "k": "Carretera",
+    "v": "Carreteras de montaña bien asfaltadas, quitamiedos, muros de piedra."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Andorra la Vella",
+    "text": "Capital comercial en el fondo del valle."
+   },
+   {
+    "name": "Parroquias altas",
+    "text": "Estaciones de esquí (Grandvalira, Pal-Arinsal) y pueblos de piedra."
+   }
+  ],
+  "tips": [
+   "Catalán + alta montaña + muchas tiendas de electrónica y tabaco = Andorra."
+  ],
+  "plonkit": "https://www.plonkit.net/andorra"
+ },
+ {
+  "id": "it",
+  "name": "Italia",
+  "name_en": "Italy",
+  "flag": "🇮🇹",
+  "continent": "europa",
+  "region": "Europa del Sur",
+  "capital": "Roma",
+  "tld": ".it",
+  "phone": "+39",
+  "drive": "Derecha",
+  "languages": [
+   "Italiano"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "Blancas con franja azul UE a la izquierda y franja azul a la derecha (año y provincia opcional). Formato AA 123 AA.",
+  "coverage": "Gen 2, 3 y 4. En zonas rurales hay bastante Gen 2 antigua.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules en carreteras normales y verdes en autopistas. Hitos de borde pequeños con reflectante."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con franja negra (delineadores) muy característicos."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón y madera, muchas veces en pares. Cables bastante desordenados en el sur."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Cipreses, olivos, viñedos, colinas de Toscana; Alpes al norte; sur seco y costero."
+   },
+   {
+    "k": "Idioma",
+    "v": "'Via', 'Piazza', 'Comune di'. Palabras acabadas en vocal."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Fachadas ocre, amarillas y rosas, persianas de madera, tejas rojas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Lombardía, Véneto, Piamonte)",
+    "text": "Llanura del Po, campos de maíz y arroz, niebla, pueblos industriales."
+   },
+   {
+    "name": "Alto Adigio/Tirol del Sur",
+    "text": "Carteles bilingües italiano/alemán, chalets alpinos."
+   },
+   {
+    "name": "Toscana y Umbría",
+    "text": "Colinas con cipreses, caminos de tierra blanca (strade bianche)."
+   },
+   {
+    "name": "Sur y Sicilia",
+    "text": "Más seco, chumberas, cítricos, casas sin terminar con hierros, cables colgantes."
+   },
+   {
+    "name": "Cerdeña",
+    "text": "Rocosa, matorral, muros de piedra; se parece a Córcega."
+   }
+  ],
+  "tips": [
+   "Señal de dirección azul en carretera secundaria = Italia (en Francia son blancas, en España blancas/azules para autovía).",
+   "Bolardo blanco con banda negra arriba: casi seguro Italia."
+  ],
+  "plonkit": "https://www.plonkit.net/italy"
+ },
+ {
+  "id": "sm",
+  "name": "San Marino",
+  "name_en": "San Marino",
+  "flag": "🇸🇲",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "San Marino",
+  "tld": ".sm",
+  "phone": "+378",
+  "drive": "Derecha",
+  "languages": [
+   "Italiano"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "Blancas con escudo azul a la izquierda; formato letra + números; sin franja UE.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Monte Titano con castillos sobre un peñasco; alrededor colinas de estilo romañolo."
+   },
+   {
+    "k": "Señales",
+    "v": "Iguales a Italia pero verás 'Repubblica di San Marino'."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Ciudad de San Marino",
+    "text": "Casco histórico en lo alto, torres medievales."
+   },
+   {
+    "name": "Serravalle y Borgo",
+    "text": "Zona baja, más moderna, con polígonos."
+   }
+  ],
+  "tips": [
+   "Si todo parece Italia pero ves escudos con tres torres o matrículas sin franja azul, es San Marino."
+  ],
+  "plonkit": "https://www.plonkit.net/san-marino"
+ },
+ {
+  "id": "mt",
+  "name": "Malta",
+  "name_en": "Malta",
+  "flag": "🇲🇹",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "La Valeta",
+  "tld": ".mt",
+  "phone": "+356",
+  "drive": "Izquierda",
+  "languages": [
+   "Maltés",
+   "Inglés"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ħ, ż, għ)",
+  "plates": "Blancas con franja azul UE; formato ABC 123.",
+  "coverage": "Gen 3 y 4; se conduce por la izquierda.",
+  "clues": [
+   {
+    "k": "Arquitectura",
+    "v": "Todo construido en piedra caliza color miel, balcones cerrados de madera pintada, muros de piedra seca en el campo."
+   },
+   {
+    "k": "Idioma",
+    "v": "Maltés con letras raras (ħ, għ, ż) mezclado con inglés."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda, carreteras estrechas, isla muy densa y seca."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Malta",
+    "text": "Isla principal, muy urbanizada."
+   },
+   {
+    "name": "Gozo",
+    "text": "Más rural, campos con muros, menos tráfico."
+   }
+  ],
+  "tips": [
+   "Piedra color miel + conducir por la izquierda + alfabeto latino raro = Malta."
+  ],
+  "plonkit": "https://www.plonkit.net/malta"
+ },
+ {
+  "id": "gi",
+  "name": "Gibraltar",
+  "name_en": "Gibraltar",
+  "flag": "🇬🇮",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Gibraltar",
+  "tld": ".gi",
+  "phone": "+350",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Español"
+  ],
+  "currency": "Libra de Gibraltar (GIP)",
+  "script": "Latino",
+  "plates": "Formato G 1234 A, fondo blanco/amarillo estilo británico.",
+  "coverage": "Gen 3; muy pequeño.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "El Peñón enorme dominando todo, puerto y edificios altos; se ve España al otro lado de la pista del aeropuerto."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales británicas pero conduciendo por la derecha; cabinas rojas y bobbies."
+   },
+   {
+    "k": "Idioma",
+    "v": "Inglés en carteles oficiales, con toques de español."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Ciudad",
+    "text": "Main Street, puerto y zona de apartamentos."
+   }
+  ],
+  "tips": [
+   "Inglés británico + conducción por la derecha + una roca gigante = Gibraltar."
+  ],
+  "plonkit": "https://www.plonkit.net/gibraltar"
+ },
+ {
+  "id": "gb",
+  "name": "Reino Unido",
+  "name_en": "United Kingdom",
+  "flag": "🇬🇧",
+  "continent": "europa",
+  "region": "Europa Occidental",
+  "capital": "Londres",
+  "tld": ".uk (.co.uk)",
+  "phone": "+44",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Galés",
+   "Gaélico escocés"
+  ],
+  "currency": "Libra esterlina (GBP)",
+  "script": "Latino",
+  "plates": "Delantera blanca y trasera amarilla; formato AB12 CDE. A veces franja azul con bandera a la izquierda.",
+  "coverage": "Gen 2, 3 y 4 en todas partes. Coche no visible normalmente.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda. Líneas blancas; línea doble amarilla en bordes urbanos (prohibido aparcar). Marcas de 'SLOW' y rayas en zigzag en pasos de cebra."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de dirección verdes (primarias), blancas (locales) y azules (autopistas). Placas de calle negras sobre blanco."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera con escaleras de peldaños metálicos; en ciudades casi todo enterrado."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo adosadas, bow windows, chimeneas múltiples; setos y muros de piedra en el campo."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Verde intenso, campos divididos por setos, cielo nublado; tierras altas y páramos en Escocia y Gales."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Inglaterra",
+    "text": "Ladrillo rojo, pueblos con 'High Street', campos con setos."
+   },
+   {
+    "name": "Escocia",
+    "text": "Carteles bilingües (gaélico verde + inglés) en el norte, casas de piedra gris, brezo y montañas."
+   },
+   {
+    "name": "Gales",
+    "text": "Todo bilingüe (galés primero: 'Araf' = Slow), pizarra, colinas verdes y ovejas."
+   },
+   {
+    "name": "Irlanda del Norte",
+    "text": "Parecido a Irlanda pero con señales en millas y marcas británicas; matrículas con formato ABZ 1234."
+   }
+  ],
+  "tips": [
+   "Para distinguir de Irlanda: en Reino Unido las señales están en millas y las matrículas traseras son amarillas.",
+   "'Araf' pintado en el asfalto = Gales."
+  ],
+  "plonkit": "https://www.plonkit.net/united-kingdom"
+ },
+ {
+  "id": "ie",
+  "name": "Irlanda",
+  "name_en": "Ireland",
+  "flag": "🇮🇪",
+  "continent": "europa",
+  "region": "Europa Occidental",
+  "capital": "Dublín",
+  "tld": ".ie",
+  "phone": "+353",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Irlandés"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "Blancas con franja azul UE; formato 171-D-12345 (año-condado-número).",
+  "coverage": "Gen 2, 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda. Línea central blanca discontinua y líneas de borde AMARILLAS discontinuas (muy distintivo). Límites en km/h."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales bilingües: irlandés en cursiva arriba, inglés en mayúsculas abajo. Fondo verde en carreteras nacionales."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera; muchos con una banda de aviso amarilla."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Muy verde, muros de piedra seca (oeste), setos, turberas, ovejas, cielo gris."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Oeste (Galway, Mayo, Kerry)",
+    "text": "Muros de piedra, Gaeltacht (solo irlandés en carteles), costa salvaje."
+   },
+   {
+    "name": "Este y Dublín",
+    "text": "Más urbano, suburbios de ladrillo, carreteras mejores."
+   },
+   {
+    "name": "Interior",
+    "text": "Llano, turberas, pastos, pueblos pequeños."
+   }
+  ],
+  "tips": [
+   "Línea de borde amarilla + conducir por la izquierda = Irlanda al instante.",
+   "Letra en la matrícula = condado (D Dublín, C Cork, G Galway, L Limerick)."
+  ],
+  "plonkit": "https://www.plonkit.net/ireland"
+ },
+ {
+  "id": "im",
+  "name": "Isla de Man",
+  "name_en": "Isle of Man",
+  "flag": "🇮🇲",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Douglas",
+  "tld": ".im",
+  "phone": "+44",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Manés"
+  ],
+  "currency": "Libra manesa (IMP)",
+  "script": "Latino",
+  "plates": "Estilo británico; contienen 'MN' o 'MAN' (ej. MMN 123 A).",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Señales",
+    "v": "Señales británicas; a veces el triskelion (tres piernas) en carteles y edificios."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Colinas verdes, costa, pueblos con casas de piedra; carreteras del circuito TT con muros de piedra."
+   },
+   {
+    "k": "Carretera",
+    "v": "Sin límite de velocidad en muchas carreteras rurales; líneas británicas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Douglas",
+    "text": "Paseo marítimo victoriano, tranvía de caballos."
+   },
+   {
+    "name": "Interior",
+    "text": "Snaefell y páramos, muy expuesto."
+   }
+  ],
+  "tips": [
+   "Parece Reino Unido pero la matrícula lleva MN: es la Isla de Man."
+  ],
+  "plonkit": "https://www.plonkit.net/isle-of-man"
+ },
+ {
+  "id": "je",
+  "name": "Jersey",
+  "name_en": "Jersey",
+  "flag": "🇯🇪",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Saint Helier",
+  "tld": ".je",
+  "phone": "+44",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Francés"
+  ],
+  "currency": "Libra de Jersey (JEP)",
+  "script": "Latino",
+  "plates": "Amarillas o blancas con la letra J y números (J 12345).",
+  "coverage": "Gen 3.",
+  "clues": [
+   {
+    "k": "Señales",
+    "v": "Nombres de calle en francés normando ('Rue de...', 'La Route de...') con señales británicas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Isla pequeña y verde, granjas con muros de granito rosado, costa con mareas enormes."
+   },
+   {
+    "k": "Carretera",
+    "v": "Carreteras muy estrechas ('Green Lanes' con límite 15 mph)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Saint Helier",
+    "text": "Capital y puerto."
+   },
+   {
+    "name": "Parroquias rurales",
+    "text": "Caminos entre muros de granito, vacas Jersey."
+   }
+  ],
+  "tips": [
+   "Mezcla de inglés británico y calles en francés con matrícula 'J' = Jersey."
+  ],
+  "plonkit": "https://www.plonkit.net/jersey"
+ },
+ {
+  "id": "be",
+  "name": "Bélgica",
+  "name_en": "Belgium",
+  "flag": "🇧🇪",
+  "continent": "europa",
+  "region": "Europa Occidental",
+  "capital": "Bruselas",
+  "tld": ".be",
+  "phone": "+32",
+  "drive": "Derecha",
+  "languages": [
+   "Neerlandés",
+   "Francés",
+   "Alemán"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "Blancas con texto ROJO (muy distintivo) y franja azul UE. Formato 1-ABC-123.",
+  "coverage": "Gen 2, 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas, muchas carreteras de adoquines o con bordillos; aceras de baldosas. Mucha iluminación en autopistas."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de dirección blancas con borde negro, estilo parecido a Francia pero las placas de calle varían por región."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas adosadas de ladrillo rojo/marrón con fachadas muy variadas; pueblos muy pegados unos a otros (sin campo abierto entre ellos)."
+   },
+   {
+    "k": "Idioma",
+    "v": "Flandes: neerlandés (straat, -laan). Valonia: francés (rue, chaussée). Bruselas: bilingüe."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Flandes (norte)",
+    "text": "Llano, ladrillo, neerlandés, muchos carriles bici."
+   },
+   {
+    "name": "Valonia (sur)",
+    "text": "Más montañoso (Ardenas), piedra gris, francés, bosques."
+   },
+   {
+    "name": "Bruselas",
+    "text": "Todo bilingüe, grandes avenidas."
+   }
+  ],
+  "tips": [
+   "Matrícula con letras rojas = Bélgica, sin dudar.",
+   "Ladrillo + 'straat' pero NO es Países Bajos si ves relieve o placas de matrícula rojas."
+  ],
+  "plonkit": "https://www.plonkit.net/belgium"
+ },
+ {
+  "id": "nl",
+  "name": "Países Bajos",
+  "name_en": "Netherlands",
+  "flag": "🇳🇱",
+  "continent": "europa",
+  "region": "Europa Occidental",
+  "capital": "Ámsterdam",
+  "tld": ".nl",
+  "phone": "+31",
+  "drive": "Derecha",
+  "languages": [
+   "Neerlandés",
+   "Frisón"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "AMARILLAS delante y detrás con franja azul UE. Formato AB-12-CD o 12-ABC-3.",
+  "coverage": "Gen 2, 3 y 4 con cobertura muy completa.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Carriles bici rojos en todas partes, muy llano, canales y diques. Líneas blancas."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante rojo al lado derecho y blanco al izquierdo."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de dirección azules con texto blanco; señales de ciclistas rojas con texto blanco."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo oscuro con grandes ventanales sin cortinas, tejados a dos aguas empinados."
+   },
+   {
+    "k": "Idioma",
+    "v": "Neerlandés: 'straat', 'weg', 'laan', 'ij', dobles vocales (aa, ee, oo)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Holanda y Randstad",
+    "text": "Zona densa: Ámsterdam, Róterdam, La Haya; canales e invernaderos."
+   },
+   {
+    "name": "Frisia",
+    "text": "Carteles bilingües frisón/neerlandés, lagos, muy rural."
+   },
+   {
+    "name": "Limburgo y este",
+    "text": "Algo de relieve, más bosques, cerca de Alemania."
+   }
+  ],
+  "tips": [
+   "Matrícula amarilla + carril bici rojo + todo llano = Países Bajos.",
+   "Si ves bolardos con reflectante rojo pero relieve y letras rojas en matrícula, es Bélgica."
+  ],
+  "plonkit": "https://www.plonkit.net/netherlands"
+ },
+ {
+  "id": "lu",
+  "name": "Luxemburgo",
+  "name_en": "Luxembourg",
+  "flag": "🇱🇺",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Luxemburgo",
+  "tld": ".lu",
+  "phone": "+352",
+  "drive": "Derecha",
+  "languages": [
+   "Luxemburgués",
+   "Francés",
+   "Alemán"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "AMARILLAS con franja azul UE; formato AB 1234.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Mezcla de francés (rue), alemán y luxemburgués (Strooss, Gaass) en el mismo cartel."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Colinas boscosas, valles, pueblos limpios y ricos, muchos coches caros."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de dirección amarillas con texto negro (parecidas a Alemania), hitos de borde con reflectante."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Ciudad de Luxemburgo",
+    "text": "Fortaleza sobre barrancos, barrios bancarios modernos."
+   },
+   {
+    "name": "Norte (Ardenas) y Mosela",
+    "text": "Bosques y castillos al norte; viñedos en el río Mosela al este."
+   }
+  ],
+  "tips": [
+   "Matrícula amarilla pero no es Países Bajos (hay colinas y francés): Luxemburgo."
+  ],
+  "plonkit": "https://www.plonkit.net/luxembourg"
+ },
+ {
+  "id": "de",
+  "name": "Alemania",
+  "name_en": "Germany",
+  "flag": "🇩🇪",
+  "continent": "europa",
+  "region": "Europa Central",
+  "capital": "Berlín",
+  "tld": ".de",
+  "phone": "+49",
+  "drive": "Derecha",
+  "languages": [
+   "Alemán"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ä, ö, ü, ß)",
+  "plates": "Blancas con franja azul UE; formato B AB 1234 (código de ciudad + letras + números) con pegatinas de colores.",
+  "coverage": "Mayoritariamente Gen 4 reciente (2022-2023), con algo de Gen 2 y 3 antigua en ciudades grandes.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; carreteras impecables; carriles bici. Señales de dirección amarillas (locales) y azules (autopista)."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante rectangular negro/blanco arriba (los 'Leitpfosten')."
+   },
+   {
+    "k": "Postes",
+    "v": "Pocos postes en ciudad (cables enterrados); de hormigón en el campo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con tejados de teja roja o pizarra muy ordenadas, persianas enrollables, ventanas blancas de PVC. Pueblos con entramado de madera (Fachwerk) en el centro y oeste."
+   },
+   {
+    "k": "Idioma",
+    "v": "'Straße', 'Weg', 'Platz', ß y diéresis."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte",
+    "text": "Llano, ladrillo rojo, molinos de viento, cielos grises."
+   },
+   {
+    "name": "Sur (Baviera, Baden-Württemberg)",
+    "text": "Alpes, casas con balcones de madera, iglesias con cúpula de cebolla."
+   },
+   {
+    "name": "Este (antigua RDA)",
+    "text": "Bloques prefabricados, calles de adoquín, pueblos más grises."
+   },
+   {
+    "name": "Oeste (Ruhr, Renania)",
+    "text": "Industrial y densamente poblado."
+   }
+  ],
+  "tips": [
+   "El código de la matrícula te da la ciudad (B Berlín, M Múnich, HH Hamburgo, K Colonia).",
+   "Señales de dirección amarillas con alemán = Alemania (Luxemburgo también las usa pero es muy pequeño)."
+  ],
+  "plonkit": "https://www.plonkit.net/germany"
+ },
+ {
+  "id": "at",
+  "name": "Austria",
+  "name_en": "Austria",
+  "flag": "🇦🇹",
+  "continent": "europa",
+  "region": "Europa Central",
+  "capital": "Viena",
+  "tld": ".at",
+  "phone": "+43",
+  "drive": "Derecha",
+  "languages": [
+   "Alemán"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino",
+  "plates": "Blancas con franja azul UE y franjas ROJAS arriba y abajo (bandera austriaca). Formato W 123 AB.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules; muchas carreteras de montaña con quitamiedos."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con la parte superior negra y reflectante; muy parecidos a los alemanes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Chalets alpinos con balcones de madera y flores; iglesias con torre en forma de cebolla o aguja."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Alpes, valles verdes, lagos; el este (Burgenland) es más llano."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tirol y Salzburgo",
+    "text": "Montañas más altas, esquí, turismo."
+   },
+   {
+    "name": "Viena y Baja Austria",
+    "text": "Viñedos, llanura del Danubio, ciudad imperial."
+   },
+   {
+    "name": "Estiria y Carintia",
+    "text": "Colinas verdes, bosques, lagos."
+   }
+  ],
+  "tips": [
+   "Matrícula con bordes rojos arriba y abajo = Austria.",
+   "Alemán + Alpes + señal azul = Austria (Suiza usa francos y otras matrículas)."
+  ],
+  "plonkit": "https://www.plonkit.net/austria"
+ },
+ {
+  "id": "ch",
+  "name": "Suiza",
+  "name_en": "Switzerland",
+  "flag": "🇨🇭",
+  "continent": "europa",
+  "region": "Europa Central",
+  "capital": "Berna",
+  "tld": ".ch",
+  "phone": "+41",
+  "drive": "Derecha",
+  "languages": [
+   "Alemán",
+   "Francés",
+   "Italiano",
+   "Romanche"
+  ],
+  "currency": "Franco suizo (CHF)",
+  "script": "Latino",
+  "plates": "Blancas con escudo suizo a la izquierda y escudo del cantón a la derecha; sin franja UE. Formato ZH 123456. Delantera más pequeña.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas pero las de aparcamiento y muchas marcas son AMARILLAS. Señales de dirección azules (principales) y blancas (locales)."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera con base de hormigón; infraestructura perfecta."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Chalets de madera, granjas enormes con tejado bajo, todo muy ordenado y caro."
+   },
+   {
+    "k": "Idioma",
+    "v": "Alemán (centro/este), francés (oeste, Romandía), italiano (Tesino)."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas, lagos, pastos verdes con vacas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Suiza alemana",
+    "text": "Zúrich, Berna, Lucerna; carteles en alemán, 'strasse' sin ß."
+   },
+   {
+    "name": "Romandía",
+    "text": "Ginebra, Lausana; francés, viñedos junto al lago Lemán."
+   },
+   {
+    "name": "Tesino",
+    "text": "Italiano, palmeras y lagos, casas de piedra."
+   }
+  ],
+  "tips": [
+   "Líneas amarillas de aparcamiento o paso de peatones amarillo = Suiza.",
+   "'strasse' escrito sin ß = Suiza (en Alemania se escribe Straße)."
+  ],
+  "plonkit": "https://www.plonkit.net/switzerland"
+ },
+ {
+  "id": "li",
+  "name": "Liechtenstein",
+  "name_en": "Liechtenstein",
+  "flag": "🇱🇮",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Vaduz",
+  "tld": ".li",
+  "phone": "+423",
+  "drive": "Derecha",
+  "languages": [
+   "Alemán"
+  ],
+  "currency": "Franco suizo (CHF)",
+  "script": "Latino",
+  "plates": "NEGRAS con texto blanco y escudo del principado; formato FL 12345.",
+  "coverage": "Gen 3 y 4; todo el país en un valle.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Valle del Rin con montañas a ambos lados; viñedos y pueblos muy ricos."
+   },
+   {
+    "k": "Señales",
+    "v": "Señalización idéntica a Suiza (líneas amarillas)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Vaduz y Schaan",
+    "text": "Capital con el castillo en la ladera."
+   },
+   {
+    "name": "Oberland",
+    "text": "Pueblos de montaña (Triesenberg, Malbun)."
+   }
+  ],
+  "tips": [
+   "Matrícula negra con FL = Liechtenstein."
+  ],
+  "plonkit": "https://www.plonkit.net/liechtenstein"
+ },
+ {
+  "id": "dk",
+  "name": "Dinamarca",
+  "name_en": "Denmark",
+  "flag": "🇩🇰",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Copenhague",
+  "tld": ".dk",
+  "phone": "+45",
+  "drive": "Derecha",
+  "languages": [
+   "Danés"
+  ],
+  "currency": "Corona danesa (DKK)",
+  "script": "Latino (æ, ø, å)",
+  "plates": "Blancas con franja azul UE y borde ROJO fino alrededor. Formato AB 12 345.",
+  "coverage": "Gen 3 y 4, cobertura muy completa.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; carriles bici anchos. Señales de dirección blancas con texto rojo o azules en autopista."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos delgados con una franja roja y reflectante; a veces de madera."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo amarillo o rojo con tejados de teja roja o paja, muy ordenadas; muchas granjas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Totalmente llano, campos de cereal, molinos eólicos, costa cerca siempre."
+   },
+   {
+    "k": "Idioma",
+    "v": "Danés con æ, ø, å: 'vej', 'gade', 'by'."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Jutlandia",
+    "text": "Península, más rural, brezales y dunas al oeste."
+   },
+   {
+    "name": "Fionia y Selandia",
+    "text": "Islas con Copenhague; más densa."
+   },
+   {
+    "name": "Bornholm",
+    "text": "Isla rocosa en el Báltico, iglesias redondas."
+   }
+  ],
+  "tips": [
+   "Matrícula con borde rojo fino = Dinamarca.",
+   "Noruega y Dinamarca comparten ø y å, pero Dinamarca es llana sin montañas."
+  ],
+  "plonkit": "https://www.plonkit.net/denmark"
+ },
+ {
+  "id": "fo",
+  "name": "Islas Feroe",
+  "name_en": "Faroe Islands",
+  "flag": "🇫🇴",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Tórshavn",
+  "tld": ".fo",
+  "phone": "+298",
+  "drive": "Derecha",
+  "languages": [
+   "Feroés",
+   "Danés"
+  ],
+  "currency": "Corona feroesa / danesa (DKK)",
+  "script": "Latino (ð, ø, á)",
+  "plates": "Blancas con franja azul a la izquierda con la bandera feroesa; formato AB 123.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Islas verdes sin árboles, acantilados, ovejas, niebla, casas de madera de colores con tejado de hierba."
+   },
+   {
+    "k": "Carretera",
+    "v": "Túneles submarinos y de montaña, carreteras estrechas con pasos de un solo carril."
+   },
+   {
+    "k": "Idioma",
+    "v": "Feroés con ð y accentos (Tórshavn, vegur, bygd)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Streymoy y Eysturoy",
+    "text": "Islas principales con la capital."
+   },
+   {
+    "name": "Islas del sur y oeste",
+    "text": "Vágar (aeropuerto), Suðuroy, pueblos muy aislados."
+   }
+  ],
+  "tips": [
+   "Sin árboles + casas de colores con tejado de hierba + ð en los carteles = Feroe (Islandia tiene lava negra y volcanes)."
+  ],
+  "plonkit": "https://www.plonkit.net/faroe-islands"
+ },
+ {
+  "id": "no",
+  "name": "Noruega",
+  "name_en": "Norway",
+  "flag": "🇳🇴",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Oslo",
+  "tld": ".no",
+  "phone": "+47",
+  "drive": "Derecha",
+  "languages": [
+   "Noruego"
+  ],
+  "currency": "Corona noruega (NOK)",
+  "script": "Latino (æ, ø, å)",
+  "plates": "Blancas con franja azul (bandera noruega, no UE). Formato AB 12345. Coches eléctricos con EL/EK.",
+  "coverage": "Gen 2, 3 y 4; coche con 'snorkel'/antena no visible normalmente.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas con línea central AMARILLA en muchas carreteras (desde 2020 pasan a blanco, pero sigue habiendo mucho amarillo). Túneles por todas partes."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos negros con reflectante blanco (en invierno hay varas altas de nieve)."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de dirección amarillas con texto negro; cartel de pueblo con fondo blanco."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera pintadas de rojo, blanco, ocre o azul; graneros rojos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Fiordos, montañas, bosques de abetos, lagos; costa llena de islas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Fiordos del oeste",
+    "text": "Bergen, Stavanger: lluvia, acantilados, túneles y ferris."
+   },
+   {
+    "name": "Este y Oslo",
+    "text": "Más llano, agricultura, bosques."
+   },
+   {
+    "name": "Norte (Nordland, Troms, Finnmark)",
+    "text": "Tundra, Lofoten, carteles en sami, sol de medianoche."
+   }
+  ],
+  "tips": [
+   "Línea central amarilla en Escandinavia = Noruega (Finlandia y Suecia usan blanco).",
+   "Señal de dirección amarilla + fiordos = Noruega."
+  ],
+  "plonkit": "https://www.plonkit.net/norway"
+ },
+ {
+  "id": "se",
+  "name": "Suecia",
+  "name_en": "Sweden",
+  "flag": "🇸🇪",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Estocolmo",
+  "tld": ".se",
+  "phone": "+46",
+  "drive": "Derecha",
+  "languages": [
+   "Sueco"
+  ],
+  "currency": "Corona sueca (SEK)",
+  "script": "Latino (å, ä, ö)",
+  "plates": "Blancas con franja azul UE; formato ABC 123 o ABC 12A.",
+  "coverage": "Gen 2, 3 y 4; cobertura enorme incluso en bosques.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; arcenes anchos; carreteras 2+1 con barrera central de cable. Señales de dirección azules; autopistas verdes."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos de plástico amarillos/naranja finos en carreteras y varas de nieve."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera; muchas veces con cable de guía."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera pintadas de rojo Falun con esquinas blancas; graneros rojos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Bosques de pinos y abedules, lagos, granito; llano o suavemente ondulado."
+   },
+   {
+    "k": "Idioma",
+    "v": "Sueco: 'vägen', 'gatan', ä y ö (no æ ni ø)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norrland (norte)",
+    "text": "Bosques inmensos, pocos pueblos, carreteras rectas."
+   },
+   {
+    "name": "Svealand (centro)",
+    "text": "Estocolmo, Uppsala, lagos; mezcla de ciudad y bosque."
+   },
+   {
+    "name": "Götaland (sur)",
+    "text": "Escania (Skåne): más agrícola y llano, casas de ladrillo tipo danés."
+   }
+  ],
+  "tips": [
+   "Casas rojas con esquinas blancas + bolardos amarillos + ä/ö = Suecia.",
+   "Finlandia se parece, pero sus bolardos son blancos con reflectante y el idioma es muy distinto (doble vocales, k, ä)."
+  ],
+  "plonkit": "https://www.plonkit.net/sweden"
+ },
+ {
+  "id": "fi",
+  "name": "Finlandia",
+  "name_en": "Finland",
+  "flag": "🇫🇮",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Helsinki",
+  "tld": ".fi",
+  "phone": "+358",
+  "drive": "Derecha",
+  "languages": [
+   "Finés",
+   "Sueco"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ä, ö)",
+  "plates": "Blancas con franja azul UE; formato ABC-123 (con guion).",
+  "coverage": "Gen 2, 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; carreteras muy anchas con gravilla en el arcén. Señales de dirección azules; carteles en finés y sueco en la costa."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante negro en la parte alta; también varas de nieve finas."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera, muchas veces con travesaños y transformadores."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera de colores (rojo, amarillo), saunas junto a lagos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Lagos por todas partes, bosques de abedul y pino, granito; muy llano."
+   },
+   {
+    "k": "Idioma",
+    "v": "Finés: palabras larguísimas con doble vocal (tie, katu, -nen, kk, tt)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Sur y Helsinki",
+    "text": "Carteles bilingües (finés/sueco), ciudad costera."
+   },
+   {
+    "name": "Región de los Lagos",
+    "text": "Centro-este, miles de lagos e islas."
+   },
+   {
+    "name": "Laponia",
+    "text": "Norte: tundra, renos, carteles en sami, oscuridad invernal."
+   }
+  ],
+  "tips": [
+   "Palabras muy largas con doble vocal = finés = Finlandia.",
+   "Carteles bilingües finés/sueco solo en la costa; el interior es solo finés."
+  ],
+  "plonkit": "https://www.plonkit.net/finland"
+ },
+ {
+  "id": "is",
+  "name": "Islandia",
+  "name_en": "Iceland",
+  "flag": "🇮🇸",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Reikiavik",
+  "tld": ".is",
+  "phone": "+354",
+  "drive": "Derecha",
+  "languages": [
+   "Islandés"
+  ],
+  "currency": "Corona islandesa (ISK)",
+  "script": "Latino (ð, þ, æ)",
+  "plates": "Blancas con franja azul (bandera islandesa); formato AB 123.",
+  "coverage": "Gen 2, 3 y 4; pistas de grava con cobertura.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; muchas pistas de grava; la Ring Road rodea la isla. Señales de dirección blancas o azules."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos amarillos de plástico muy altos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Lava negra, musgo, glaciares, cascadas, nada de árboles; ovejas y caballos pequeños."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de chapa metálica ondulada pintada de colores."
+   },
+   {
+    "k": "Idioma",
+    "v": "Islandés con ð y þ: 'vegur', 'gata', '-fjörður'."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Suroeste y Reikiavik",
+    "text": "Casi toda la población; campos de lava y géiseres."
+   },
+   {
+    "name": "Fiordos del oeste y este",
+    "text": "Carreteras de grava, muy aislados."
+   },
+   {
+    "name": "Norte (Akureyri)",
+    "text": "Valles verdes, más nieve."
+   }
+  ],
+  "tips": [
+   "ð o þ en un cartel = Islandia (Feroe también tiene ð pero sin lava ni volcanes).",
+   "Bolardos amarillos altos y lava = Islandia."
+  ],
+  "plonkit": "https://www.plonkit.net/iceland"
+ },
+ {
+  "id": "pl",
+  "name": "Polonia",
+  "name_en": "Poland",
+  "flag": "🇵🇱",
+  "continent": "europa",
+  "region": "Europa Central",
+  "capital": "Varsovia",
+  "tld": ".pl",
+  "phone": "+48",
+  "drive": "Derecha",
+  "languages": [
+   "Polaco"
+  ],
+  "currency": "Zloty (PLN)",
+  "script": "Latino (ł, ż, ś, ą, ę)",
+  "plates": "Blancas con franja azul UE; formato WA 12345 (primera letra = voivodato).",
+  "coverage": "Gen 2, 3 y 4; mucha Gen 4 reciente.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección verdes (nacionales) y azules (autopistas). Muchas carreteras rectas con árboles alineados."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con una banda roja y reflectante naranja, de sección plana/rectangular."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón, a menudo en forma de 'A' o doble, muy característicos del este de Europa."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas cuadradas de 2 plantas con tejado a cuatro aguas, chalets 'cubo', vallas metálicas, muchas iglesias."
+   },
+   {
+    "k": "Idioma",
+    "v": "Polaco: 'ul.' (ulica), 'ą', 'ę', 'ł', 'sz', 'cz', 'rz'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Llano, campos de cultivo, bosques de pino, pueblos en línea junto a la carretera."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Pomerania, Mazuria)",
+    "text": "Lagos, bosques, costa báltica."
+   },
+   {
+    "name": "Sur (Silesia, Małopolska)",
+    "text": "Industria, Cracovia, montañas Tatras al sur con casas de madera góral."
+   },
+   {
+    "name": "Este",
+    "text": "Más pobre y rural, casas de madera, cerca de Bielorrusia/Ucrania."
+   }
+  ],
+  "tips": [
+   "Bolardos blancos con reflectante naranja y banda roja = Polonia.",
+   "'ul.' delante del nombre de la calle = Polonia."
+  ],
+  "plonkit": "https://www.plonkit.net/poland"
+ },
+ {
+  "id": "cz",
+  "name": "Chequia",
+  "name_en": "Czechia",
+  "flag": "🇨🇿",
+  "continent": "europa",
+  "region": "Europa Central",
+  "capital": "Praga",
+  "tld": ".cz",
+  "phone": "+420",
+  "drive": "Derecha",
+  "languages": [
+   "Checo"
+  ],
+  "currency": "Corona checa (CZK)",
+  "script": "Latino (č, ř, ž, ě, ů)",
+  "plates": "Blancas con franja azul UE; formato 1AB 2345.",
+  "coverage": "Gen 3 y 4 con bastante Gen 2 antigua.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección amarillas con texto negro (nacionales), verdes en autopista."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante naranja/negro en lo alto, parecidos a los eslovacos."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón, a menudo con pequeños 'agujeros' o en pares."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con tejados de teja roja empinados, fachadas de colores pastel, bloques 'panelák' en ciudades."
+   },
+   {
+    "k": "Idioma",
+    "v": "Checo: ř muy característica, ů, 'ulice', 'náměstí'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Colinas suaves, bosques, campos grandes de colza; muchos castillos."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Bohemia",
+    "text": "Oeste; Praga, colinas, cerveza, montañas en los bordes."
+   },
+   {
+    "name": "Moravia",
+    "text": "Este; viñedos al sur, más rural; Brno y Ostrava (industrial)."
+   }
+  ],
+  "tips": [
+   "Señales de dirección amarillas + checo con ř = Chequia (Eslovaquia también usa amarillo pero sin ř y con ľ, ô)."
+  ],
+  "plonkit": "https://www.plonkit.net/czechia"
+ },
+ {
+  "id": "sk",
+  "name": "Eslovaquia",
+  "name_en": "Slovakia",
+  "flag": "🇸🇰",
+  "continent": "europa",
+  "region": "Europa Central",
+  "capital": "Bratislava",
+  "tld": ".sk",
+  "phone": "+421",
+  "drive": "Derecha",
+  "languages": [
+   "Eslovaco"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ľ, ô, ä, č, š)",
+  "plates": "Blancas con franja azul UE; formato BA 123 AB (dos letras del distrito).",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección amarillas (locales) y verdes (autopistas)."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con la parte superior negra y reflectante naranja."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con tejado a dos aguas muy inclinado, iglesias con torres, pueblos en valles; bloques prefabricados en ciudades."
+   },
+   {
+    "k": "Idioma",
+    "v": "Eslovaco: ľ, ô, ä, 'ulica', 'námestie'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Más montañoso que Chequia: Tatras, Cárpatos, bosques; llanura solo en el sur."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Oeste y Bratislava",
+    "text": "Llano, Danubio, carteles también en húngaro cerca de la frontera sur."
+   },
+   {
+    "name": "Centro (Tatras)",
+    "text": "Alta montaña, casas de madera, esquí."
+   },
+   {
+    "name": "Este (Košice)",
+    "text": "Más pobre, rural, minoría romaní."
+   }
+  ],
+  "tips": [
+   "Si parece Chequia pero hay montañas altas y letras como ľ u ô, es Eslovaquia."
+  ],
+  "plonkit": "https://www.plonkit.net/slovakia"
+ },
+ {
+  "id": "hu",
+  "name": "Hungría",
+  "name_en": "Hungary",
+  "flag": "🇭🇺",
+  "continent": "europa",
+  "region": "Europa Central",
+  "capital": "Budapest",
+  "tld": ".hu",
+  "phone": "+36",
+  "drive": "Derecha",
+  "languages": [
+   "Húngaro"
+  ],
+  "currency": "Forinto (HUF)",
+  "script": "Latino (ő, ű, á, é)",
+  "plates": "Blancas con franja azul UE; formato ABC-123 (nuevo AA BB 123).",
+  "coverage": "Gen 2, 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección verdes para carreteras principales y blancas/azules en otras."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con la parte superior ROJA (o banda roja ancha)."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón, frecuentemente en pares o con travesaños."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas rurales largas y bajas con el lado estrecho hacia la calle, muros blancos o amarillos, vallas; muchos nogales."
+   },
+   {
+    "k": "Idioma",
+    "v": "Húngaro: 'utca', 'út', 'tér', ő y ű (doble tilde), palabras largas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Llanura panónica (Alföld), lago Balaton, viñedos; muy llano salvo el norte."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Gran Llanura (este)",
+    "text": "Totalmente plano, agrícola, pueblos grandes dispersos."
+   },
+   {
+    "name": "Transdanubia (oeste)",
+    "text": "Colinas, Balaton, más verde."
+   },
+   {
+    "name": "Budapest y norte",
+    "text": "Capital con el Danubio, montes bajos y minas en el norte."
+   }
+  ],
+  "tips": [
+   "Bolardo blanco con cabeza roja + palabras con ő ű = Hungría.",
+   "'utca' = calle en húngaro."
+  ],
+  "plonkit": "https://www.plonkit.net/hungary"
+ },
+ {
+  "id": "si",
+  "name": "Eslovenia",
+  "name_en": "Slovenia",
+  "flag": "🇸🇮",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Liubliana",
+  "tld": ".si",
+  "phone": "+386",
+  "drive": "Derecha",
+  "languages": [
+   "Esloveno"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (č, š, ž)",
+  "plates": "Blancas con franja azul UE y borde verde fino; formato LJ AB-123 con escudo del municipio.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección amarillas (locales) y verdes (autopistas); carreteras impecables."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante y sección redonda; parecidos a los austriacos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas alpinas limpias, tejados empinados, flores en balcones; iglesias blancas en cada colina."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Verde, Alpes Julianos al norte, bosques, valles; costa minúscula tipo italiana."
+   },
+   {
+    "k": "Idioma",
+    "v": "Esloveno: 'cesta', 'ulica', 'trg'; č, š, ž; 'v' y 'na' frecuentes."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Alpes y norte",
+    "text": "Bled, Kranjska Gora; montañas, lagos, chalets."
+   },
+   {
+    "name": "Centro y Liubliana",
+    "text": "Colinas, bosques, capital pequeña."
+   },
+   {
+    "name": "Costa e Istria",
+    "text": "Carteles bilingües esloveno/italiano, piedra, olivos."
+   },
+   {
+    "name": "Este (Prekmurje)",
+    "text": "Llano, carteles también en húngaro, más rural."
+   }
+  ],
+  "tips": [
+   "Parece Austria pero con palabras eslavas (č, š, ž) y matrícula con borde verde = Eslovenia."
+  ],
+  "plonkit": "https://www.plonkit.net/slovenia"
+ },
+ {
+  "id": "hr",
+  "name": "Croacia",
+  "name_en": "Croatia",
+  "flag": "🇭🇷",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Zagreb",
+  "tld": ".hr",
+  "phone": "+385",
+  "drive": "Derecha",
+  "languages": [
+   "Croata"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (č, ć, đ, š, ž)",
+  "plates": "Blancas con franja azul UE y escudo a cuadros rojo y blanco; formato ZG 1234-AB.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección amarillas (locales) y verdes (autopista)."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante en la parte alta, a veces rojo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Costa: casas de piedra con tejado rojo, muros de piedra seca. Interior: casas de ladrillo a veces sin revocar."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Costa dálmata rocosa con islas y pinos; interior llano (Eslavonia) o montañoso (Lika)."
+   },
+   {
+    "k": "Idioma",
+    "v": "Croata: ć y đ (poco comunes en otros idiomas), 'ulica', 'trg'."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Dalmacia e Istria",
+    "text": "Costa, turismo, piedra, pinos, mar turquesa."
+   },
+   {
+    "name": "Zagreb y norte",
+    "text": "Colinas, viñedos, casas con tejado rojo tipo austriaco."
+   },
+   {
+    "name": "Eslavonia (este)",
+    "text": "Llanura agrícola, pueblos largos, pobreza visible."
+   },
+   {
+    "name": "Lika y Gorski kotar",
+    "text": "Montaña, bosque, nieve, poca gente."
+   }
+  ],
+  "tips": [
+   "Escudo a cuadros en la matrícula = Croacia.",
+   "Costa rocosa con pinos y piedra + alfabeto latino con đ = Croacia (Montenegro parece igual pero con otra matrícula)."
+  ],
+  "plonkit": "https://www.plonkit.net/croatia"
+ },
+ {
+  "id": "me",
+  "name": "Montenegro",
+  "name_en": "Montenegro",
+  "flag": "🇲🇪",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Podgorica",
+  "tld": ".me",
+  "phone": "+382",
+  "drive": "Derecha",
+  "languages": [
+   "Montenegrino / Serbio"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino y cirílico",
+  "plates": "Blancas con franja azul (bandera) y escudo rojo; formato PG AB123.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Muy montañoso: bahía de Kotor, cañones, montañas calizas grises; costa adriática corta."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; carreteras estrechas de montaña con quitamiedos; señales amarillas/verdes al estilo yugoslavo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de piedra en la costa, bloques comunistas en Podgorica, muchas construcciones sin terminar."
+   },
+   {
+    "k": "Idioma",
+    "v": "Mezcla de latino y cirílico serbio."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Costa (Budva, Kotor, Bar)",
+    "text": "Turismo, hoteles, piedra."
+   },
+   {
+    "name": "Norte (Durmitor, Žabljak)",
+    "text": "Alta montaña, bosques, pueblos pobres."
+   },
+   {
+    "name": "Podgorica y llano",
+    "text": "Capital, calor, viñedos."
+   }
+  ],
+  "tips": [
+   "Montaña brutal + mar + matrícula con escudo rojo y dorado = Montenegro."
+  ],
+  "plonkit": "https://www.plonkit.net/montenegro"
+ },
+ {
+  "id": "rs",
+  "name": "Serbia",
+  "name_en": "Serbia",
+  "flag": "🇷🇸",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Belgrado",
+  "tld": ".rs",
+  "phone": "+381",
+  "drive": "Derecha",
+  "languages": [
+   "Serbio"
+  ],
+  "currency": "Dinar serbio (RSD)",
+  "script": "Cirílico y latino",
+  "plates": "Blancas con franja azul (bandera) y escudo; formato BG 123-AB con la ciudad en cirílico pequeño.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección amarillas y verdes; carreteras con baches."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con huecos, cableado desordenado."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo rojo sin revocar, tejados a cuatro aguas; patios con vallas; bloques en Belgrado."
+   },
+   {
+    "k": "Idioma",
+    "v": "Carteles en cirílico serbio (ђ, ћ, џ, љ, њ) mezclados con latino."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Norte (Voivodina) llano y agrícola; sur y centro con colinas y bosques."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Voivodina",
+    "text": "Llanura panónica, carteles en varios idiomas (húngaro, eslovaco)."
+   },
+   {
+    "name": "Centro (Šumadija)",
+    "text": "Colinas, ciruelos, pueblos agrícolas."
+   },
+   {
+    "name": "Sur y este",
+    "text": "Más pobre, montañoso, cerca de Bulgaria y Macedonia."
+   }
+  ],
+  "tips": [
+   "Cirílico con ђ ћ љ њ + latino en el mismo sitio = Serbia.",
+   "Casas de ladrillo sin revocar con tejados a cuatro aguas = Balcanes (Serbia es la típica)."
+  ],
+  "plonkit": "https://www.plonkit.net/serbia"
+ },
+ {
+  "id": "mk",
+  "name": "Macedonia del Norte",
+  "name_en": "North Macedonia",
+  "flag": "🇲🇰",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Skopie",
+  "tld": ".mk",
+  "phone": "+389",
+  "drive": "Derecha",
+  "languages": [
+   "Macedonio",
+   "Albanés"
+  ],
+  "currency": "Denar (MKD)",
+  "script": "Cirílico (y latino)",
+  "plates": "Blancas con franja azul y bandera roja/amarilla; formato SK 1234 AB con la ciudad en cirílico.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Montañas secas, lago Ohrid, valles agrícolas con tabaco y pimientos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo rojo sin revocar, mezquitas en el oeste, iglesias ortodoxas."
+   },
+   {
+    "k": "Idioma",
+    "v": "Cirílico macedonio con ѓ, ќ, ѕ; albanés en el oeste (ë, xh)."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales amarillas/verdes estilo yugoslavo; muchas en cirílico y latino."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Skopie y norte",
+    "text": "Capital con estatuas enormes, bloques, minaretes."
+   },
+   {
+    "name": "Oeste (Tetovo, Ohrid)",
+    "text": "Albanés, montaña y lago."
+   },
+   {
+    "name": "Este",
+    "text": "Más seco, agrícola, cirílico puro."
+   }
+  ],
+  "tips": [
+   "Cirílico con letras ѓ ќ ѕ = Macedonia del Norte."
+  ],
+  "plonkit": "https://www.plonkit.net/north-macedonia"
+ },
+ {
+  "id": "al",
+  "name": "Albania",
+  "name_en": "Albania",
+  "flag": "🇦🇱",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Tirana",
+  "tld": ".al",
+  "phone": "+355",
+  "drive": "Derecha",
+  "languages": [
+   "Albanés"
+  ],
+  "currency": "Lek (ALL)",
+  "script": "Latino (ë, ç, xh, zh)",
+  "plates": "Blancas con franja azul y escudo (águila bicéfala); formato AA 123 AA.",
+  "coverage": "Gen 3 y 4; cobertura relativamente reciente.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Albanés con muchísimas ë y ç: 'rruga', 'bulevardi', 'sh', 'xh'."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios pintados de colores vivos (Tirana), casas sin terminar con ladrillo visto, búnkeres de hormigón en el campo."
+   },
+   {
+    "k": "Carretera",
+    "v": "Muchas carreteras en mal estado, mezcla de asfalto nuevo y pistas; muchos Mercedes antiguos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas en el norte y este, llanura costera con olivos, costa jónica al sur."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tirana y centro",
+    "text": "Capital colorida, llanura."
+   },
+   {
+    "name": "Alpes albaneses (norte)",
+    "text": "Montañas enormes, casas de piedra, muy aislado."
+   },
+   {
+    "name": "Riviera (sur)",
+    "text": "Costa turquesa, carteles también en griego cerca de la frontera."
+   }
+  ],
+  "tips": [
+   "Muchas ë en los carteles + búnkeres pequeños = Albania.",
+   "Casi todos los coches son Mercedes viejos."
+  ],
+  "plonkit": "https://www.plonkit.net/albania"
+ },
+ {
+  "id": "gr",
+  "name": "Grecia",
+  "name_en": "Greece",
+  "flag": "🇬🇷",
+  "continent": "europa",
+  "region": "Europa del Sur",
+  "capital": "Atenas",
+  "tld": ".gr",
+  "phone": "+30",
+  "drive": "Derecha",
+  "languages": [
+   "Griego"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Griego",
+  "plates": "Blancas con franja azul UE; formato ABC-1234 (solo letras que existen también en griego).",
+  "coverage": "Gen 2, 3 y 4; en Gen 4 a veces se ve el coche. Mucha cobertura en islas.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Alfabeto griego en carteles (Σ, Δ, Λ, Ω) con transliteración latina debajo."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules (locales) y verdes (autopistas), con texto griego y latino."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con la parte superior negra/reflectante, parecidos a Italia."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Seco, olivos, montañas rocosas, mar, cipreses; casas blancas con cúpulas azules en las Cícladas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de hormigón con balcones (polikatoikia), terrazas con depósitos de agua y placas solares."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Macedonia, Tracia)",
+    "text": "Más verde, montañas, Tesalónica; cerca de Bulgaria y Turquía."
+   },
+   {
+    "name": "Peloponeso y centro",
+    "text": "Olivos, montaña, pueblos de piedra."
+   },
+   {
+    "name": "Islas",
+    "text": "Cícladas blancas y azules; Creta montañosa y grande; Jónicas verdes."
+   }
+  ],
+  "tips": [
+   "Alfabeto griego = Grecia o Chipre. Chipre conduce por la izquierda y Grecia por la derecha."
+  ],
+  "plonkit": "https://www.plonkit.net/greece"
+ },
+ {
+  "id": "cy",
+  "name": "Chipre",
+  "name_en": "Cyprus",
+  "flag": "🇨🇾",
+  "continent": "europa",
+  "region": "Islas y microestados",
+  "capital": "Nicosia",
+  "tld": ".cy",
+  "phone": "+357",
+  "drive": "Izquierda",
+  "languages": [
+   "Griego",
+   "Turco",
+   "Inglés"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Griego y latino",
+  "plates": "Delante blanca y detrás AMARILLA (estilo británico) con franja azul UE; formato ABC 123.",
+  "coverage": "Gen 3 y 4 (cobertura reciente); también en el norte turco-chipriota.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA con alfabeto griego: combinación única. Líneas blancas y amarillas en bordes."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales en griego e inglés (sur) o turco (norte); estilo británico."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Seco, montes Troodos con pinos, olivos, algarrobos, costa turística."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de piedra y hormigón, techos planos, depósitos de agua."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Sur (República de Chipre)",
+    "text": "Griego + inglés, euros, Limassol y Pafos turísticas."
+   },
+   {
+    "name": "Norte (turco-chipriota)",
+    "text": "Carteles en turco, matrículas distintas, mezquitas, más pobre."
+   }
+  ],
+  "tips": [
+   "Griego + conducir por la izquierda = Chipre, siempre."
+  ],
+  "plonkit": "https://www.plonkit.net/cyprus"
+ }
+]

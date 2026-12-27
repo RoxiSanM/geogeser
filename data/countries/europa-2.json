@@ -1,0 +1,555 @@
+[
+ {
+  "id": "bg",
+  "name": "Bulgaria",
+  "name_en": "Bulgaria",
+  "flag": "🇧🇬",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Sofía",
+  "tld": ".bg",
+  "phone": "+359",
+  "drive": "Derecha",
+  "languages": [
+   "Búlgaro"
+  ],
+  "currency": "Lev (BGN) / Euro desde 2026",
+  "script": "Cirílico",
+  "plates": "Blancas con franja azul UE; formato CA 1234 AB.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Cirílico búlgaro (sin ђ ћ serbias; usa ъ muchísimo, щ, ю). 'ул.' = calle, 'бул.' = bulevar."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección verdes y azules con cirílico y latino; asfalto irregular con parches."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón muy frecuentes, a veces con pequeños huecos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo sin revocar, tejados de teja, bloques comunistas; pueblos semiabandonados."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas (Balcanes, Rila, Ródope), llanura del Danubio al norte, girasoles y rosas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Danubio)",
+    "text": "Llano agrícola, pueblos pobres."
+   },
+   {
+    "name": "Sofía y oeste",
+    "text": "Capital con montaña Vitosha al lado."
+   },
+   {
+    "name": "Sur (Ródope, Plovdiv)",
+    "text": "Montañas, tabaco, minorías turcas y pomacas."
+   },
+   {
+    "name": "Costa del mar Negro",
+    "text": "Varna, Burgas, resorts."
+   }
+  ],
+  "tips": [
+   "Cirílico con ъ muy frecuente y matrícula UE = Bulgaria.",
+   "Es el único país de la UE en cirílico junto con... ninguno: si ves franja UE azul y cirílico, es Bulgaria."
+  ],
+  "plonkit": "https://www.plonkit.net/bulgaria"
+ },
+ {
+  "id": "ro",
+  "name": "Rumanía",
+  "name_en": "Romania",
+  "flag": "🇷🇴",
+  "continent": "europa",
+  "region": "Europa del Este",
+  "capital": "Bucarest",
+  "tld": ".ro",
+  "phone": "+40",
+  "drive": "Derecha",
+  "languages": [
+   "Rumano",
+   "Húngaro"
+  ],
+  "currency": "Leu (RON)",
+  "script": "Latino (ă, â, î, ș, ț)",
+  "plates": "Blancas con franja azul UE; formato B 123 ABC (B = Bucarest) o CJ 12 ABC.",
+  "coverage": "Gen 2, 3 y 4. Carros de caballos frecuentes.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Rumano: parece latín con ș y ț: 'strada', 'județul', 'comuna'."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules; carreteras con baches, animales y carros."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con muchísimos cables; nidos de cigüeña encima."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con portones enormes de metal o madera tallada, vallas altas, tejados de chapa; bloques en ciudades."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Cárpatos en el centro, Transilvania con colinas, llanuras al sur y este; mucho campo."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Transilvania",
+    "text": "Carteles bilingües (húngaro), iglesias fortificadas, casas sajonas de colores."
+   },
+   {
+    "name": "Valaquia (sur)",
+    "text": "Llano, Bucarest, pobreza rural."
+   },
+   {
+    "name": "Moldavia (este)",
+    "text": "Colinas, monasterios pintados, muy rural."
+   },
+   {
+    "name": "Delta del Danubio",
+    "text": "Agua, cañas, casas de pescadores."
+   }
+  ],
+  "tips": [
+   "Letras ș y ț con coma debajo = Rumanía (Moldavia no está en el juego).",
+   "Portones gigantes en cada casa = Rumanía."
+  ],
+  "plonkit": "https://www.plonkit.net/romania"
+ },
+ {
+  "id": "ua",
+  "name": "Ucrania",
+  "name_en": "Ukraine",
+  "flag": "🇺🇦",
+  "continent": "europa",
+  "region": "Europa del Este",
+  "capital": "Kiev",
+  "tld": ".ua",
+  "phone": "+380",
+  "drive": "Derecha",
+  "languages": [
+   "Ucraniano",
+   "Ruso"
+  ],
+  "currency": "Grivna (UAH)",
+  "script": "Cirílico",
+  "plates": "Blancas con franja azul y bandera azul/amarilla; formato AA 1234 BB.",
+  "coverage": "Gen 3 (y algo de Gen 4); cobertura de 2015-2021 principalmente.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Cirílico ucraniano: letras і, ї, є, ґ que no existen en ruso."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules; asfalto en mal estado en muchas zonas."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con huecos redondos/alargados (típico ex-URSS)."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con tejados de chapa o pizarra, vallas de metal, paradas de bus de hormigón decoradas; bloques soviéticos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Estepa y campos enormes de girasol y trigo; Cárpatos al oeste."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Oeste (Lviv, Cárpatos)",
+    "text": "Más austrohúngaro, casas de madera, iglesias de madera."
+   },
+   {
+    "name": "Centro y Kiev",
+    "text": "Llanura, bosques, Dnipro."
+   },
+   {
+    "name": "Sur (Odesa)",
+    "text": "Estepa seca, mar Negro."
+   },
+   {
+    "name": "Este (Járkiv, Donbás)",
+    "text": "Industrial, ruso más presente."
+   }
+  ],
+  "tips": [
+   "Cirílico con і ї є = Ucrania (Rusia no tiene la i latina).",
+   "Colores azul y amarillo en paradas de bus y vallas."
+  ],
+  "plonkit": "https://www.plonkit.net/ukraine"
+ },
+ {
+  "id": "ru",
+  "name": "Rusia",
+  "name_en": "Russia",
+  "flag": "🇷🇺",
+  "continent": "europa",
+  "region": "Europa del Este",
+  "capital": "Moscú",
+  "tld": ".ru",
+  "phone": "+7",
+  "drive": "Derecha",
+  "languages": [
+   "Ruso"
+  ],
+  "currency": "Rublo (RUB)",
+  "script": "Cirílico",
+  "plates": "Blancas con el código de región en un cuadro a la derecha con la bandera; formato A 123 BC 77.",
+  "coverage": "Gen 2, 3 y 4; cobertura gigantesca incluida Siberia. Muchas veces coche visible en Gen 4 (antena).",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Cirílico ruso: ы, э, ё; sin і ni ї."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules (y verdes en autopistas); mucho asfalto roto."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con huecos y postes de madera con base de hormigón; cables enredados."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera (izbas) con ventanas decoradas, bloques prefabricados, vallas de chapa verde o azul."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Bosques de abedul y pino, estepas, taiga, tundra; todo enorme y llano."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Rusia europea (Moscú, San Petersburgo)",
+    "text": "Más ciudad y pueblos densos, abedules."
+   },
+   {
+    "name": "Sur (Cáucaso, Krasnodar)",
+    "text": "Más cálido, montañas, girasoles, repúblicas con otros alfabetos."
+   },
+   {
+    "name": "Urales y Siberia",
+    "text": "Taiga, ciudades industriales, carreteras eternas."
+   },
+   {
+    "name": "Extremo Oriente",
+    "text": "Vladivostok: coches japoneses con volante a la derecha."
+   }
+  ],
+  "tips": [
+   "El número de región en la matrícula localiza (77 Moscú, 78 San Petersburgo, 23 Krasnodar).",
+   "Cirílico sin і/ї/ў = Rusia (o Bulgaria si hay franja UE)."
+  ],
+  "plonkit": "https://www.plonkit.net/russia"
+ },
+ {
+  "id": "ee",
+  "name": "Estonia",
+  "name_en": "Estonia",
+  "flag": "🇪🇪",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Tallin",
+  "tld": ".ee",
+  "phone": "+372",
+  "drive": "Derecha",
+  "languages": [
+   "Estonio"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (õ, ä, ö, ü)",
+  "plates": "Blancas con franja azul UE; formato 123 ABC.",
+  "coverage": "Gen 3 y 4; cobertura por todo el país.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Estonio: parecido al finés (doble vocales, 'tee', 'tänav', 'maantee') y con la letra õ única."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección blancas con texto negro; carreteras muy rectas entre bosques."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante y una banda negra; también varas de nieve."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera, granjas de piedra, bloques soviéticos, casas nuevas tipo nórdico."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Llano, bosques, pantanos, costa con islas (Saaremaa, Hiiumaa)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tallin y norte",
+    "text": "Capital medieval, costa, Lahemaa."
+   },
+   {
+    "name": "Islas",
+    "text": "Saaremaa, Hiiumaa: molinos, piedra, muy tranquilo."
+   },
+   {
+    "name": "Este (Narva)",
+    "text": "Rusoparlante, industrial."
+   },
+   {
+    "name": "Sur (Tartu)",
+    "text": "Colinas, lagos, universidad."
+   }
+  ],
+  "tips": [
+   "Letra õ en un cartel = Estonia.",
+   "De los bálticos, Estonia parece Finlandia; Letonia y Lituania son más 'eslavos'."
+  ],
+  "plonkit": "https://www.plonkit.net/estonia"
+ },
+ {
+  "id": "lv",
+  "name": "Letonia",
+  "name_en": "Latvia",
+  "flag": "🇱🇻",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Riga",
+  "tld": ".lv",
+  "phone": "+371",
+  "drive": "Derecha",
+  "languages": [
+   "Letón"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ā, ē, ī, ū, ļ, ņ, ķ)",
+  "plates": "Blancas con franja azul UE; formato AB-1234 (con guion).",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Letón: vocales con macrón (ā, ē, ī, ū) y 'iela' = calle."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules; muchas pistas de grava en el campo."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante negro y rayas; también de madera."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera grises o pintadas, bloques soviéticos, Riga con art nouveau."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Llano, bosques mixtos, mucha gravilla, ríos (Daugava)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Riga y centro",
+    "text": "Capital grande, suburbios soviéticos."
+   },
+   {
+    "name": "Curlandia (oeste)",
+    "text": "Costa, dunas, bosques."
+   },
+   {
+    "name": "Latgalia (este)",
+    "text": "Lagos, más pobre, ruso frecuente."
+   }
+  ],
+  "tips": [
+   "'iela' + macrones = Letonia.",
+   "Mucha grava en carreteras secundarias = Letonia (más que Lituania)."
+  ],
+  "plonkit": "https://www.plonkit.net/latvia"
+ },
+ {
+  "id": "lt",
+  "name": "Lituania",
+  "name_en": "Lithuania",
+  "flag": "🇱🇹",
+  "continent": "europa",
+  "region": "Europa del Norte",
+  "capital": "Vilna",
+  "tld": ".lt",
+  "phone": "+370",
+  "drive": "Derecha",
+  "languages": [
+   "Lituano"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (ą, ę, ė, į, ų, ū, č, š, ž)",
+  "plates": "Blancas con franja azul UE; formato ABC 123.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Lituano: 'gatvė' (g.) = calle, 'kelias'; terminaciones -as, -is, -ius; ė con punto."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules; carreteras bastante buenas, muchas rectas."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante negro/rojo; parecidos a Polonia."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera con decoración, cruces de madera tallada en los caminos, iglesias de ladrillo rojo."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Llano o suavemente ondulado, lagos, bosques, campos."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Vilna y este",
+    "text": "Colinas, bosques, polacos y rusos en el sureste."
+   },
+   {
+    "name": "Kaunas y centro",
+    "text": "Llanura agrícola."
+   },
+   {
+    "name": "Costa (Klaipėda, Neringa)",
+    "text": "Dunas, pinos, mar Báltico."
+   }
+  ],
+  "tips": [
+   "Terminaciones en -as/-is y ė = Lituania.",
+   "Cruces de madera talladas junto a la carretera = Lituania."
+  ],
+  "plonkit": "https://www.plonkit.net/lithuania"
+ },
+ {
+  "id": "ba",
+  "name": "Bosnia y Herzegovina",
+  "name_en": "Bosnia and Herzegovina",
+  "flag": "🇧🇦",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Sarajevo",
+  "tld": ".ba",
+  "phone": "+387",
+  "drive": "Derecha",
+  "languages": [
+   "Bosnio",
+   "Croata",
+   "Serbio"
+  ],
+  "currency": "Marco convertible (BAM)",
+  "script": "Latino y cirílico (ambos oficiales)",
+  "plates": "Blancas con franja azul a la izquierda y 'BIH'; formato letra-2 cifras-letra-3 cifras (A12-B-345), sin indicar ciudad.",
+  "coverage": "Cobertura oficial reciente (2025), Gen 4 por gran parte del país. Plonk It aún no tiene guía.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; carreteras de montaña estrechas con quitamiedos; muchos túneles y ríos verde turquesa."
+   },
+   {
+    "k": "Idioma",
+    "v": "Carteles en latino y cirílico a la vez (bilingües); 'Sarajevo', 'Mostar', 'Banja Luka'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Muy montañoso y boscoso; valles profundos; casas con tejados a cuatro aguas rojos y minaretes blancos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Mezquitas con minaretes finos junto a iglesias; muchas casas sin revocar (ladrillo visto) como en Serbia."
+   },
+   {
+    "k": "Matrícula",
+    "v": "Blanca con franja azul y letras-cifras mezcladas; sin código de ciudad (a diferencia de Serbia y Croacia)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Federación (Sarajevo, Mostar)",
+    "text": "Más mezquitas, alfabeto latino dominante, Mostar con el puente otomano."
+   },
+   {
+    "name": "República Srpska (Banja Luka)",
+    "text": "Más cirílico, iglesias ortodoxas, norte y este del país."
+   }
+  ],
+  "tips": [
+   "Latino + cirílico en el mismo cartel y minaretes = Bosnia.",
+   "Matrícula tipo A12-B-345 sin ciudad = Bosnia."
+  ],
+  "plonkit": "https://www.plonkit.net/bosnia-and-herzegovina"
+ },
+ {
+  "id": "xk",
+  "name": "Kosovo",
+  "name_en": "Kosovo",
+  "flag": "🇽🇰",
+  "continent": "europa",
+  "region": "Balcanes",
+  "capital": "Pristina",
+  "tld": "— (usa .com)",
+  "phone": "+383",
+  "drive": "Derecha",
+  "languages": [
+   "Albanés",
+   "Serbio"
+  ],
+  "currency": "Euro (EUR)",
+  "script": "Latino (albanés: ë, ç)",
+  "plates": "Blancas con franja azul 'RKS' a la izquierda; formato 2 cifras-3 cifras-2 letras (01-123-AB).",
+  "coverage": "Cobertura oficial reciente (2025), Gen 4. Plonk It aún no tiene guía.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Albanés (ë, ç, 'rruga' = calle) con carteles bilingües albanés/serbio."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; autopistas nuevas; muchos edificios a medio construir y gasolineras."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Valles amplios rodeados de montañas; campos y pueblos dispersos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo rojo sin revocar de varias plantas, mezquitas nuevas, banderas albanesas rojas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Pristina",
+    "text": "Capital, edificios modernos."
+   },
+   {
+    "name": "Norte (Mitrovica)",
+    "text": "Mayoría serbia; más cirílico."
+   }
+  ],
+  "tips": [
+   "Albanés + bandera roja con águila negra por todas partes, pero sin mar = Kosovo (Albania tiene costa).",
+   "Matrícula con 'RKS' = Kosovo."
+  ],
+  "plonkit": "https://www.plonkit.net/kosovo"
+ }
+]

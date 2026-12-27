@@ -1,0 +1,5 @@
+.DS_Store
+build/html/
+.claude/
+__pycache__/
+.tools/

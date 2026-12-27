@@ -1,0 +1,763 @@
+[
+ {
+  "id": "za",
+  "name": "Sudáfrica",
+  "name_en": "South Africa",
+  "flag": "🇿🇦",
+  "continent": "africa",
+  "region": "África Austral",
+  "capital": "Pretoria / Ciudad del Cabo / Bloemfontein",
+  "tld": ".za",
+  "phone": "+27",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Afrikáans",
+   "Zulú",
+   "Xhosa"
+  ],
+  "currency": "Rand (ZAR)",
+  "script": "Latino",
+  "plates": "Varían por provincia: blancas/amarillas con código al final (GP Gauteng, WC Western Cape, KZN, EC...).",
+  "coverage": "Gen 2, 3 y 4; cobertura enorme por todo el país.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Líneas amarillas en los bordes y blancas en el centro. Señales de dirección verdes con texto blanco (parecidas a las australianas)."
+   },
+   {
+    "k": "Señales",
+    "v": "Señal de stop octogonal roja; números de carretera en escudos (N1, R62)."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera y de hormigón; muchas veces con 'escaleras' metálicas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con muros altos y alambre de espino, townships con chabolas de chapa, granjas grandes."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Sabana seca (veld), montañas del Cabo, viñedos, bosques en KZN; muy variado."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Cabo Occidental",
+    "text": "Mediterráneo: viñedos, montañas, fynbos, Ciudad del Cabo."
+   },
+   {
+    "name": "Gauteng (Johannesburgo, Pretoria)",
+    "text": "Meseta alta, minas, suburbios con muros."
+   },
+   {
+    "name": "KwaZulu-Natal",
+    "text": "Verde, subtropical, caña de azúcar, zulú."
+   },
+   {
+    "name": "Karoo y Cabo Norte",
+    "text": "Semidesierto, carreteras rectas infinitas."
+   }
+  ],
+  "tips": [
+   "Líneas de borde amarillas + conducir por la izquierda + señales verdes = Sudáfrica.",
+   "Lee el código de la provincia en la matrícula."
+  ],
+  "plonkit": "https://www.plonkit.net/south-africa"
+ },
+ {
+  "id": "ls",
+  "name": "Lesoto",
+  "name_en": "Lesotho",
+  "flag": "🇱🇸",
+  "continent": "africa",
+  "region": "África Austral",
+  "capital": "Maseru",
+  "tld": ".ls",
+  "phone": "+266",
+  "drive": "Izquierda",
+  "languages": [
+   "Sesotho",
+   "Inglés"
+  ],
+  "currency": "Loti (LSL)",
+  "script": "Latino",
+  "plates": "Blancas con texto azul o negro; letra + números (A 1234).",
+  "coverage": "Gen 3 y 4; cobertura en carreteras principales y capital.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Montañas altas peladas, pastos, muy pocos árboles; pastores con mantas y pasamontañas, ponis."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas redondas de piedra con techo de paja (rondavel) y casas de bloques con chapa."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; carreteras de montaña nuevas (chinas) y pistas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tierras bajas (Maseru)",
+    "text": "Oeste, capital y población."
+   },
+   {
+    "name": "Tierras altas",
+    "text": "Este, presas, pasos de montaña."
+   }
+  ],
+  "tips": [
+   "Montañas sin árboles + pastores con mantas = Lesoto."
+  ],
+  "plonkit": "https://www.plonkit.net/lesotho"
+ },
+ {
+  "id": "sz",
+  "name": "Esuatini",
+  "name_en": "Eswatini",
+  "flag": "🇸🇿",
+  "continent": "africa",
+  "region": "África Austral",
+  "capital": "Mbabane",
+  "tld": ".sz",
+  "phone": "+268",
+  "drive": "Izquierda",
+  "languages": [
+   "Suazi",
+   "Inglés"
+  ],
+  "currency": "Lilangeni (SZL)",
+  "script": "Latino",
+  "plates": "Blancas o amarillas con 'SD' o 'ESD' + números.",
+  "coverage": "Gen 3 y 4; país pequeño con buena cobertura.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Colinas verdes, plantaciones de caña y pinos, granito; parecido a Sudáfrica pero más rural."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de bloques con chapa, cabañas de paja en zonas rurales, carteles del rey Mswati."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; líneas de borde amarillas como Sudáfrica."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Highveld (Mbabane)",
+    "text": "Montañas y niebla."
+   },
+   {
+    "name": "Lowveld",
+    "text": "Caña de azúcar, calor."
+   }
+  ],
+  "tips": [
+   "Parece Sudáfrica pero con matrículas SD/ESD y más humilde = Esuatini."
+  ],
+  "plonkit": "https://www.plonkit.net/eswatini"
+ },
+ {
+  "id": "bw",
+  "name": "Botsuana",
+  "name_en": "Botswana",
+  "flag": "🇧🇼",
+  "continent": "africa",
+  "region": "África Austral",
+  "capital": "Gaborone",
+  "tld": ".bw",
+  "phone": "+267",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Setsuana"
+  ],
+  "currency": "Pula (BWP)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro; formato B 123 ABC.",
+  "coverage": "Gen 3 y 4; cobertura principalmente en carreteras principales y ciudades; muchas veces se ve el coche con antena.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Sabana muy llana y seca con arbustos, arena, burros y vacas en la carretera; cielo gigante."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; carreteras rectas con líneas amarillas de borde; bolardos blancos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas bajas de bloques con tejado de chapa, patios con vallas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Gaborone y sureste",
+    "text": "Capital, más población."
+   },
+   {
+    "name": "Kalahari y norte",
+    "text": "Desierto, Okavango, Chobe; casi vacío."
+   }
+  ],
+  "tips": [
+   "Llano, seco, burros en la carretera y conducir por la izquierda = Botsuana."
+  ],
+  "plonkit": "https://www.plonkit.net/botswana"
+ },
+ {
+  "id": "na",
+  "name": "Namibia",
+  "name_en": "Namibia",
+  "flag": "🇳🇦",
+  "continent": "africa",
+  "region": "África Austral",
+  "capital": "Windhoek",
+  "tld": ".na",
+  "phone": "+264",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Afrikáans",
+   "Alemán",
+   "Oshiwambo"
+  ],
+  "currency": "Dólar namibio (NAD)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro; formato N 12345 W (letra final = ciudad).",
+  "coverage": "Gen 3 y 4; muchas pistas de grava con cobertura.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Desierto de arena roja/naranja, montañas peladas, pistas de grava rectas, nadie."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; muchísima grava (C y D roads), señales con números de carretera en escudo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Herencia alemana (Swakopmund, Lüderitz), casas con muros, pueblos remotos."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Windhoek y centro",
+    "text": "Montañas, capital."
+   },
+   {
+    "name": "Costa (Namib)",
+    "text": "Dunas, niebla, Swakopmund."
+   },
+   {
+    "name": "Norte (Ovamboland)",
+    "text": "Más poblado, llano, palmeras makalani."
+   }
+  ],
+  "tips": [
+   "Grava roja y nada alrededor + conducir por la izquierda = Namibia."
+  ],
+  "plonkit": "https://www.plonkit.net/namibia"
+ },
+ {
+  "id": "ke",
+  "name": "Kenia",
+  "name_en": "Kenya",
+  "flag": "🇰🇪",
+  "continent": "africa",
+  "region": "África Oriental",
+  "capital": "Nairobi",
+  "tld": ".ke",
+  "phone": "+254",
+  "drive": "Izquierda",
+  "languages": [
+   "Suajili",
+   "Inglés"
+  ],
+  "currency": "Chelín keniano (KES)",
+  "script": "Latino",
+  "plates": "Blancas (delante) y amarillas (detrás) con texto negro; formato KAA 123A.",
+  "coverage": "Gen 3 y 4 con camioneta pick-up: a menudo se ve parte del coche o un 'snorkel' negro.",
+  "clues": [
+   {
+    "k": "Coche",
+    "v": "Cobertura hecha con pick-ups: fíjate en la caja del coche, barras o snorkel visibles."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; líneas amarillas y blancas; muchas pistas de tierra roja; badenes pintados."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Sabana, acacias, tierra roja, verde en las tierras altas; matatus (minibuses) decorados."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de bloques con anuncios pintados (Safaricom verde), tejados de chapa, iglesias."
+   },
+   {
+    "k": "Idioma",
+    "v": "Inglés y suajili ('Barabara', 'Hoteli', 'Duka')."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Nairobi y tierras altas",
+    "text": "Verde, té, café, montañas."
+   },
+   {
+    "name": "Costa (Mombasa)",
+    "text": "Suajili, musulmán, cocoteros."
+   },
+   {
+    "name": "Rift y oeste",
+    "text": "Lagos, agrícola."
+   },
+   {
+    "name": "Norte",
+    "text": "Desierto, pastores, poca cobertura."
+   }
+  ],
+  "tips": [
+   "Pick-up visible + tierra roja + anuncios verdes de Safaricom = Kenia.",
+   "Uganda es parecida: en Uganda las matrículas empiezan por U y es aún más verde."
+  ],
+  "plonkit": "https://www.plonkit.net/kenya"
+ },
+ {
+  "id": "ug",
+  "name": "Uganda",
+  "name_en": "Uganda",
+  "flag": "🇺🇬",
+  "continent": "africa",
+  "region": "África Oriental",
+  "capital": "Kampala",
+  "tld": ".ug",
+  "phone": "+256",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Suajili",
+   "Luganda"
+  ],
+  "currency": "Chelín ugandés (UGX)",
+  "script": "Latino",
+  "plates": "Blancas (delante) y amarillas (detrás); formato UAA 123A (empieza por U).",
+  "coverage": "Gen 3 y 4 con pick-up; a veces coche visible.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Muy verde, colinas, plátanos (matoke) por todas partes, tierra roja, lago Victoria."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; boda-bodas (moto-taxis) abundantes; pistas rojas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios pintados con anuncios de telefonía (MTN amarillo, Airtel rojo), tejados de chapa."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Kampala y centro",
+    "text": "Colinas, tráfico."
+   },
+   {
+    "name": "Oeste",
+    "text": "Montañas Rwenzori, té, lagos de cráter."
+   },
+   {
+    "name": "Norte",
+    "text": "Más seco, sabana."
+   }
+  ],
+  "tips": [
+   "Matrícula que empieza por U + plátanos + verde = Uganda."
+  ],
+  "plonkit": "https://www.plonkit.net/uganda"
+ },
+ {
+  "id": "rw",
+  "name": "Ruanda",
+  "name_en": "Rwanda",
+  "flag": "🇷🇼",
+  "continent": "africa",
+  "region": "África Oriental",
+  "capital": "Kigali",
+  "tld": ".rw",
+  "phone": "+250",
+  "drive": "Derecha",
+  "languages": [
+   "Kinyarwanda",
+   "Francés",
+   "Inglés"
+  ],
+  "currency": "Franco ruandés (RWF)",
+  "script": "Latino",
+  "plates": "Blancas con texto azul; formato RAB 123A (empieza por R).",
+  "coverage": "Gen 3 y 4; cobertura buena en carreteras principales.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "'País de las mil colinas': terrazas verdes en cada colina, plátanos, nada llano."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la DERECHA (a diferencia de Kenia/Uganda/Tanzania); carreteras muy limpias, bordillos pintados."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Muy limpio y ordenado; casas de ladrillo con chapa; sin bolsas de plástico."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Kigali",
+    "text": "Capital muy limpia y moderna."
+   },
+   {
+    "name": "Norte (volcanes)",
+    "text": "Gorilas, montañas Virunga."
+   },
+   {
+    "name": "Lago Kivu",
+    "text": "Oeste, lago y colinas."
+   }
+  ],
+  "tips": [
+   "Colinas aterrazadas + conducir por la derecha + limpieza = Ruanda."
+  ],
+  "plonkit": "https://www.plonkit.net/rwanda"
+ },
+ {
+  "id": "mg",
+  "name": "Madagascar",
+  "name_en": "Madagascar",
+  "flag": "🇲🇬",
+  "continent": "africa",
+  "region": "Islas",
+  "capital": "Antananarivo",
+  "tld": ".mg",
+  "phone": "+261",
+  "drive": "Derecha",
+  "languages": [
+   "Malgache",
+   "Francés"
+  ],
+  "currency": "Ariary (MGA)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro; números + letras (1234 TAA).",
+  "coverage": "Gen 3; cobertura limitada a carreteras principales y capital.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Tierras altas rojas con arrozales en terrazas, baobabs en el oeste, bosques en el este."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas altas de ladrillo rojo con balcones de madera (tierras altas), chozas de madera en la costa."
+   },
+   {
+    "k": "Idioma",
+    "v": "Malgache (palabras larguísimas con muchas vocales) y francés."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tierras altas (Antananarivo)",
+    "text": "Colinas rojas, arrozales."
+   },
+   {
+    "name": "Costa este",
+    "text": "Verde, húmeda, vainilla."
+   },
+   {
+    "name": "Oeste y sur",
+    "text": "Seco, baobabs, espinos."
+   }
+  ],
+  "tips": [
+   "Casas de ladrillo rojo de dos pisos + arrozales + francés = Madagascar."
+  ],
+  "plonkit": "https://www.plonkit.net/madagascar"
+ },
+ {
+  "id": "st",
+  "name": "Santo Tomé y Príncipe",
+  "name_en": "São Tomé and Príncipe",
+  "flag": "🇸🇹",
+  "continent": "africa",
+  "region": "Islas",
+  "capital": "Santo Tomé",
+  "tld": ".st",
+  "phone": "+239",
+  "drive": "Derecha",
+  "languages": [
+   "Portugués"
+  ],
+  "currency": "Dobra (STN)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro; formato ST-12-34.",
+  "coverage": "Gen 3 y 4; cobertura limitada.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Portugués en África: 'Rua', 'Avenida', 'Bairro'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Selva tropical, cacao, playas, pico volcánico."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera sobre pilotes, edificios coloniales portugueses descoloridos."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Santo Tomé",
+    "text": "Isla principal."
+   },
+   {
+    "name": "Príncipe",
+    "text": "Isla pequeña y selvática."
+   }
+  ],
+  "tips": [
+   "Portugués + selva tropical africana = Santo Tomé."
+  ],
+  "plonkit": "https://www.plonkit.net/sao-tome-and-principe"
+ },
+ {
+  "id": "gh",
+  "name": "Ghana",
+  "name_en": "Ghana",
+  "flag": "🇬🇭",
+  "continent": "africa",
+  "region": "África Occidental",
+  "capital": "Acra",
+  "tld": ".gh",
+  "phone": "+233",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Twi"
+  ],
+  "currency": "Cedi (GHS)",
+  "script": "Latino",
+  "plates": "Blancas (privados) o amarillas (comerciales); formato GR 1234-20 (región + año).",
+  "coverage": "Gen 3 y 4; coche con barras negras en el techo visible a veces; cobertura en el sur sobre todo.",
+  "clues": [
+   {
+    "k": "Coche",
+    "v": "A menudo se ven barras de techo negras del coche de Google."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la derecha; tierra roja/naranja, bordillos pintados; tro-tros (minibuses)."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de bloques con anuncios pintados (MTN amarillo, Vodafone rojo), nombres religiosos en tiendas ('God is Great Shop')."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Sabana en el norte, selva y cacao en el sur, cocoteros en la costa."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Acra y costa",
+    "text": "Capital, Cape Coast, fuertes."
+   },
+   {
+    "name": "Ashanti (Kumasi)",
+    "text": "Selva, cacao."
+   },
+   {
+    "name": "Norte",
+    "text": "Sabana seca, mezquitas, más pobre."
+   }
+  ],
+  "tips": [
+   "Inglés + tiendas con nombres religiosos + tierra roja + MTN amarillo = Ghana (Nigeria es parecida, mira matrículas)."
+  ],
+  "plonkit": "https://www.plonkit.net/ghana"
+ },
+ {
+  "id": "ng",
+  "name": "Nigeria",
+  "name_en": "Nigeria",
+  "flag": "🇳🇬",
+  "continent": "africa",
+  "region": "África Occidental",
+  "capital": "Abuya",
+  "tld": ".ng",
+  "phone": "+234",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Hausa",
+   "Yoruba",
+   "Igbo"
+  ],
+  "currency": "Naira (NGN)",
+  "script": "Latino",
+  "plates": "Blancas con texto azul y el nombre del estado arriba; formato ABC-123-DE.",
+  "coverage": "Gen 3 y 4; cobertura en Lagos, Abuya y algunas carreteras; a menudo con escolta policial visible.",
+  "clues": [
+   {
+    "k": "Coche",
+    "v": "Coche de Google a veces con escolta o visible."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la derecha; tráfico caótico, okadas (motos), keke (tuk-tuks amarillos)."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de bloques, muros altos, anuncios de MTN/Glo/Airtel, iglesias pentecostales enormes."
+   },
+   {
+    "k": "Idioma",
+    "v": "Inglés nigeriano en carteles."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Lagos",
+    "text": "Megaciudad, puentes, tráfico."
+   },
+   {
+    "name": "Abuya",
+    "text": "Capital planificada."
+   },
+   {
+    "name": "Norte (Kano)",
+    "text": "Musulmán, seco, hausa."
+   }
+  ],
+  "tips": [
+   "Nombre del estado en la matrícula (Lagos, FCT Abuja) + keke amarillos = Nigeria."
+  ],
+  "plonkit": "https://www.plonkit.net/nigeria"
+ },
+ {
+  "id": "sn",
+  "name": "Senegal",
+  "name_en": "Senegal",
+  "flag": "🇸🇳",
+  "continent": "africa",
+  "region": "África Occidental",
+  "capital": "Dakar",
+  "tld": ".sn",
+  "phone": "+221",
+  "drive": "Derecha",
+  "languages": [
+   "Francés",
+   "Wolof"
+  ],
+  "currency": "Franco CFA (XOF)",
+  "script": "Latino",
+  "plates": "Blancas o azules con texto negro; formato DK-1234-AB.",
+  "coverage": "Gen 3 y 4; cobertura en Dakar y carreteras principales; a veces coche visible.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Francés en carteles; wolof hablado."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Sabana seca y arenosa, baobabs, llano; Dakar en la costa."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la derecha; arena en los bordes, carteles de 'Car Rapide' pintados; muchos taxis amarillos y negros."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de bloques sin terminar, mezquitas, pintura rosa y amarilla."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Dakar",
+    "text": "Península, costa, edificios altos."
+   },
+   {
+    "name": "Interior",
+    "text": "Sabana, cacahuete, baobabs."
+   },
+   {
+    "name": "Casamance",
+    "text": "Sur, más verde, palmeras."
+   }
+  ],
+  "tips": [
+   "Francés + baobabs + arena = Senegal (Mali es más desértica y con cobertura mínima)."
+  ],
+  "plonkit": "https://www.plonkit.net/senegal"
+ },
+ {
+  "id": "tn",
+  "name": "Túnez",
+  "name_en": "Tunisia",
+  "flag": "🇹🇳",
+  "continent": "africa",
+  "region": "África del Norte",
+  "capital": "Túnez",
+  "tld": ".tn",
+  "phone": "+216",
+  "drive": "Derecha",
+  "languages": [
+   "Árabe",
+   "Francés"
+  ],
+  "currency": "Dinar tunecino (TND)",
+  "script": "Árabe y latino",
+  "plates": "Negras con texto blanco; formato 123 تونس 4567 (con 'Tunis' en árabe en medio).",
+  "coverage": "Gen 3 y 4; cobertura en el norte y costa principalmente.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Árabe y francés en todas las señales."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas blancas con puertas y ventanas azules, mezquitas, olivares."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Mediterráneo al norte, olivos, desierto al sur."
+   },
+   {
+    "k": "Carretera",
+    "v": "Bordillos pintados blanco/negro; señales azules estilo francés."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Túnez, Bizerta)",
+    "text": "Verde, colinas."
+   },
+   {
+    "name": "Sahel tunecino (Susa, Sfax)",
+    "text": "Olivos, costa."
+   },
+   {
+    "name": "Sur",
+    "text": "Desierto, oasis, casas trogloditas."
+   }
+  ],
+  "tips": [
+   "Matrícula negra con árabe en medio + blanco y azul = Túnez."
+  ],
+  "plonkit": "https://www.plonkit.net/tunisia"
+ }
+]

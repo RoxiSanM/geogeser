@@ -1,0 +1,603 @@
+[
+ {
+  "id": "us",
+  "name": "Estados Unidos",
+  "name_en": "United States of America",
+  "flag": "🇺🇸",
+  "continent": "norteamerica",
+  "region": "Norteamérica",
+  "capital": "Washington D.C.",
+  "tld": ".us (se usa .com)",
+  "phone": "+1",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Español"
+  ],
+  "currency": "Dólar estadounidense (USD)",
+  "script": "Latino",
+  "plates": "Una por estado, con diseños y colores distintos; a menudo solo trasera.",
+  "coverage": "Gen 1, 2, 3 y 4 por todo el país; cobertura enorme.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Línea central AMARILLA (doble) y bordes blancos; carreteras anchas; señales de dirección verdes; señal de stop octogonal."
+   },
+   {
+    "k": "Señales",
+    "v": "Escudos de carretera: interestatal (azul/rojo), US (blanco), estatales con formas propias."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera con transformadores; muchos cables."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera con porche, buzones en la calle, garajes enormes, strip malls, banderas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Todo: desierto, llanura, bosque, montaña, costa."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Noreste",
+    "text": "Bosques caducifolios, casas de madera con revestimiento, pueblos antiguos."
+   },
+   {
+    "name": "Sur",
+    "text": "Pinos, humedad, iglesias baptistas, casas bajas."
+   },
+   {
+    "name": "Medio Oeste",
+    "text": "Llano, maíz, silos, cuadrícula perfecta."
+   },
+   {
+    "name": "Oeste",
+    "text": "Desierto, montañas Rocosas, California con palmeras."
+   },
+   {
+    "name": "Noroeste",
+    "text": "Lluvia, abetos gigantes."
+   },
+   {
+    "name": "Alaska",
+    "text": "Montañas enormes, abetos, glaciares, nieve; muy pocas carreteras."
+   },
+   {
+    "name": "Hawái",
+    "text": "Tropical volcánico: montañas verdes escarpadas, lava negra, palmeras, playas."
+   }
+  ],
+  "tips": [
+   "Doble línea amarilla + señal verde + casas de madera = EE.UU. (Canadá es muy parecido: mira kilómetros y francés).",
+   "La forma del escudo de carretera estatal identifica el estado."
+  ],
+  "plonkit": "https://www.plonkit.net/united-states",
+  "extra_slugs": [
+   "alaska",
+   "hawaii"
+  ]
+ },
+ {
+  "id": "ca",
+  "name": "Canadá",
+  "name_en": "Canada",
+  "flag": "🇨🇦",
+  "continent": "norteamerica",
+  "region": "Norteamérica",
+  "capital": "Ottawa",
+  "tld": ".ca",
+  "phone": "+1",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Francés"
+  ],
+  "currency": "Dólar canadiense (CAD)",
+  "script": "Latino",
+  "plates": "Por provincia: Ontario blancas con azul, Quebec blancas con azul y 'Je me souviens', BC blancas con azul, Alberta rojas/blancas.",
+  "coverage": "Gen 2, 3 y 4; cobertura enorme incluso en el norte.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Línea central amarilla como EE.UU. pero límites en km/h. Señales de dirección verdes; stop con 'ARRÊT' en Quebec."
+   },
+   {
+    "k": "Señales",
+    "v": "Escudos de carretera provinciales (corona en Ontario, escudo verde en Quebec)."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera con cables; parecidos a EE.UU."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera o ladrillo, muy parecidas a EE.UU.; más ladrillo en Ontario."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Bosques boreales, praderas, Rocosas, lagos."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Quebec",
+    "text": "Francés en todo, 'Rue', 'Arrêt', casas con escaleras exteriores."
+   },
+   {
+    "name": "Ontario",
+    "text": "Toronto, ladrillo, agrícola al sur."
+   },
+   {
+    "name": "Praderas (Manitoba, Saskatchewan, Alberta)",
+    "text": "Llano infinito, trigo, silos, cuadrícula."
+   },
+   {
+    "name": "Columbia Británica",
+    "text": "Montañas, abetos, lluvia en Vancouver."
+   },
+   {
+    "name": "Atlántico",
+    "text": "Costa, casas de madera de colores, pesca."
+   }
+  ],
+  "tips": [
+   "Parece EE.UU. pero con km/h o francés = Canadá.",
+   "Señal de 'ARRÊT' = Quebec."
+  ],
+  "plonkit": "https://www.plonkit.net/canada"
+ },
+ {
+  "id": "gl",
+  "name": "Groenlandia",
+  "name_en": "Greenland",
+  "flag": "🇬🇱",
+  "continent": "norteamerica",
+  "region": "Territorios y zonas remotas",
+  "capital": "Nuuk",
+  "tld": ".gl",
+  "phone": "+299",
+  "drive": "Derecha",
+  "languages": [
+   "Groenlandés",
+   "Danés"
+  ],
+  "currency": "Corona danesa (DKK)",
+  "script": "Latino",
+  "plates": "Danesas con 'GR' + números.",
+  "coverage": "Gen 3 y 4 solo en algunas ciudades (Nuuk, Ilulissat, Sisimiut).",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Roca pelada, nieve, icebergs, sin árboles; pueblos sin carreteras entre ellos."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera de colores vivos (rojo, azul, amarillo) sobre roca."
+   },
+   {
+    "k": "Idioma",
+    "v": "Groenlandés (palabras larguísimas con q y muchas a) y danés."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Nuuk",
+    "text": "Capital, bloques de pisos."
+   },
+   {
+    "name": "Ilulissat",
+    "text": "Icebergs, turismo."
+   }
+  ],
+  "tips": [
+   "Casas de colores sobre roca + icebergs = Groenlandia."
+  ],
+  "plonkit": "https://www.plonkit.net/greenland"
+ },
+ {
+  "id": "bm",
+  "name": "Bermudas",
+  "name_en": "Bermuda",
+  "flag": "🇧🇲",
+  "continent": "norteamerica",
+  "region": "Territorios y zonas remotas",
+  "capital": "Hamilton",
+  "tld": ".bm",
+  "phone": "+1 441",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés"
+  ],
+  "currency": "Dólar bermudeño (BMD)",
+  "script": "Latino",
+  "plates": "Blancas con números pequeñas.",
+  "coverage": "Gen 3.",
+  "clues": [
+   {
+    "k": "Arquitectura",
+    "v": "Casas de colores pastel con tejados BLANCOS escalonados (para recoger lluvia)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Conducción por la izquierda; carreteras estrechas con muros de piedra caliza."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Subtropical, palmeras, agua turquesa."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Hamilton y St. George",
+    "text": "Ciudad y casco histórico."
+   }
+  ],
+  "tips": [
+   "Tejados blancos escalonados + pastel + izquierda = Bermudas."
+  ],
+  "plonkit": "https://www.plonkit.net/bermuda"
+ },
+ {
+  "id": "mx",
+  "name": "México",
+  "name_en": "Mexico",
+  "flag": "🇲🇽",
+  "continent": "norteamerica",
+  "region": "Norteamérica",
+  "capital": "Ciudad de México",
+  "tld": ".mx",
+  "phone": "+52",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Peso mexicano (MXN)",
+  "script": "Latino",
+  "plates": "Por estado, mayoría blancas con texto negro/verde; formato ABC-12-34.",
+  "coverage": "Gen 2, 3 y 4; cobertura muy amplia.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas y blancas; topes (badenes) por todas partes; señales de dirección verdes; stop con 'ALTO'."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón o madera; cables desordenados."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de bloques pintadas de colores vivos con anuncios de Coca-Cola, Telcel, Oxxo; hierros en el tejado para seguir construyendo; pintura política."
+   },
+   {
+    "k": "Idioma",
+    "v": "Español con nombres como 'Calle', 'Col.' (colonia), 'Oxxo', 'Pemex'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Desierto y cactus al norte, montañas en el centro, selva y palmeras al sur."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Chihuahua, Sonora, Nuevo León)",
+    "text": "Desierto, pick-ups, influencia de EE.UU."
+   },
+   {
+    "name": "Centro (CDMX, Bajío)",
+    "text": "Altiplano, ciudades coloniales, volcanes."
+   },
+   {
+    "name": "Sur (Oaxaca, Chiapas)",
+    "text": "Indígena, montañoso, más pobre."
+   },
+   {
+    "name": "Yucatán",
+    "text": "Llano, calizo, casas mayas, Caribe."
+   }
+  ],
+  "tips": [
+   "'ALTO' en la señal de stop = México (en el resto de Hispanoamérica es 'PARE').",
+   "Oxxo, Telcel y topes = México."
+  ],
+  "plonkit": "https://www.plonkit.net/mexico"
+ },
+ {
+  "id": "gt",
+  "name": "Guatemala",
+  "name_en": "Guatemala",
+  "flag": "🇬🇹",
+  "continent": "norteamerica",
+  "region": "Centroamérica",
+  "capital": "Ciudad de Guatemala",
+  "tld": ".gt",
+  "phone": "+502",
+  "drive": "Derecha",
+  "languages": [
+   "Español",
+   "Lenguas mayas"
+  ],
+  "currency": "Quetzal (GTQ)",
+  "script": "Latino",
+  "plates": "Blancas con texto azul; formato P 123ABC.",
+  "coverage": "Gen 3 y 4; cobertura en gran parte del país.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Volcanes, montañas verdes, milpas (maíz), café, pinos en las tierras altas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de bloques, pintura de partidos políticos y de Tigo (azul) en paredes, tuk-tuks rojos, 'camionetas' (autobuses escolares pintados)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas y blancas; muchos túmulos; señal de 'ALTO' también usada."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Altiplano (Quetzaltenango, Atitlán)",
+    "text": "Indígena maya, trajes tradicionales, frío."
+   },
+   {
+    "name": "Ciudad de Guatemala y centro",
+    "text": "Barrancos, densa."
+   },
+   {
+    "name": "Petén y costa",
+    "text": "Selva al norte, caña y calor al sur."
+   }
+  ],
+  "tips": [
+   "Autobuses escolares pintados de colores (chicken buses) + volcanes = Guatemala."
+  ],
+  "plonkit": "https://www.plonkit.net/guatemala"
+ },
+ {
+  "id": "cr",
+  "name": "Costa Rica",
+  "name_en": "Costa Rica",
+  "flag": "🇨🇷",
+  "continent": "norteamerica",
+  "region": "Centroamérica",
+  "capital": "San José",
+  "tld": ".cr",
+  "phone": "+506",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Colón (CRC)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro y bandera; formato ABC-123 o 123456.",
+  "coverage": "Gen 3 y 4 (cobertura reciente ampliada).",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Muy verde, selva, volcanes, plantaciones de piña y plátano, nubes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas con rejas y tejados de chapa, portones, 'pulperías'."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas de centro y blancas; carreteras estrechas; señal 'ALTO'."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Valle Central (San José)",
+    "text": "Mayoría de la población, café."
+   },
+   {
+    "name": "Guanacaste (noroeste)",
+    "text": "Seco, sabana, playas."
+   },
+   {
+    "name": "Caribe (Limón)",
+    "text": "Afrocaribeño, plátano, lluvia."
+   }
+  ],
+  "tips": [
+   "Centroamérica muy verde con 'ALTO' y sin apenas pobreza visible = Costa Rica."
+  ],
+  "plonkit": "https://www.plonkit.net/costa-rica"
+ },
+ {
+  "id": "pa",
+  "name": "Panamá",
+  "name_en": "Panama",
+  "flag": "🇵🇦",
+  "continent": "norteamerica",
+  "region": "Centroamérica",
+  "capital": "Ciudad de Panamá",
+  "tld": ".pa",
+  "phone": "+507",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Balboa / dólar (PAB, USD)",
+  "script": "Latino",
+  "plates": "Blancas con texto azul y bandera; formato AB1234.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Tropical, selva, canal, rascacielos en la capital."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Rascacielos en Ciudad de Panamá; en el interior casas de bloques con chapa, 'diablos rojos' (buses pintados)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas y blancas; señal 'ALTO'; carretera Panamericana."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Ciudad de Panamá",
+    "text": "Skyline, canal."
+   },
+   {
+    "name": "Interior (Azuero, Chiriquí)",
+    "text": "Ganadería, montañas y café."
+   },
+   {
+    "name": "Caribe (Bocas, Colón)",
+    "text": "Islas, afrocaribeño."
+   }
+  ],
+  "tips": [
+   "Rascacielos tropicales + 'ALTO' = Panamá."
+  ],
+  "plonkit": "https://www.plonkit.net/panama"
+ },
+ {
+  "id": "do",
+  "name": "República Dominicana",
+  "name_en": "Dominican Republic",
+  "flag": "🇩🇴",
+  "continent": "norteamerica",
+  "region": "Caribe",
+  "capital": "Santo Domingo",
+  "tld": ".do",
+  "phone": "+1 809",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Peso dominicano (DOP)",
+  "script": "Latino",
+  "plates": "Blancas con texto azul y bandera; formato A123456.",
+  "coverage": "Gen 3 y 4; cobertura en casi todo el país.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Caribe: palmeras, cañaverales, montañas en el centro, playas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de hormigón o madera pintadas de colores vivos (turquesa, rosa), colmados, 'bancas' de lotería."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas y blancas; motoconchos; señal 'PARE' (no 'ALTO')."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Santo Domingo y sur",
+    "text": "Capital, seco en el suroeste."
+   },
+   {
+    "name": "Cibao (Santiago)",
+    "text": "Valle agrícola, tabaco."
+   },
+   {
+    "name": "Este (Punta Cana)",
+    "text": "Resorts, caña."
+   }
+  ],
+  "tips": [
+   "Caribe hispano con motoconchos y 'PARE' = República Dominicana (Puerto Rico es parecido pero con señales de EE.UU. y 'PARE' también; mira matrículas)."
+  ],
+  "plonkit": "https://www.plonkit.net/dominican-republic"
+ },
+ {
+  "id": "pr",
+  "name": "Puerto Rico",
+  "name_en": "Puerto Rico",
+  "flag": "🇵🇷",
+  "continent": "norteamerica",
+  "region": "Caribe",
+  "capital": "San Juan",
+  "tld": ".pr",
+  "phone": "+1 787",
+  "drive": "Derecha",
+  "languages": [
+   "Español",
+   "Inglés"
+  ],
+  "currency": "Dólar estadounidense (USD)",
+  "script": "Latino",
+  "plates": "Blancas con bandera o diseño; formato ABC-123, estilo EE.UU.",
+  "coverage": "Gen 2, 3 y 4.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Señales de EE.UU. (verdes, línea amarilla) pero en ESPAÑOL: 'PARE', 'Salida'."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de hormigón con rejas de hierro decoradas, pintadas de colores; cadenas estadounidenses (Walgreens)."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Tropical, montañas en el centro, palmeras."
+   }
+  ],
+  "zones": [
+   {
+    "name": "San Juan y norte",
+    "text": "Ciudad, autopistas."
+   },
+   {
+    "name": "Cordillera central",
+    "text": "Montañas, café, carreteras de curvas."
+   },
+   {
+    "name": "Sur y oeste",
+    "text": "Más seco, Ponce, Mayagüez."
+   }
+  ],
+  "tips": [
+   "Señales de EE.UU. en español + Caribe = Puerto Rico."
+  ],
+  "plonkit": "https://www.plonkit.net/puerto-rico"
+ },
+ {
+  "id": "vi",
+  "name": "Islas Vírgenes de EE.UU.",
+  "name_en": "US Virgin Islands",
+  "flag": "🇻🇮",
+  "continent": "norteamerica",
+  "region": "Caribe",
+  "capital": "Charlotte Amalie",
+  "tld": ".vi",
+  "phone": "+1 340",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés"
+  ],
+  "currency": "Dólar estadounidense (USD)",
+  "script": "Latino",
+  "plates": "Blancas con diseño de EE.UU.",
+  "coverage": "Gen 3.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA con coches y señales de EE.UU. (único caso así)."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Islas montañosas caribeñas, casas de colores, cruceros."
+   }
+  ],
+  "zones": [
+   {
+    "name": "St. Thomas, St. Croix, St. John",
+    "text": "Tres islas principales."
+   }
+  ],
+  "tips": [
+   "Señales de EE.UU. + izquierda = Islas Vírgenes de EE.UU."
+  ],
+  "plonkit": "https://www.plonkit.net/us-virgin-islands"
+ }
+]

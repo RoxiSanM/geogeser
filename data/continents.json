@@ -1,0 +1,102 @@
+[
+ {
+  "id": "europa",
+  "name": "Europa",
+  "emoji": "🏰",
+  "order": 1,
+  "colors": {
+   "accent": "#7950e5",
+   "soft": "rgba(121,80,229,.28)"
+  },
+  "regions": [
+   "Europa Occidental",
+   "Europa del Norte",
+   "Europa del Sur",
+   "Europa Central",
+   "Balcanes",
+   "Europa del Este",
+   "Islas y microestados"
+  ]
+ },
+ {
+  "id": "asia",
+  "name": "Asia",
+  "emoji": "🏯",
+  "order": 2,
+  "colors": {
+   "accent": "#e94555",
+   "soft": "rgba(233,69,85,.28)"
+  },
+  "regions": [
+   "Asia Oriental",
+   "Sudeste Asiático",
+   "Asia del Sur",
+   "Asia Central",
+   "Oriente Medio"
+  ]
+ },
+ {
+  "id": "africa",
+  "name": "África",
+  "emoji": "🦒",
+  "order": 3,
+  "colors": {
+   "accent": "#ffdf64",
+   "soft": "rgba(255,223,100,.22)"
+  },
+  "regions": [
+   "África del Norte",
+   "África Occidental",
+   "África Oriental",
+   "África Austral",
+   "Islas"
+  ]
+ },
+ {
+  "id": "norteamerica",
+  "name": "Norteamérica",
+  "emoji": "🗽",
+  "order": 4,
+  "colors": {
+   "accent": "#4f8df5",
+   "soft": "rgba(79,141,245,.28)"
+  },
+  "regions": [
+   "Norteamérica",
+   "Centroamérica",
+   "Caribe",
+   "Territorios y zonas remotas"
+  ]
+ },
+ {
+  "id": "sudamerica",
+  "name": "Sudamérica",
+  "emoji": "🦙",
+  "order": 5,
+  "colors": {
+   "accent": "#0fb3a2",
+   "soft": "rgba(15,179,162,.28)"
+  },
+  "regions": [
+   "Cono Sur",
+   "Zona Andina",
+   "Brasil",
+   "Norte y Caribe"
+  ]
+ },
+ {
+  "id": "oceania",
+  "name": "Oceanía",
+  "emoji": "🏝️",
+  "order": 6,
+  "colors": {
+   "accent": "#97e851",
+   "soft": "rgba(151,232,81,.22)"
+  },
+  "regions": [
+   "Australia y Nueva Zelanda",
+   "Islas del Pacífico",
+   "Territorios australianos"
+  ]
+ }
+]

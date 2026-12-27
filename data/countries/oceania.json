@@ -1,0 +1,305 @@
+[
+ {
+  "id": "au",
+  "name": "Australia",
+  "name_en": "Australia",
+  "flag": "🇦🇺",
+  "continent": "oceania",
+  "region": "Australia y Nueva Zelanda",
+  "capital": "Canberra",
+  "tld": ".au (.com.au)",
+  "phone": "+61",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés"
+  ],
+  "currency": "Dólar australiano (AUD)",
+  "script": "Latino",
+  "plates": "Por estado: NSW amarillas con negro, VIC blancas/azules, QLD verdes/blancas, WA azules, SA blancas con negro.",
+  "coverage": "Gen 2, 3 y 4; cobertura enorme incluido el outback.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Líneas blancas en el centro y bordes; señales de dirección verdes con texto blanco; carreteras rectas interminables."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante rojo (izquierda) y blanco (derecha), de sección plana."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera; en algunas zonas (WA) de acero."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de una planta con tejado de chapa, porches, 'Queenslanders' sobre pilotes; buzones en la calle."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Eucaliptos (gum trees) por todas partes, tierra roja en el outback, costa verde al este."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Nueva Gales del Sur y Victoria",
+    "text": "Sídney, Melbourne; más verde, colinas, viñedos."
+   },
+   {
+    "name": "Queensland",
+    "text": "Tropical al norte, caña, Queenslanders."
+   },
+   {
+    "name": "Australia Occidental",
+    "text": "Perth, aislada, tierra roja, minas."
+   },
+   {
+    "name": "Outback (NT, SA)",
+    "text": "Desierto rojo, arbustos, carreteras rectas, road trains."
+   },
+   {
+    "name": "Tasmania",
+    "text": "Fría, verde, montañas, parecida a Nueva Zelanda."
+   }
+  ],
+  "tips": [
+   "Eucaliptos + conducir por la izquierda + señales verdes = Australia.",
+   "Nueva Zelanda es más verde, montañosa y con helechos; Australia tiene eucaliptos y más sequedad."
+  ],
+  "plonkit": "https://www.plonkit.net/australia"
+ },
+ {
+  "id": "nz",
+  "name": "Nueva Zelanda",
+  "name_en": "New Zealand",
+  "flag": "🇳🇿",
+  "continent": "oceania",
+  "region": "Australia y Nueva Zelanda",
+  "capital": "Wellington",
+  "tld": ".nz (.co.nz)",
+  "phone": "+64",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Maorí"
+  ],
+  "currency": "Dólar neozelandés (NZD)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro; formato ABC123.",
+  "coverage": "Gen 2, 3 y 4; cobertura completa.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Conducción por la IZQUIERDA. Líneas blancas; línea AMARILLA discontinua de prohibido adelantar; señales de dirección verdes/azules; puentes de un solo carril."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con reflectante y una banda negra; frecuentes."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera o hormigón; cables."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera o revestimiento ligero con tejado de chapa, de una planta, muy ordenadas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Verde intenso, ovejas, colinas, helechos, montañas nevadas, fiordos; nombres maoríes (Whanganui, Rotorua)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Isla Norte",
+    "text": "Auckland, volcanes, geotermia, más maorí, playas."
+   },
+   {
+    "name": "Isla Sur",
+    "text": "Alpes del Sur, Queenstown, fiordos, llanura de Canterbury."
+   }
+  ],
+  "tips": [
+   "Nombres maoríes con wh y ng + verde + ovejas = Nueva Zelanda.",
+   "Línea amarilla discontinua junto a la blanca = Nueva Zelanda."
+  ],
+  "plonkit": "https://www.plonkit.net/new-zealand"
+ },
+ {
+  "id": "gu",
+  "name": "Guam",
+  "name_en": "Guam",
+  "flag": "🇬🇺",
+  "continent": "oceania",
+  "region": "Islas del Pacífico",
+  "capital": "Hagåtña",
+  "tld": ".gu",
+  "phone": "+1 671",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Chamorro"
+  ],
+  "currency": "Dólar estadounidense (USD)",
+  "script": "Latino",
+  "plates": "Estilo EE.UU. con 'Guam'.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Señales",
+    "v": "Señales de EE.UU. (verdes, línea amarilla) en un entorno tropical; bases militares."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Tropical, acantilados, hoteles japoneses, tifones."
+   },
+   {
+    "k": "Idioma",
+    "v": "Inglés y chamorro (Hagåtña, con å)."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tumon y Hagåtña",
+    "text": "Hoteles y capital."
+   },
+   {
+    "name": "Sur",
+    "text": "Pueblos chamorros, más rural."
+   }
+  ],
+  "tips": [
+   "EE.UU. tropical en el Pacífico oeste con letra å = Guam."
+  ],
+  "plonkit": "https://www.plonkit.net/guam"
+ },
+ {
+  "id": "mp",
+  "name": "Islas Marianas del Norte",
+  "name_en": "Northern Mariana Islands",
+  "flag": "🇲🇵",
+  "continent": "oceania",
+  "region": "Islas del Pacífico",
+  "capital": "Saipán",
+  "tld": ".mp",
+  "phone": "+1 670",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Chamorro",
+   "Carolinio"
+  ],
+  "currency": "Dólar estadounidense (USD)",
+  "script": "Latino",
+  "plates": "Estilo EE.UU. con 'CNMI' o 'Northern Mariana Islands'.",
+  "coverage": "Gen 3; Saipán principalmente.",
+  "clues": [
+   {
+    "k": "Señales",
+    "v": "Señales de EE.UU. en isla tropical, parecido a Guam pero más pequeño y menos desarrollado."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Tropical, plantaciones abandonadas, restos de la Segunda Guerra Mundial."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Saipán",
+    "text": "Isla principal con cobertura."
+   }
+  ],
+  "tips": [
+   "Como Guam pero más tranquilo y con restos bélicos = Marianas del Norte."
+  ],
+  "plonkit": "https://www.plonkit.net/northern-mariana-islands"
+ },
+ {
+  "id": "as",
+  "name": "Samoa Americana",
+  "name_en": "American Samoa",
+  "flag": "🇦🇸",
+  "continent": "oceania",
+  "region": "Islas del Pacífico",
+  "capital": "Pago Pago",
+  "tld": ".as",
+  "phone": "+1 684",
+  "drive": "Derecha",
+  "languages": [
+   "Inglés",
+   "Samoano"
+  ],
+  "currency": "Dólar estadounidense (USD)",
+  "script": "Latino",
+  "plates": "Estilo EE.UU. con 'American Samoa'.",
+  "coverage": "Gen 3; isla de Tutuila.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Montañas verdes muy escarpadas cayendo al mar, bahía de Pago Pago, selva."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Fale (casas abiertas sin paredes), iglesias enormes, buses de madera pintados."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales de EE.UU."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tutuila",
+    "text": "Única isla con cobertura."
+   }
+  ],
+  "tips": [
+   "Señales de EE.UU. + fale samoanos = Samoa Americana."
+  ],
+  "plonkit": "https://www.plonkit.net/american-samoa"
+ },
+ {
+  "id": "cx",
+  "name": "Isla de Navidad",
+  "name_en": "Christmas Island",
+  "flag": "🇨🇽",
+  "continent": "oceania",
+  "region": "Territorios australianos",
+  "capital": "Flying Fish Cove",
+  "tld": ".cx",
+  "phone": "+61",
+  "drive": "Izquierda",
+  "languages": [
+   "Inglés",
+   "Chino",
+   "Malayo"
+  ],
+  "currency": "Dólar australiano (AUD)",
+  "script": "Latino",
+  "plates": "Australianas.",
+  "coverage": "Gen 3.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Selva tropical, cangrejos rojos, acantilados, mina de fosfato."
+   },
+   {
+    "k": "Señales",
+    "v": "Señales australianas con carteles de cangrejos."
+   },
+   {
+    "k": "Idioma",
+    "v": "Inglés con chino y malayo."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Flying Fish Cove",
+    "text": "Asentamiento principal."
+   }
+  ],
+  "tips": [
+   "Australia tropical con cangrejos rojos y chino = Isla de Navidad."
+  ],
+  "plonkit": "https://www.plonkit.net/christmas-island"
+ }
+]

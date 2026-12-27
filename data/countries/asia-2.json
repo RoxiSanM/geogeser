@@ -1,0 +1,561 @@
+[
+ {
+  "id": "kz",
+  "name": "Kazajistán",
+  "name_en": "Kazakhstan",
+  "flag": "🇰🇿",
+  "continent": "asia",
+  "region": "Asia Central",
+  "capital": "Astaná",
+  "tld": ".kz",
+  "phone": "+7",
+  "drive": "Derecha",
+  "languages": [
+   "Kazajo",
+   "Ruso"
+  ],
+  "currency": "Tenge (KZT)",
+  "script": "Cirílico (en transición al latino)",
+  "plates": "Blancas con bandera azul a la izquierda; formato 123 ABC 02 (número final = región).",
+  "coverage": "Gen 3 y 4; cobertura amplia en carreteras y ciudades.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Cirílico kazajo con letras extra (ә, ғ, қ, ң, ө, ұ, ү, һ) y ruso."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Estepa infinita y llana, cielos enormes, montañas solo en el sureste (Almaty)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Carreteras largas y rectas, señales azules; mucha gravilla al borde."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas bajas de ladrillo o adobe con tejados de chapa azul, bloques soviéticos, Astaná futurista."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Almaty y sureste",
+    "text": "Montañas Tian Shan, manzanos, ciudad verde."
+   },
+   {
+    "name": "Astaná y norte",
+    "text": "Estepa, frío, arquitectura futurista."
+   },
+   {
+    "name": "Oeste (Caspio)",
+    "text": "Desierto, petróleo, Aktau."
+   }
+  ],
+  "tips": [
+   "Cirílico con қ ғ ң ө ұ ү + estepa = Kazajistán.",
+   "Tejados azules de chapa muy comunes."
+  ],
+  "plonkit": "https://www.plonkit.net/kazakhstan"
+ },
+ {
+  "id": "kg",
+  "name": "Kirguistán",
+  "name_en": "Kyrgyzstan",
+  "flag": "🇰🇬",
+  "continent": "asia",
+  "region": "Asia Central",
+  "capital": "Biskek",
+  "tld": ".kg",
+  "phone": "+996",
+  "drive": "Derecha",
+  "languages": [
+   "Kirguís",
+   "Ruso"
+  ],
+  "currency": "Som (KGS)",
+  "script": "Cirílico",
+  "plates": "Blancas con bandera roja a la izquierda; formato 01 KG 123 ABC.",
+  "coverage": "Gen 3 y 4; cobertura en carreteras principales y Biskek.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Cirílico kirguís con ң, ө, ү; ruso también."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas enormes (Tian Shan) nevadas, valles verdes con yurtas y caballos, lago Issyk-Kul."
+   },
+   {
+    "k": "Carretera",
+    "v": "Carreteras de montaña; coches japoneses y alemanes usados; muchas marshrutkas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas bajas con tejados de chapa, portones pintados, bloques soviéticos en Biskek."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Biskek y norte",
+    "text": "Capital con avenidas arboladas, montañas al fondo."
+   },
+   {
+    "name": "Issyk-Kul",
+    "text": "Lago gigante rodeado de montañas."
+   },
+   {
+    "name": "Sur (Osh)",
+    "text": "Valle de Ferganá, uzbeko, más seco."
+   }
+  ],
+  "tips": [
+   "Montañas gigantes por todas partes + cirílico = Kirguistán (Kazajistán es estepa plana)."
+  ],
+  "plonkit": "https://www.plonkit.net/kyrgyzstan"
+ },
+ {
+  "id": "tr",
+  "name": "Turquía",
+  "name_en": "Turkey",
+  "flag": "🇹🇷",
+  "continent": "asia",
+  "region": "Oriente Medio",
+  "capital": "Ankara",
+  "tld": ".tr",
+  "phone": "+90",
+  "drive": "Derecha",
+  "languages": [
+   "Turco"
+  ],
+  "currency": "Lira turca (TRY)",
+  "script": "Latino (ı, ğ, ş, ç, ö, ü)",
+  "plates": "Blancas con franja azul 'TR' a la izquierda; formato 34 ABC 123 (número = provincia; 34 = Estambul).",
+  "coverage": "Gen 3 y 4; cobertura amplia en todo el país.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Turco: ı sin punto, ğ, ş; 'Caddesi', 'Sokak', 'Mahallesi'."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; señales de dirección azules (locales), verdes (autopistas) y marrones (turismo)."
+   },
+   {
+    "k": "Bolardos",
+    "v": "Bolardos blancos con franja negra o reflectante; a menudo también bordillos pintados de blanco y negro."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Bloques de apartamentos de colores con tejados de teja, mezquitas con minaretes finos, banderas rojas enormes."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Meseta central seca, costas verdes del mar Negro, mediterráneo al sur, montañas al este."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Estambul y Mármara",
+    "text": "Megaciudad, Bósforo."
+   },
+   {
+    "name": "Egeo y Mediterráneo",
+    "text": "Olivos, turismo, costa."
+   },
+   {
+    "name": "Anatolia central",
+    "text": "Estepa seca, Capadocia."
+   },
+   {
+    "name": "Mar Negro",
+    "text": "Verde, té, lluvia, casas de madera."
+   },
+   {
+    "name": "Este y sureste",
+    "text": "Montañas, kurdos, más pobre."
+   }
+  ],
+  "tips": [
+   "Número de provincia en la matrícula: 34 Estambul, 06 Ankara, 35 Esmirna, 07 Antalya.",
+   "ı sin punto en los carteles = Turquía (o Azerbaiyán, que no está en el juego)."
+  ],
+  "plonkit": "https://www.plonkit.net/turkey"
+ },
+ {
+  "id": "il",
+  "name": "Israel y Cisjordania",
+  "name_en": "Israel & the West Bank",
+  "flag": "🇮🇱",
+  "continent": "asia",
+  "region": "Oriente Medio",
+  "capital": "Jerusalén / Ramala",
+  "tld": ".il / .ps",
+  "phone": "+972 / +970",
+  "drive": "Derecha",
+  "languages": [
+   "Hebreo",
+   "Árabe"
+  ],
+  "currency": "Nuevo shékel (ILS)",
+  "script": "Hebreo y árabe",
+  "plates": "Israel: AMARILLAS con texto negro (12-345-67). Palestina: blancas o verdes con texto negro y 'P'.",
+  "coverage": "Gen 3 y 4 en Israel; cobertura en Cisjordania más limitada.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Hebreo (letras cuadradas) + árabe + inglés en señales trilingües."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas y amarillas en los bordes; señales de dirección verdes/azules/blancas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Seco, piedra caliza, olivos, desierto del Néguev al sur, verde en el norte (Galilea)."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de piedra beige (Jerusalén), bloques blancos con calentadores solares en el tejado."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tel Aviv y costa",
+    "text": "Moderna, playas, Bauhaus."
+   },
+   {
+    "name": "Jerusalén",
+    "text": "Piedra clara obligatoria en fachadas."
+   },
+   {
+    "name": "Néguev",
+    "text": "Desierto, beduinos."
+   },
+   {
+    "name": "Cisjordania",
+    "text": "Matrículas blancas/verdes, carteles en árabe, pueblos en colinas."
+   }
+  ],
+  "tips": [
+   "Hebreo + matrículas amarillas = Israel; mismo paisaje con matrículas blancas y árabe = Cisjordania."
+  ],
+  "plonkit": "https://www.plonkit.net/israel-west-bank"
+ },
+ {
+  "id": "jo",
+  "name": "Jordania",
+  "name_en": "Jordan",
+  "flag": "🇯🇴",
+  "continent": "asia",
+  "region": "Oriente Medio",
+  "capital": "Amán",
+  "tld": ".jo",
+  "phone": "+962",
+  "drive": "Derecha",
+  "languages": [
+   "Árabe"
+  ],
+  "currency": "Dinar jordano (JOD)",
+  "script": "Árabe",
+  "plates": "Blancas con texto negro y franja verde o bandera; formato 12-34567.",
+  "coverage": "Gen 3 y 4; cobertura razonable en el oeste del país.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Árabe con inglés en señales principales."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Desierto beige y rocoso, colinas peladas, olivos en el norte; Wadi Rum rojo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de piedra caliza blanca/beige con depósitos de agua negros en el tejado; retratos del rey."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas y amarillas; señales azules/verdes con árabe e inglés; bordillos pintados blanco y negro."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Amán y norte",
+    "text": "Colinas blancas, densa."
+   },
+   {
+    "name": "Sur (Petra, Aqaba, Wadi Rum)",
+    "text": "Desierto rojo, montañas."
+   },
+   {
+    "name": "Valle del Jordán",
+    "text": "Agricultura en invernaderos, mar Muerto."
+   }
+  ],
+  "tips": [
+   "Todo beige + depósitos negros en tejados + rey en carteles = Jordania."
+  ],
+  "plonkit": "https://www.plonkit.net/jordan"
+ },
+ {
+  "id": "lb",
+  "name": "Líbano",
+  "name_en": "Lebanon",
+  "flag": "🇱🇧",
+  "continent": "asia",
+  "region": "Oriente Medio",
+  "capital": "Beirut",
+  "tld": ".lb",
+  "phone": "+961",
+  "drive": "Derecha",
+  "languages": [
+   "Árabe",
+   "Francés"
+  ],
+  "currency": "Libra libanesa (LBP)",
+  "script": "Árabe y latino",
+  "plates": "Blancas con franja azul y cedro; texto en árabe y latino.",
+  "coverage": "Gen 3 y 4; cobertura limitada pero presente en gran parte del país.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Árabe y francés mezclados; carteles de calle en ambos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas del Líbano con cedros, costa mediterránea, valle de la Becá."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios de hormigón, muchos con balcones; iglesias y mezquitas juntas; cables caóticos."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Beirut y costa",
+    "text": "Densa, tráfico."
+   },
+   {
+    "name": "Montaña",
+    "text": "Pueblos cristianos, nieve en invierno."
+   },
+   {
+    "name": "Becá",
+    "text": "Valle agrícola, viñedos."
+   }
+  ],
+  "tips": [
+   "Árabe + francés + montañas junto al mar = Líbano."
+  ],
+  "plonkit": "https://www.plonkit.net/lebanon"
+ },
+ {
+  "id": "ae",
+  "name": "Emiratos Árabes Unidos",
+  "name_en": "United Arab Emirates",
+  "flag": "🇦🇪",
+  "continent": "asia",
+  "region": "Oriente Medio",
+  "capital": "Abu Dabi",
+  "tld": ".ae",
+  "phone": "+971",
+  "drive": "Derecha",
+  "languages": [
+   "Árabe",
+   "Inglés"
+  ],
+  "currency": "Dírham (AED)",
+  "script": "Árabe y latino",
+  "plates": "Blancas con texto negro; letra/número de categoría y emirato ('Dubai', 'Abu Dhabi' escrito).",
+  "coverage": "Gen 3 y 4; cobertura amplia en Dubái y Abu Dabi, menos en el norte.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Autopistas enormes, líneas blancas y amarillas, señales de dirección azules/verdes con árabe e inglés; todo nuevo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Rascacielos, villas blancas con muros, palmeras plantadas y regadas; mezquitas."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Desierto de arena naranja, césped artificial regado, dunas; montañas Hajar en el este."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Dubái",
+    "text": "Rascacielos, autopistas de 6 carriles."
+   },
+   {
+    "name": "Abu Dabi",
+    "text": "Más espaciosa, islas, mezquita blanca."
+   },
+   {
+    "name": "Emiratos del norte y este",
+    "text": "Más montañoso y humilde (Fuyaira, Ras al-Jaima)."
+   }
+  ],
+  "tips": [
+   "Emirato escrito en la matrícula + autopistas perfectas + desierto = EAU."
+  ],
+  "plonkit": "https://www.plonkit.net/united-arab-emirates"
+ },
+ {
+  "id": "qa",
+  "name": "Catar",
+  "name_en": "Qatar",
+  "flag": "🇶🇦",
+  "continent": "asia",
+  "region": "Oriente Medio",
+  "capital": "Doha",
+  "tld": ".qa",
+  "phone": "+974",
+  "drive": "Derecha",
+  "languages": [
+   "Árabe",
+   "Inglés"
+  ],
+  "currency": "Riyal catarí (QAR)",
+  "script": "Árabe y latino",
+  "plates": "Blancas con número y 'QATAR' en árabe e inglés; franja granate en algunas.",
+  "coverage": "Gen 3 y 4; cobertura en casi todo el país (es pequeño).",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Desierto totalmente llano y beige, mar turquesa, todo muy nuevo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Rascacielos en Doha, villas blancas, estadios del Mundial 2022."
+   },
+   {
+    "k": "Carretera",
+    "v": "Autopistas con señales azules bilingües; muchas rotondas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Doha",
+    "text": "Casi toda la cobertura y población."
+   },
+   {
+    "name": "Resto",
+    "text": "Desierto plano y zonas industriales."
+   }
+  ],
+  "tips": [
+   "Parecido a EAU pero más llano y con el granate de la bandera en señales = Catar."
+  ],
+  "plonkit": "https://www.plonkit.net/qatar"
+ },
+ {
+  "id": "om",
+  "name": "Omán",
+  "name_en": "Oman",
+  "flag": "🇴🇲",
+  "continent": "asia",
+  "region": "Oriente Medio",
+  "capital": "Mascate",
+  "tld": ".om",
+  "phone": "+968",
+  "drive": "Derecha",
+  "languages": [
+   "Árabe",
+   "Inglés"
+  ],
+  "currency": "Rial omaní (OMR)",
+  "script": "Árabe y latino",
+  "plates": "Amarillas o blancas con texto negro; letra + números en árabe y latino.",
+  "coverage": "Gen 3 y 4; cobertura en carreteras principales y ciudades.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Montañas rocosas marrones (Hajar), wadis, desierto, costa; mucho más natural que EAU."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Edificios blancos o beige de baja altura (ley de alturas), mezquitas, fuertes; retrato del sultán."
+   },
+   {
+    "k": "Carretera",
+    "v": "Carreteras buenas, señales azules/marrones bilingües, bordillos pintados."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Mascate y norte",
+    "text": "Costa, montañas al lado."
+   },
+   {
+    "name": "Interior (Nizwa)",
+    "text": "Oasis, fuertes, palmerales."
+   },
+   {
+    "name": "Dhofar (Salalah)",
+    "text": "Verde en el monzón, cocoteros."
+   }
+  ],
+  "tips": [
+   "Golfo pérsico con montañas y edificios bajos blancos = Omán."
+  ],
+  "plonkit": "https://www.plonkit.net/oman"
+ },
+ {
+  "id": "ge",
+  "name": "Georgia",
+  "name_en": "Georgia",
+  "flag": "🇬🇪",
+  "continent": "asia",
+  "region": "Asia Central",
+  "capital": "Tiflis",
+  "tld": ".ge",
+  "phone": "+995",
+  "drive": "Derecha",
+  "languages": [
+   "Georgiano"
+  ],
+  "currency": "Lari (GEL)",
+  "script": "Georgiano (alfabeto propio, redondeado: ქართული)",
+  "plates": "Blancas con franja azul 'GE' a la izquierda; formato AA-123-AA.",
+  "coverage": "Cobertura oficial reciente (2025), Gen 4. Plonk It aún no tiene guía.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Alfabeto georgiano, único en el mundo: letras redondeadas y con colas, sin mayúsculas. Suele ir con transliteración latina."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Cáucaso: montañas enormes al norte, viñedos en Kajetia, costa del mar Negro al oeste."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Balcones de madera tallada, iglesias ortodoxas de piedra con cúpula cónica, bloques soviéticos."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas; muchas vacas y cerdos en la carretera; hitos y señales estilo soviético."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Tiflis",
+    "text": "Capital, río Kura, balcones de madera."
+   },
+   {
+    "name": "Kajetia (este)",
+    "text": "Viñedos y llanuras."
+   },
+   {
+    "name": "Svaneti y Kazbegi (norte)",
+    "text": "Alta montaña, torres de piedra."
+   },
+   {
+    "name": "Batumi (oeste)",
+    "text": "Costa, subtropical, palmeras."
+   }
+  ],
+  "tips": [
+   "Alfabeto redondeado sin mayúsculas = Georgia. Ni cirílico (Rusia) ni armenio."
+  ],
+  "plonkit": "https://www.plonkit.net/georgia"
+ }
+]

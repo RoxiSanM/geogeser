@@ -1,0 +1,577 @@
+[
+ {
+  "id": "br",
+  "name": "Brasil",
+  "name_en": "Brazil",
+  "flag": "🇧🇷",
+  "continent": "sudamerica",
+  "region": "Brasil",
+  "capital": "Brasilia",
+  "tld": ".br (.com.br)",
+  "phone": "+55",
+  "drive": "Derecha",
+  "languages": [
+   "Portugués"
+  ],
+  "currency": "Real (BRL)",
+  "script": "Latino (ã, õ, ç)",
+  "plates": "Blancas con franja azul Mercosur arriba (nuevas, formato ABC1D23) o grises con ciudad/estado (antiguas, ABC-1234).",
+  "coverage": "Gen 2, 3 y 4; cobertura inmensa.",
+  "clues": [
+   {
+    "k": "Idioma",
+    "v": "Portugués: 'Rua', 'Avenida', 'Não', '-ção'."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas de centro y blancas de borde; muchas carreteras de tierra roja; 'lombadas' (badenes); señales de dirección verdes y marrones."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón con dos 'brazos' o en forma de T, cables desordenados; a veces postes con rayas."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Muros con rejas y verjas eléctricas, casas de ladrillo sin pintar, grafitis, iglesias evangélicas 'Assembleia de Deus'."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Caña y soja en el sur/centro, Amazonas al norte, sertão seco en el noreste, colinas verdes en Minas."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Sur (RS, SC, PR)",
+    "text": "Más europeo, araucarias, colonias alemanas/italianas, más frío."
+   },
+   {
+    "name": "Sudeste (SP, RJ, MG)",
+    "text": "Densidad, colinas, favelas, industria."
+   },
+   {
+    "name": "Nordeste",
+    "text": "Seco (sertão), casas de colores, cocoteros en la costa, pobreza."
+   },
+   {
+    "name": "Norte (Amazonas)",
+    "text": "Selva, ríos, pocas carreteras."
+   },
+   {
+    "name": "Centro-Oeste",
+    "text": "Llano, soja, cerrado, Brasilia."
+   }
+  ],
+  "tips": [
+   "Portugués + muros con rejas + tierra roja = Brasil.",
+   "Matrícula gris antigua con el nombre de la ciudad escrito = localización gratis."
+  ],
+  "plonkit": "https://www.plonkit.net/brazil"
+ },
+ {
+  "id": "ar",
+  "name": "Argentina",
+  "name_en": "Argentina",
+  "flag": "🇦🇷",
+  "continent": "sudamerica",
+  "region": "Cono Sur",
+  "capital": "Buenos Aires",
+  "tld": ".ar (.com.ar)",
+  "phone": "+54",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Peso argentino (ARS)",
+  "script": "Latino",
+  "plates": "Blancas con franja azul Mercosur (AB 123 CD) o negras con texto blanco (antiguas, ABC 123).",
+  "coverage": "Gen 2, 3 y 4; cobertura muy amplia.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas de centro (a menudo dobles) y blancas; carreteras rectas infinitas en la Pampa; señales de dirección verdes/azules."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera o hormigón; en Buenos Aires con muchos cables."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo y hormigón con rejas, aceras anchas con árboles, parrillas; estaciones YPF."
+   },
+   {
+    "k": "Idioma",
+    "v": "Español rioplatense: 'Av.', 'Ruta', nombres de próceres (San Martín, Belgrano)."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Pampa llana, Patagonia esteparia y ventosa, Andes, selva en Misiones, viñedos en Mendoza."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Buenos Aires y Pampa",
+    "text": "Llano, ganadería, pueblos en cuadrícula con árboles."
+   },
+   {
+    "name": "Patagonia",
+    "text": "Estepa seca, viento, grava, lagos al oeste."
+   },
+   {
+    "name": "Noroeste (Salta, Jujuy)",
+    "text": "Desierto de altura, colores, adobe."
+   },
+   {
+    "name": "Mesopotamia (Misiones, Corrientes)",
+    "text": "Tierra roja, yerba mate, selva."
+   },
+   {
+    "name": "Cuyo (Mendoza)",
+    "text": "Viñedos, acequias, Andes."
+   }
+  ],
+  "tips": [
+   "Matrícula negra con texto blanco = Argentina (antigua) o la nueva Mercosur blanca.",
+   "Pueblos en cuadrícula con calles anchas y árboles en la acera = Argentina."
+  ],
+  "plonkit": "https://www.plonkit.net/argentina"
+ },
+ {
+  "id": "uy",
+  "name": "Uruguay",
+  "name_en": "Uruguay",
+  "flag": "🇺🇾",
+  "continent": "sudamerica",
+  "region": "Cono Sur",
+  "capital": "Montevideo",
+  "tld": ".uy (.com.uy)",
+  "phone": "+598",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Peso uruguayo (UYU)",
+  "script": "Latino",
+  "plates": "Blancas con franja azul Mercosur; formato ABC 1234 (primera letra = departamento, S = Montevideo).",
+  "coverage": "Gen 3 y 4; cobertura en todo el país.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Colinas suaves verdes, ganadería, palmeras butiá, eucaliptos; muy tranquilo."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas y blancas; carreteras rurales de grava con arbustos; bolardos blancos con rojo."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas bajas de bloques con rejas, muchas sin terminar; Montevideo con rambla."
+   },
+   {
+    "k": "Idioma",
+    "v": "Español; mate omnipresente."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Montevideo y sur",
+    "text": "Capital, costa, Punta del Este."
+   },
+   {
+    "name": "Interior",
+    "text": "Ganadería, pueblos pequeños, llanuras."
+   }
+  ],
+  "tips": [
+   "Parece Argentina pero más verde, ondulado y pequeño; matrícula con la letra del departamento = Uruguay."
+  ],
+  "plonkit": "https://www.plonkit.net/uruguay"
+ },
+ {
+  "id": "cl",
+  "name": "Chile",
+  "name_en": "Chile",
+  "flag": "🇨🇱",
+  "continent": "sudamerica",
+  "region": "Cono Sur",
+  "capital": "Santiago",
+  "tld": ".cl",
+  "phone": "+56",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Peso chileno (CLP)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro; formato BBBB-12 (4 letras + 2 números).",
+  "coverage": "Gen 2, 3 y 4; cobertura desde Arica hasta Punta Arenas.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas blancas en los bordes y amarillas (o blancas) en el centro; muchos caminos de grava; señales de dirección verdes y azules."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de madera o hormigón; cables frecuentes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de madera o bloques con tejados de chapa, pintadas; rejas; Santiago con rascacielos y Andes al fondo."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Desierto de Atacama (norte), valle central con viñedos, bosques y lagos (sur), Patagonia."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Norte (Atacama)",
+    "text": "Desierto absoluto, minas, costa con niebla."
+   },
+   {
+    "name": "Centro (Santiago, Valparaíso)",
+    "text": "Mediterráneo, viñedos, Andes."
+   },
+   {
+    "name": "Sur (Araucanía, Los Lagos)",
+    "text": "Verde, lluvia, volcanes, casas de madera."
+   },
+   {
+    "name": "Patagonia (Aysén, Magallanes)",
+    "text": "Fiordos, Carretera Austral de grava, estepa."
+   }
+  ],
+  "tips": [
+   "Matrícula de 4 letras + 2 números = Chile.",
+   "País estrecho: si ves desierto con costa es norte; bosques y lluvia es sur."
+  ],
+  "plonkit": "https://www.plonkit.net/chile"
+ },
+ {
+  "id": "pe",
+  "name": "Perú",
+  "name_en": "Peru",
+  "flag": "🇵🇪",
+  "continent": "sudamerica",
+  "region": "Zona Andina",
+  "capital": "Lima",
+  "tld": ".pe",
+  "phone": "+51",
+  "drive": "Derecha",
+  "languages": [
+   "Español",
+   "Quechua",
+   "Aimara"
+  ],
+  "currency": "Sol (PEN)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro y franja azul 'PERÚ' arriba; formato ABC-123.",
+  "coverage": "Gen 3 y 4; cobertura amplia.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas de centro y blancas; muchos mototaxis; bordillos pintados de amarillo/negro."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo sin terminar con hierros, pintura política en paredes, adobe en la sierra."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Costa desértica (sin lluvia, gris), sierra andina con terrazas, selva al este."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón; en Lima con muchos cables."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Costa (Lima, Trujillo)",
+    "text": "Desierto gris, niebla, caña."
+   },
+   {
+    "name": "Sierra (Cusco, Arequipa)",
+    "text": "Andes, adobe, terrazas, quechua."
+   },
+   {
+    "name": "Selva (Iquitos, Pucallpa)",
+    "text": "Amazonas, mototaxis, madera."
+   }
+  ],
+  "tips": [
+   "Franja azul con 'PERÚ' en la matrícula = Perú.",
+   "Desierto gris junto al mar con casas sin terminar = costa peruana."
+  ],
+  "plonkit": "https://www.plonkit.net/peru"
+ },
+ {
+  "id": "bo",
+  "name": "Bolivia",
+  "name_en": "Bolivia",
+  "flag": "🇧🇴",
+  "continent": "sudamerica",
+  "region": "Zona Andina",
+  "capital": "Sucre / La Paz",
+  "tld": ".bo",
+  "phone": "+591",
+  "drive": "Derecha",
+  "languages": [
+   "Español",
+   "Quechua",
+   "Aimara"
+  ],
+  "currency": "Boliviano (BOB)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro y 'BOLIVIA'; formato 1234 ABC.",
+  "coverage": "Gen 3 y 4; cobertura en carreteras principales y ciudades.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Altiplano seco y alto (La Paz, Oruro), montañas, salar; valles (Cochabamba); llanura tropical (Santa Cruz)."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Ladrillo visto sin terminar por todas partes, 'cholets' de colores en El Alto, pintura política (MAS azul)."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas y blancas, muchas pistas; minibuses y 'trufis'."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Altiplano (La Paz, El Alto)",
+    "text": "Alto, seco, ladrillo rojo."
+   },
+   {
+    "name": "Valles (Cochabamba, Sucre)",
+    "text": "Templado, colonial."
+   },
+   {
+    "name": "Oriente (Santa Cruz)",
+    "text": "Tropical, llano, soja, más próspero."
+   }
+  ],
+  "tips": [
+   "Ladrillo rojo sin terminar + altiplano = Bolivia."
+  ],
+  "plonkit": "https://www.plonkit.net/bolivia"
+ },
+ {
+  "id": "ec",
+  "name": "Ecuador",
+  "name_en": "Ecuador",
+  "flag": "🇪🇨",
+  "continent": "sudamerica",
+  "region": "Zona Andina",
+  "capital": "Quito",
+  "tld": ".ec",
+  "phone": "+593",
+  "drive": "Derecha",
+  "languages": [
+   "Español",
+   "Quichua"
+  ],
+  "currency": "Dólar estadounidense (USD)",
+  "script": "Latino",
+  "plates": "Blancas con texto negro y franja/bandera arriba; formato ABC-1234 (primera letra = provincia).",
+  "coverage": "Gen 3 y 4; cobertura amplia incluidas Galápagos.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Andes con volcanes, plátanos y cacao en la costa, selva al este."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas y blancas; carreteras muy buenas (nuevas); señales verdes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de bloques sin terminar, pintura de colores vivos, tiendas con nombres pintados."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Sierra (Quito, Cuenca)",
+    "text": "Volcanes, páramo, colonial."
+   },
+   {
+    "name": "Costa (Guayaquil)",
+    "text": "Calor, plátano, caña."
+   },
+   {
+    "name": "Oriente",
+    "text": "Amazonas."
+   },
+   {
+    "name": "Galápagos",
+    "text": "Volcánico, iguanas, muy limpio."
+   }
+  ],
+  "tips": [
+   "Parece Colombia o Perú: las matrículas con bandera arriba y carreteras nuevas apuntan a Ecuador."
+  ],
+  "plonkit": "https://www.plonkit.net/ecuador"
+ },
+ {
+  "id": "co",
+  "name": "Colombia",
+  "name_en": "Colombia",
+  "flag": "🇨🇴",
+  "continent": "sudamerica",
+  "region": "Norte y Caribe",
+  "capital": "Bogotá",
+  "tld": ".co",
+  "phone": "+57",
+  "drive": "Derecha",
+  "languages": [
+   "Español"
+  ],
+  "currency": "Peso colombiano (COP)",
+  "script": "Latino",
+  "plates": "AMARILLAS con texto negro y la ciudad escrita abajo; formato ABC 123.",
+  "coverage": "Gen 3 y 4; cobertura amplia.",
+  "clues": [
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas (centro) y blancas; muchas motos; señales de dirección azules/verdes."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas de ladrillo rojo visto (muy típico), rejas, pintura de colores en pueblos; tiendas con Postobón y Águila."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Montañas verdes (tres cordilleras), café, plátanos, llanos al este, Caribe al norte."
+   },
+   {
+    "k": "Postes",
+    "v": "Postes de hormigón, cables numerosos."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Andes (Bogotá, Medellín)",
+    "text": "Ladrillo rojo, montañas, café."
+   },
+   {
+    "name": "Caribe (Cartagena, Barranquilla)",
+    "text": "Calor, colores, música."
+   },
+   {
+    "name": "Pacífico y Amazonía",
+    "text": "Selva, poca cobertura."
+   },
+   {
+    "name": "Llanos",
+    "text": "Llanura ganadera."
+   }
+  ],
+  "tips": [
+   "Matrícula amarilla con el nombre de la ciudad = Colombia (y te dice dónde estás).",
+   "Ladrillo rojo visto + montañas verdes = Colombia."
+  ],
+  "plonkit": "https://www.plonkit.net/colombia"
+ },
+ {
+  "id": "cw",
+  "name": "Curazao",
+  "name_en": "Curaçao",
+  "flag": "🇨🇼",
+  "continent": "sudamerica",
+  "region": "Norte y Caribe",
+  "capital": "Willemstad",
+  "tld": ".cw",
+  "phone": "+599",
+  "drive": "Derecha",
+  "languages": [
+   "Papiamento",
+   "Neerlandés",
+   "Inglés"
+  ],
+  "currency": "Florín antillano (ANG)",
+  "script": "Latino",
+  "plates": "Blancas o amarillas con 'Curaçao' y números.",
+  "coverage": "Gen 3 y 4.",
+  "clues": [
+   {
+    "k": "Arquitectura",
+    "v": "Casas coloniales holandesas pintadas de colores pastel con tejados rojos."
+   },
+   {
+    "k": "Paisaje",
+    "v": "Seco, cactus, muy ventoso, agua turquesa."
+   },
+   {
+    "k": "Idioma",
+    "v": "Papiamento (parece una mezcla de español y portugués: 'kaya' = calle) y neerlandés."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Willemstad",
+    "text": "Casas de colores en el puerto."
+   },
+   {
+    "name": "Banda Abou (oeste)",
+    "text": "Rural, playas."
+   }
+  ],
+  "tips": [
+   "Casas holandesas de colores + cactus + papiamento = Curazao."
+  ],
+  "plonkit": "https://www.plonkit.net/curacao"
+ },
+ {
+  "id": "py",
+  "name": "Paraguay",
+  "name_en": "Paraguay",
+  "flag": "🇵🇾",
+  "continent": "sudamerica",
+  "region": "Cono Sur",
+  "capital": "Asunción",
+  "tld": ".py",
+  "phone": "+595",
+  "drive": "Derecha",
+  "languages": [
+   "Español",
+   "Guaraní"
+  ],
+  "currency": "Guaraní (PYG)",
+  "script": "Latino",
+  "plates": "Mercosur: blancas con franja azul arriba y 'PARAGUAY'; formato AAAA 123. Antiguas: blancas o amarillas con 3 letras y 3 cifras.",
+  "coverage": "Cobertura oficial reciente (2025), Gen 4. Plonk It aún no tiene guía.",
+  "clues": [
+   {
+    "k": "Paisaje",
+    "v": "Muy llano, tierra roja, palmeras y pastos; el Chaco (oeste) es seco y casi vacío."
+   },
+   {
+    "k": "Carretera",
+    "v": "Líneas amarillas centrales y blancas en los bordes; calles de tierra roja o empedradas en los pueblos."
+   },
+   {
+    "k": "Idioma",
+    "v": "Español con guaraní: topónimos con 'y', 'ñ', 'ú' (Ñemby, Caacupé, Ypacaraí)."
+   },
+   {
+    "k": "Arquitectura",
+    "v": "Casas bajas de ladrillo con galerías y rejas; muros con publicidad pintada; termo de tereré en mano."
+   }
+  ],
+  "zones": [
+   {
+    "name": "Región Oriental",
+    "text": "Asunción, Ciudad del Este, verde y poblada."
+   },
+   {
+    "name": "Chaco (oeste)",
+    "text": "Seco, carretera Transchaco recta, colonias menonitas."
+   }
+  ],
+  "tips": [
+   "Tierra roja + palmeras + nombres guaraníes con 'y' = Paraguay (Argentina y Brasil quedan alrededor)."
+  ],
+  "plonkit": "https://www.plonkit.net/paraguay"
+ }
+]
