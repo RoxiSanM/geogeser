@@ -10,24 +10,35 @@
 
   /* ---------- SVG: dibujos esquemáticos ---------- */
   const SVG = {};
+  const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16), f = c => Math.max(0, Math.min(255, Math.round(c * k))); return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`; };
   SVG.bollard = b => {
-    const W = 70, H = 130, cx = 35, top = 12, bot = 112;
-    let w = { rect: 22, flat: 30, thin: 12, taper: 22, bevel: 22, low: 36 }[b.shape] || 22;
-    let h = b.shape === "low" ? 50 : bot - top;
-    const y0 = bot - h;
-    let body;
-    if (b.shape === "taper") body = `<path d="M${cx - w / 2 + 3} ${y0} h${w - 6} l4 ${h} h-${w + 2} z" fill="${b.body}"/>`;
-    else if (b.shape === "bevel") body = `<path d="M${cx - w / 2} ${y0 + 10} l${w} -10 v${h - 10} h-${w} z" fill="${b.body}"/>`;
-    else body = `<rect x="${cx - w / 2}" y="${y0}" width="${w}" height="${h}" rx="${b.shape === "thin" ? 4 : 3}" fill="${b.body}"/>`;
-    let parts = "";
-    if (b.cap) parts += `<rect x="${cx - w / 2}" y="${y0}" width="${w}" height="${b.cap.h}" rx="3" fill="${b.cap.color}"/>`;
-    (b.bands || []).forEach(bd => parts += `<rect x="${cx - w / 2 - 1}" y="${y0 + bd.y}" width="${w + 2}" height="${bd.h}" fill="${bd.color}"/>`);
+    const W = 110, H = 150, bot = 126, cx = 48;
+    const spec = { rect: [24, 112], flat: [34, 112], thin: [13, 112], taper: [24, 112], bevel: [26, 112], low: [36, 56] }[b.shape] || [24, 112];
+    const w = spec[0], h = spec[1], y0 = bot - h, x0 = cx - w / 2, x1 = cx + w / 2;
+    const sw = b.shape === "flat" ? 7 : b.shape === "thin" ? 6 : Math.round(w * .45), sk = 4; // side-face width, skew up
+    const tTop = b.shape === "taper" ? 3 : 0;  // taper: narrower top
+    const bev = b.shape === "bevel" || b.shape === "taper" ? 9 : b.shape === "low" ? 0 : 5; // bevel height on front face
+    const body = b.body, side = shade(body, .72), topc = shade(body, 1.08 > 1 && body === "#f4f4f4" ? 1 : .9);
+    const uid = "b" + b.id;
+    // front face polygon: top edge slanted (bevel), taper narrows top
+    const fl = x0 + tTop, fr = x1 - tTop;
+    const front = `M${fl} ${y0 + bev} L${fr} ${y0} L${x1} ${bot} L${x0} ${bot} Z`;
+    const sidep = `M${fr} ${y0} L${fr + sw} ${y0 - sk} L${x1 + sw} ${bot - sk} L${x1} ${bot} Z`;
+    const topp = `M${fl} ${y0 + bev} L${fr} ${y0} L${fr + sw} ${y0 - sk} L${fl + sw} ${y0 + bev - sk} Z`;
+    let s = `<defs><linearGradient id="${uid}g" x1="0" x2="1"><stop offset="0" stop-color="${body}"/><stop offset=".7" stop-color="${body}"/><stop offset="1" stop-color="${shade(body, .88)}"/></linearGradient><clipPath id="${uid}f"><path d="${front}"/></clipPath><clipPath id="${uid}s"><path d="${sidep}"/></clipPath></defs>`;
+    s += `<ellipse cx="${cx + 8}" cy="${bot + 4}" rx="${w / 2 + sw + 14}" ry="7" fill="rgba(0,0,0,.35)"/>`;
+    s += `<ellipse cx="${cx + 4}" cy="${bot + 2}" rx="${w / 2 + sw + 22}" ry="9" fill="#4e8a3a" opacity=".55"/>` + [...Array(9)].map((_, i) => { const gx = cx - 26 + i * 7, gh = 4 + (i * 5) % 5; return `<path d="M${gx} ${bot + 6} q1 -${gh} 2.5 -${gh + 2}" stroke="#6fb24e" stroke-width="1.2" fill="none" opacity=".8"/>`; }).join("");
+    s += `<path d="${sidep}" fill="${side}"/><path d="${front}" fill="url(#${uid}g)"/><path d="${topp}" fill="${b.cap ? shade(b.cap.color, 1.6) : shade(body, .96)}"/>`;
+    const band = (y, hh, color) => `<rect x="${x0 - 1}" y="${y0 + y}" width="${w + 2}" height="${hh}" fill="${color}" clip-path="url(#${uid}f)"/><path d="M${fr} ${y0 + y} L${fr + sw} ${y0 + y - sk} L${fr + sw} ${y0 + y + hh - sk} L${fr} ${y0 + y + hh} Z" fill="${shade(color, .7)}" clip-path="url(#${uid}s)"/>`;
+    if (b.cap) s += band(-2, b.cap.h + bev + 2, b.cap.color);
+    (b.bands || []).forEach(bd => s += band(bd.y, bd.h, bd.color));
     (b.refl || []).forEach(r => {
-      const rw = r.w || Math.max(6, w - 8);
-      if (r.shape === "circle") parts += `<circle cx="${cx}" cy="${y0 + r.y + r.h / 2}" r="${r.h / 2}" fill="${r.color}"/>`;
-      else parts += `<rect x="${cx - rw / 2}" y="${y0 + r.y}" width="${rw}" height="${r.h}" rx="1.5" fill="${r.color}"/>`;
+      const rw = r.w || Math.max(6, w - 10), ry = y0 + r.y + bev;
+      if (r.shape === "circle") s += `<circle cx="${cx}" cy="${ry + r.h / 2}" r="${r.h / 2}" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/><circle cx="${cx - r.h / 6}" cy="${ry + r.h / 3}" r="${r.h / 6}" fill="#fff" opacity=".6"/>`;
+      else s += `<rect x="${cx - rw / 2}" y="${ry}" width="${rw}" height="${r.h}" rx="1.2" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/><rect x="${cx - rw / 2 + 1.2}" y="${ry + 1.2}" width="${Math.max(1.5, rw * .25)}" height="${r.h - 2.4}" rx=".8" fill="#fff" opacity=".45"/>`;
     });
-    return `<svg viewBox="0 0 ${W} ${H}" width="70" height="130"><rect x="4" y="${bot}" width="62" height="6" rx="2" fill="#3b3470"/><rect x="${cx - w / 2 + 2}" y="${y0 + 2}" width="${w}" height="${h}" rx="3" fill="rgba(0,0,0,.35)"/>${body}${parts}</svg>`;
+    s += `<path d="${front}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width=".8"/><path d="${sidep}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width=".8"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" width="110" height="150">${s}</svg>`;
   };
   SVG.pole = p => {
     const W = 110, H = 170, cx = 55, top = 18, bot = 160;
@@ -262,7 +273,8 @@
     let items = D.metas[key];
     if (q) items = items.filter(m => m.name.toLowerCase().includes(q) || m.countries.some(id => byId[id] && (byId[id].name.toLowerCase().includes(q) || id === q)));
     const g = el("div", { class: "grid wide" });
-    items.forEach(m => g.appendChild(el("div", { class: "card meta-card" }, `<div class="svgbox">${SVG[fn](m)}</div><h3>${esc(m.name)}</h3><div class="desc">${esc(m.desc)}</div>${flagsOf(m.countries)}${m.back ? `<div class="muted" style="font-size:12px;margin-top:6px">Por detrás: ${esc(m.back)}</div>` : ""}`)));
+    const twin = ["bollard", "plate"].includes(fn);
+    items.forEach(m => g.appendChild(el("div", { class: "card meta-card" }, `<div class="svgbox${twin ? " twin" : ""}">${twin ? `<div class="v"><div class="sv">${SVG[fn](m)}</div><span>Dibujo</span></div><div class="v map ${fn}"><div class="sv">${SVG[fn](m)}</div><span>${fn === "plate" ? "En el mapa (Google la difumina)" : "En el mapa, de lejos"}</span></div>` : SVG[fn](m)}</div><h3>${esc(m.name)}</h3><div class="desc">${esc(m.desc)}</div>${flagsOf(m.countries)}${m.back ? `<div class="muted" style="font-size:12px;margin-top:6px">Por detrás: ${esc(m.back)}</div>` : ""}`)));
     main.appendChild(g);
     bar.querySelector(".search").addEventListener("input", e => { state.q = e.target.value; const pos = e.target.selectionStart; render(); const i2 = main.querySelector(".search"); i2.focus(); i2.setSelectionRange(pos, pos); });
   }

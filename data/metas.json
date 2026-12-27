@@ -326,25 +326,25 @@
    "countries": [
     "hu"
    ],
-   "desc": "Blanco con una banda roja ancha a media altura; reflectante dentro de la banda.",
-   "shape": "rect",
+   "desc": "Blanco, plano y con la cabeza biselada; banda negra a media altura con un reflectante rojo estrecho y vertical delante.",
+   "shape": "bevel",
    "body": "#f4f4f4",
    "bands": [
     {
      "y": 22,
-     "h": 24,
-     "color": "#e02020"
+     "h": 28,
+     "color": "#111"
     }
    ],
    "refl": [
     {
-     "y": 28,
-     "h": 12,
-     "color": "#fff",
-     "w": 8
+     "y": 27,
+     "h": 17,
+     "color": "#e02020",
+     "w": 7
     }
    ],
-   "back": "Igual."
+   "back": "Reflectante blanco en la misma banda negra."
   },
   {
    "id": "cz",
