@@ -43,6 +43,8 @@ Cada guía de continente tiene: portada, cómo usar la guía, zonas, tabla resum
 
 ## Web interactiva (carpeta `web/`)
 
+Publicada en https://roxisanm.github.io/geogeser/ (GitHub Pages, rama `gh-pages` = contenido de `web/`). Para actualizarla tras regenerar la web: `git subtree split --prefix web -b gh-pages && git push -f origin gh-pages`.
+
 `web/index.html` es una app de una sola página (sin servidor): ábrela con doble clic. Tiene los 118 países con ficha, fotos y pistas; dibujos esquemáticos en SVG de bolardos, postes, líneas de carretera, matrículas, coches de Google, señales de STOP y chevrones (definidos por parámetros en `data/metas.json`); la sección Fundamentos; y un quiz (bandera, dominio, prefijo, capital, bolardo, matrícula, coche, chevrón → país) con racha guardada en el navegador.
 
 - Fuentes: `web/src/app.js` (dibujos SVG, vistas, quiz) y `web/src/style.css` (tema GeoGuessr).
