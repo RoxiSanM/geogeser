@@ -265,7 +265,7 @@
       const opts = new Set([answer.id]);
       const same = pool.filter(c => c.continent === answer.continent && c.id !== answer.id);
       while (opts.size < 4) opts.add(rnd(same.length >= 3 ? same : pool).id);
-      quiz.cur = { prompt, answer: answer.id, opts: [...opts].sort(() => Math.random() - .5).map(id => ({ id, label: `${byId[id].flag} ${byId[id].name}` })) };
+      quiz.cur = { prompt, answer: answer.id, opts: [...opts].sort(() => Math.random() - .5).map(id => ({ id, label: m === "flag" ? byId[id].name : `${byId[id].flag} ${byId[id].name}` })) };
     } else {
       const kind = META_KINDS.find(k => k[0] === m);
       pool = D.metas[m].filter(x => x.countries.length);
