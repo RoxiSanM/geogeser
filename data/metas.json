@@ -5,38 +5,57 @@
    "name": "Francia",
    "countries": [
     "fr",
-    "sn",
-    "ad"
+    "sn"
    ],
-   "desc": "Blanco, plano y ancho, con un reflectante rojo rectangular cerca de la cabeza. Senegal usa el mismo diseño.",
-   "shape": "flat",
+   "desc": "Poste blanco cilíndrico y fino, con la punta en forma de cono y una banda reflectante roja (a veces gris) que da toda la vuelta a un cuarto de la altura. Es inconfundible frente a los postes planos de sus vecinos; Senegal usa el mismo.",
+   "w": 15,
+   "h": 112,
+   "top": "point",
+   "taper": 0,
+   "side": 3,
+   "round": true,
    "body": "#f4f4f4",
-   "refl": [
+   "bands": [
     {
-     "y": 14,
+     "y": 27,
      "h": 16,
      "color": "#e02020"
     }
    ],
-   "back": "Blanco con reflectante blanco."
+   "back": "Igual que por delante: al ser redondo y la banda rodear todo el poste, se ve el mismo cilindro blanco con la banda roja o gris."
   },
   {
    "id": "es",
    "name": "España",
    "countries": [
-    "es"
+    "es",
+    "ad"
    ],
-   "desc": "Blanco, hueco, con reflectante amarillo-naranja delante y dos puntos blancos detrás.",
-   "shape": "rect",
+   "desc": "Poste blanco muy fino y plano, hueco (la parte alta suele verse cortada o abierta), con un parche negro cerca de la cabeza y dentro una barra vertical reflectante amarillo-naranja. Andorra (y la zona española junto a su frontera) usa una variante blanca con el reflectante naranja casi cuadrado.",
+   "w": 11,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 3,
    "body": "#f4f4f4",
-   "refl": [
+   "bands": [
     {
      "y": 16,
-     "h": 14,
+     "h": 26,
+     "color": "#111",
+     "slant": 3
+    }
+   ],
+   "refl": [
+    {
+     "y": 18,
+     "h": 17,
+     "w": 4,
+     "shape": "vrect",
      "color": "#f6a300"
     }
    ],
-   "back": "Dos puntos blancos redondos."
+   "back": "El mismo parche negro con dos puntos blancos redondos, uno sobre otro (a veces la trasera va lisa, sin nada)."
   },
   {
    "id": "pt",
@@ -44,17 +63,32 @@
    "countries": [
     "pt"
    ],
-   "desc": "Muy parecido al español, pero el reflectante amarillo suele ir en una cabeza biselada y es más estrecho.",
-   "shape": "bevel",
-   "body": "#f4f4f4",
-   "refl": [
+   "desc": "Poste gris claro (hormigón), con forma de cuña: algo más ancho arriba que abajo y con la cabeza cortada en diagonal. Bajo una fina franja clara lleva un parche negro paralelo al corte y dentro un pequeño reflectante blanco vertical (a veces naranja oscuro, nunca el amarillo vivo de España).",
+   "w": 14,
+   "h": 112,
+   "top": "slant",
+   "taper": -2,
+   "side": 5,
+   "body": "#dcdcd6",
+   "bands": [
     {
-     "y": 12,
-     "h": 12,
-     "color": "#f6c000"
+     "y": 6,
+     "h": 30,
+     "color": "#111",
+     "slant": 7
     }
    ],
-   "back": "Dos puntos blancos."
+   "refl": [
+    {
+     "y": 10,
+     "h": 17,
+     "w": 4,
+     "shape": "vrect",
+     "color": "#fff",
+     "dx": -1
+    }
+   ],
+   "back": "El mismo parche negro con un reflectante blanco pequeño; también existe una variante plana con un reflectante blanco ancho."
   },
   {
    "id": "it",
@@ -64,47 +98,61 @@
     "sm",
     "al"
    ],
-   "desc": "Blanco con cabeza negra y reflectante rojo rectangular delante. Albania y San Marino usan el mismo.",
-   "shape": "rect",
+   "desc": "Poste blanco de sección triangular (se ve bien la cara lateral), con la cabeza cortada en diagonal y pintada de negro; dentro de la cabeza negra va un reflectante rojo rectangular vertical. San Marino y Albania usan el mismo.",
+   "w": 13,
+   "h": 112,
+   "top": "slant",
+   "taper": 0,
+   "side": 7,
    "body": "#f4f4f4",
    "cap": {
-    "h": 12,
-    "color": "#111"
+    "h": 20,
+    "color": "#151515",
+    "slant": 6
    },
    "refl": [
     {
-     "y": 20,
-     "h": 14,
+     "y": 1,
+     "h": 18,
+     "w": 6,
+     "shape": "vrect",
      "color": "#e02020"
     }
    ],
-   "back": "Reflectante blanco."
+   "back": "La misma cabeza negra con un reflectante blanco o gris claro vertical."
   },
   {
    "id": "de",
    "name": "Alemania",
    "countries": [
-    "de"
+    "de",
+    "lu"
    ],
-   "desc": "Blanco, trapezoidal, con banda negra a media altura y un reflectante rectangular dentro de la banda.",
-   "shape": "taper",
+   "desc": "Poste blanco de sección trapezoidal, con una banda negra inclinada (más baja hacia la izquierda) en el tercio superior y dentro un reflectante blanco vertical y estrecho (naranja cerca de cruces). A menudo lleva una placa con el número de carretera encima y un añadido azul en el lateral. Luxemburgo usa el mismo modelo.",
+   "w": 11,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 6,
    "body": "#f4f4f4",
    "bands": [
     {
-     "y": 30,
-     "h": 22,
-     "color": "#111"
+     "y": 22,
+     "h": 28,
+     "color": "#111",
+     "slant": 7
     }
    ],
    "refl": [
     {
-     "y": 34,
-     "h": 14,
-     "color": "#fff",
-     "w": 8
+     "y": 23,
+     "h": 20,
+     "w": 4,
+     "shape": "vrect",
+     "color": "#fff"
     }
    ],
-   "back": "Dos puntos blancos redondos en la banda negra."
+   "back": "La misma banda negra inclinada pero con dos reflectantes blancos redondos, uno sobre otro (es lo que se ve en los postes del lado izquierdo de la carretera)."
   },
   {
    "id": "at",
@@ -112,22 +160,27 @@
    "countries": [
     "at"
    ],
-   "desc": "Blanco con cabeza negra, reflectante rojo estrecho delante y dos rectángulos blancos detrás.",
-   "shape": "rect",
-   "body": "#f4f4f4",
+   "desc": "Poste blanco cilíndrico y delgado con una cabeza negra en forma de manguito (a menudo con un pequeño pezón oscuro encima) y, justo debajo, un reflectante rojo oscuro o gris, estrecho y vertical. Frente a Eslovenia (rojo vivo) el rojo austriaco es apagado; frente a Alemania, Austria lleva cabeza negra.",
+   "back": "Dos rectángulos blancos pequeños, uno encima de otro, bajo la cabeza negra.",
+   "w": 18,
+   "h": 112,
+   "top": "flat",
+   "taper": 1,
+   "round": true,
+   "body": "#f2f2f2",
    "cap": {
-    "h": 10,
-    "color": "#111"
+    "h": 14,
+    "color": "#161616"
    },
    "refl": [
     {
-     "y": 18,
-     "h": 18,
-     "color": "#e02020",
-     "w": 7
+     "y": 24,
+     "h": 26,
+     "w": 5,
+     "color": "#a81c1c",
+     "shape": "vrect"
     }
-   ],
-   "back": "Dos rectángulos blancos."
+   ]
   },
   {
    "id": "ch",
@@ -136,25 +189,30 @@
     "ch",
     "li"
    ],
-   "desc": "Blanco con banda negra y reflectante rectangular dentro; en curvas, marcas amarillas en el borde.",
-   "shape": "rect",
-   "body": "#f4f4f4",
+   "desc": "Poste gris claro cilíndrico con la punta redondeada y una banda negra ancha a un cuarto de altura; dentro de la banda, un reflectante blanco o gris rectangular y vertical. También existe la versión plana en cuña con punta redondeada. Liechtenstein suele añadir una pieza azul en un lateral.",
+   "back": "Misma banda negra con dos reflectantes redondos blancos, uno encima de otro.",
+   "w": 19,
+   "h": 112,
+   "top": "round",
+   "taper": 0,
+   "round": true,
+   "body": "#e9e9e6",
    "bands": [
     {
-     "y": 22,
-     "h": 18,
-     "color": "#111"
+     "y": 26,
+     "h": 30,
+     "color": "#161616"
     }
    ],
    "refl": [
     {
-     "y": 25,
-     "h": 12,
-     "color": "#fff",
-     "w": 9
+     "y": 30,
+     "h": 22,
+     "w": 8,
+     "color": "#f4f4f4",
+     "shape": "vrect"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "nl",
@@ -162,36 +220,46 @@
    "countries": [
     "nl"
    ],
-   "desc": "Blanco, plano y fino, con reflectante rojo delante y blanco detrás. Sin cabeza negra.",
-   "shape": "flat",
-   "body": "#f4f4f4",
+   "desc": "Poste blanco grisáceo, plano y estrecho, de bordes rectos y sin cabeza de color; cerca de la parte alta lleva un reflectante rojo vertical que ocupa media cara. Muy sencillo: nada de bandas ni bisel.",
+   "back": "Reflectante blanco vertical, igual de sencillo.",
+   "w": 18,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 5,
+   "body": "#e6e6e0",
    "refl": [
     {
-     "y": 10,
-     "h": 12,
-     "color": "#e02020"
+     "y": 9,
+     "h": 26,
+     "w": 8,
+     "color": "#e3231d",
+     "shape": "vrect"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "be",
-   "name": "Bélgica · Luxemburgo",
+   "name": "Bélgica",
    "countries": [
-    "be",
-    "lu"
+    "be"
    ],
-   "desc": "Blanco, cuadrado, con reflectante rojo o naranja delante y blanco detrás; muy parecido al neerlandés.",
-   "shape": "rect",
-   "body": "#f4f4f4",
+   "desc": "Poste blanco, cuadrado y estrecho, con la parte alta ligeramente achaflanada y un reflectante rectangular amarillo-naranja casi tan ancho como la cara, pegado a la parte superior. Sin bandas ni cabeza negra; también existe uno marrón oscuro con dos rayas rojas arriba.",
+   "back": "Reflectante blanco rectangular en la misma posición.",
+   "w": 16,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 9,
+   "body": "#f3f3f0",
    "refl": [
     {
-     "y": 12,
-     "h": 14,
-     "color": "#e84e1b"
+     "y": 6,
+     "h": 18,
+     "w": 10,
+     "color": "#f28c1c"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "dk",
@@ -199,18 +267,30 @@
    "countries": [
     "dk"
    ],
-   "desc": "Blanco, muy fino, con reflectante rojo rectangular y un borde rojo alrededor.",
-   "shape": "thin",
-   "body": "#f4f4f4",
+   "desc": "Poste blanco plano y estrecho con la punta cortada en diagonal; justo bajo la punta blanca lleva una raya naranja-roja inclinada y, más abajo, un reflectante amarillo-ámbar rectangular y alto. La raya naranja de la cabeza es única de Dinamarca (Bélgica nunca la lleva).",
+   "back": "Mismo poste con la raya naranja en la punta; el reflectante trasero suele ser blanco o no haber ninguno.",
+   "w": 16,
+   "h": 112,
+   "top": "slant",
+   "taper": 0,
+   "side": 5,
+   "body": "#f7f7f5",
    "refl": [
     {
-     "y": 10,
+     "y": 18,
      "h": 22,
-     "color": "#e02020",
-     "w": 6
+     "w": 10,
+     "color": "#dfa50c"
     }
    ],
-   "back": "Reflectante blanco, a veces nada."
+   "bands": [
+    {
+     "y": 5,
+     "h": 7,
+     "color": "#e8502a",
+     "slant": 8
+    }
+   ]
   },
   {
    "id": "se",
@@ -218,18 +298,32 @@
    "countries": [
     "se"
    ],
-   "desc": "Blanco de plástico con reflectante amarillo-naranja alargado; a veces de color amarillo entero en invierno.",
+   "desc": "Blanco, plano en forma de cuña con la cabeza biselada; banda negra diagonal a media altura con un reflectante GRIS rectangular (no blanco) con margen negro alrededor. También los hay redondos con la banda negra recta. Cerca de cruces el reflectante es naranja.",
+   "back": "La misma banda negra, pero con dos reflectantes redondos grises, uno encima del otro.",
    "shape": "flat",
+   "w": 17,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 7,
    "body": "#f4f4f4",
-   "refl": [
+   "bands": [
     {
-     "y": 10,
-     "h": 26,
-     "color": "#f6a300",
-     "w": 8
+     "y": 34,
+     "h": 30,
+     "color": "#111",
+     "slant": 7
     }
    ],
-   "back": "Igual que delante."
+   "refl": [
+    {
+     "y": 42,
+     "h": 18,
+     "w": 7,
+     "shape": "vrect",
+     "color": "#d4d4d4"
+    }
+   ]
   },
   {
    "id": "no",
@@ -237,18 +331,32 @@
    "countries": [
     "no"
    ],
-   "desc": "Negro con reflectante blanco: único en Europa.",
+   "desc": "Blanco, muy fino y curvado, con la cabeza redondeada; cerca de la cabeza un paralelogramo negro inclinado (panel estrecho, deja margen blanco a los lados) con un reflectante blanco rectangular dentro.",
+   "back": "El mismo paralelogramo negro con dos reflectantes blancos redondos, uno encima del otro.",
    "shape": "thin",
-   "body": "#1a1a1a",
-   "refl": [
+   "w": 13,
+   "h": 112,
+   "top": "round",
+   "taper": 0,
+   "side": 4,
+   "body": "#f4f4f4",
+   "bands": [
     {
-     "y": 10,
-     "h": 18,
-     "color": "#fff",
-     "w": 6
+     "y": 8,
+     "h": 30,
+     "color": "#111",
+     "slant": 7
     }
    ],
-   "back": "Reflectante blanco."
+   "refl": [
+    {
+     "y": 17,
+     "h": 14,
+     "w": 6,
+     "shape": "vrect",
+     "color": "#fff"
+    }
+   ]
   },
   {
    "id": "fi",
@@ -256,25 +364,32 @@
    "countries": [
     "fi"
    ],
-   "desc": "Blanco con reflectante amarillo; en el norte muchos son altos, de plástico, con franja negra.",
+   "desc": "Blanco y largo, redondo o fino y curvado, con una franja negra DIAGONAL cerca de la cabeza (la cabeza queda blanca) y un reflectante blanco rectangular grande que ocupa casi toda la franja.",
+   "back": "La misma franja negra con dos puntos reflectantes blancos, uno encima del otro.",
    "shape": "thin",
+   "w": 14,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "round": true,
    "body": "#f4f4f4",
    "bands": [
     {
-     "y": 30,
-     "h": 6,
-     "color": "#111"
+     "y": 16,
+     "h": 28,
+     "color": "#111",
+     "slant": 7
     }
    ],
    "refl": [
     {
-     "y": 8,
-     "h": 16,
-     "color": "#ffd400",
-     "w": 7
+     "y": 21,
+     "h": 20,
+     "w": 8,
+     "shape": "vrect",
+     "color": "#fff"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "is",
@@ -282,18 +397,24 @@
    "countries": [
     "is"
    ],
-   "desc": "Amarillo, alto y fino, con reflectante blanco: único en el juego.",
+   "desc": "Amarillo-naranja, fino, plano y algo curvado, con la cabeza cortada en diagonal y un reflectante gris/blanco justo bajo el corte. Único en el juego; está en casi todas las carreteras rurales.",
+   "back": "Igual: amarillo con el reflectante gris/blanco bajo la cabeza.",
    "shape": "thin",
-   "body": "#ffd400",
+   "w": 14,
+   "h": 112,
+   "top": "slant",
+   "taper": 0,
+   "side": 3,
+   "body": "#f5a21c",
    "refl": [
     {
-     "y": 10,
-     "h": 10,
-     "color": "#fff",
-     "w": 6
+     "y": 0,
+     "h": 13,
+     "w": 11,
+     "shape": "rect",
+     "color": "#d6d6d6"
     }
-   ],
-   "back": "Igual."
+   ]
   },
   {
    "id": "pl",
@@ -301,24 +422,31 @@
    "countries": [
     "pl"
    ],
-   "desc": "Blanco con banda roja y reflectante naranja debajo; sección plana con bordes redondeados.",
+   "desc": "Blanco, plano y estrecho, con la cabeza biselada; una banda roja ancha que da la vuelta a todo el poste, y dentro, en la cara frontal, un reflectante rojo vertical que apenas se distingue. Debajo suele llevar números negros.",
+   "back": "La misma banda roja, pero con un reflectante blanco vertical en el centro.",
    "shape": "flat",
+   "w": 14,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 5,
    "body": "#f4f4f4",
    "bands": [
     {
-     "y": 12,
-     "h": 10,
+     "y": 20,
+     "h": 28,
      "color": "#e02020"
     }
    ],
    "refl": [
     {
-     "y": 26,
-     "h": 10,
-     "color": "#f6a300"
+     "y": 23,
+     "h": 22,
+     "w": 6,
+     "shape": "vrect",
+     "color": "#ff4040"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "hu",
@@ -326,25 +454,31 @@
    "countries": [
     "hu"
    ],
-   "desc": "Blanco, plano y con la cabeza biselada; banda negra a media altura con un reflectante rojo estrecho y vertical delante.",
-   "shape": "bevel",
+   "desc": "Poste blanco, fino y en forma de cuña, con la cabeza cortada en diagonal hacia la carretera; banda negra ancha en el tercio superior (también inclinada) con un reflectante rojo estrecho y vertical en el centro. Más grueso y con la banda más baja que el croata.",
+   "back": "La misma banda negra inclinada con un reflectante blanco estrecho y vertical.",
+   "w": 17,
+   "h": 112,
+   "top": "slant",
+   "taper": 0,
+   "side": 6,
    "body": "#f4f4f4",
    "bands": [
     {
-     "y": 22,
-     "h": 28,
-     "color": "#111"
+     "y": 15,
+     "h": 38,
+     "color": "#111",
+     "slant": 6
     }
    ],
    "refl": [
     {
-     "y": 27,
-     "h": 17,
+     "y": 18,
+     "h": 24,
+     "w": 5,
      "color": "#e02020",
-     "w": 7
+     "shape": "vrect"
     }
-   ],
-   "back": "Reflectante blanco en la misma banda negra."
+   ]
   },
   {
    "id": "cz",
@@ -352,21 +486,36 @@
    "countries": [
     "cz"
    ],
-   "desc": "Blanco con cabeza negra y reflectante naranja; a menudo con base negra.",
-   "shape": "rect",
+   "desc": "Poste blanco muy fino, de cabeza casi recta, con una banda negra estrecha a un cuarto de altura y DOS reflectantes naranjas cuadrados apilados en vertical dentro de ella. Idéntico al eslovaco; en puentes hay una versión azul.",
+   "back": "Un solo reflectante blanco cuadrado dentro de la banda negra.",
+   "w": 14,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 5,
    "body": "#f4f4f4",
-   "cap": {
-    "h": 10,
-    "color": "#111"
-   },
-   "refl": [
+   "bands": [
     {
-     "y": 16,
-     "h": 16,
-     "color": "#f6a300"
+     "y": 22,
+     "h": 25,
+     "color": "#111",
+     "slant": 2
     }
    ],
-   "back": "Reflectante blanco."
+   "refl": [
+    {
+     "y": 20.5,
+     "h": 10.5,
+     "w": 10.5,
+     "color": "#ff6a00"
+    },
+    {
+     "y": 31.5,
+     "h": 10.5,
+     "w": 10.5,
+     "color": "#ff6a00"
+    }
+   ]
   },
   {
    "id": "sk",
@@ -374,49 +523,130 @@
    "countries": [
     "sk"
    ],
-   "desc": "Blanco con cabeza negra y reflectante naranja o rojo; casi igual que Chequia.",
-   "shape": "rect",
-   "body": "#f4f4f4",
-   "cap": {
-    "h": 10,
-    "color": "#111"
-   },
-   "refl": [
-    {
-     "y": 16,
-     "h": 16,
-     "color": "#ff7a00"
-    }
-   ],
-   "back": "Reflectante blanco."
-  },
-  {
-   "id": "ee",
-   "name": "Estonia · Letonia · Lituania",
-   "countries": [
-    "ee",
-    "lv",
-    "lt"
-   ],
-   "desc": "Blancos con cabeza negra y reflectante rectangular. Estonia: banda negra ancha; Lituania: reflectante más alto.",
-   "shape": "rect",
+   "desc": "Poste blanco muy fino, de cabeza casi recta, con una banda negra estrecha a un cuarto de altura y DOS reflectantes naranjas cuadrados apilados en vertical dentro de ella. Idéntico al checo (no se distinguen por el bolardo); también hay versiones azules y, más raras, rojas.",
+   "back": "Un solo reflectante blanco cuadrado dentro de la banda negra.",
+   "w": 14,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 5,
    "body": "#f4f4f4",
    "bands": [
     {
-     "y": 8,
-     "h": 16,
-     "color": "#111"
+     "y": 22,
+     "h": 25,
+     "color": "#111",
+     "slant": 2
     }
    ],
    "refl": [
     {
-     "y": 30,
-     "h": 12,
-     "color": "#fff",
-     "w": 9
+     "y": 20.5,
+     "h": 10.5,
+     "w": 10.5,
+     "color": "#ff6a00"
+    },
+    {
+     "y": 31.5,
+     "h": 10.5,
+     "w": 10.5,
+     "color": "#ff6a00"
+    }
+   ]
+  },
+  {
+   "id": "ee",
+   "name": "Estonia",
+   "countries": [
+    "ee"
+   ],
+   "desc": "Estonia: tubo blanco cilíndrico, tipo bastón, con una banda negra de borde inclinado cerca de la cabeza y un reflectante blanco (a veces naranja) estrecho y vertical. Letonia: poste fino y plano con la franja negra inclinada y un número bajo el reflectante. Lituania: cuña plana con reflectante NARANJA rectangular delante.",
+   "back": "Dos reflectantes redondos (naranjas o blancos) uno sobre otro en la banda negra (Estonia y Letonia); en Lituania, un rectángulo blanco.",
+   "w": 13,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "round": true,
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 13,
+     "h": 38,
+     "color": "#111",
+     "slant": -3
     }
    ],
-   "back": "Dos puntos blancos."
+   "refl": [
+    {
+     "y": 21,
+     "h": 21,
+     "w": 5,
+     "color": "#fff",
+     "shape": "vrect"
+    }
+   ]
+  },
+  {
+   "id": "lv",
+   "name": "Letonia",
+   "countries": [
+    "lv"
+   ],
+   "w": 12,
+   "h": 112,
+   "top": "bevel",
+   "side": 4,
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 12,
+     "h": 30,
+     "color": "#111",
+     "slant": 5
+    }
+   ],
+   "refl": [
+    {
+     "y": 17,
+     "h": 18,
+     "w": 5,
+     "color": "#fff",
+     "shape": "vrect"
+    }
+   ],
+   "desc": "Poste blanco fino y plano con una franja negra claramente inclinada cerca de la cabeza y un reflectante blanco (o naranja) estrecho y vertical; casi siempre lleva un número negro debajo de la franja.",
+   "back": "Dos reflectantes redondos naranjas uno encima de otro en la franja negra."
+  },
+  {
+   "id": "lt",
+   "name": "Lituania",
+   "countries": [
+    "lt"
+   ],
+   "w": 15,
+   "h": 112,
+   "top": "bevel",
+   "side": 6,
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 18,
+     "h": 30,
+     "color": "#111",
+     "slant": 4
+    }
+   ],
+   "refl": [
+    {
+     "y": 22,
+     "h": 20,
+     "w": 6,
+     "color": "#ff7a00",
+     "shape": "vrect"
+    }
+   ],
+   "desc": "Cuña blanca plana con una banda negra ligeramente inclinada y un reflectante naranja rectangular vertical delante; existe una versión más fina.",
+   "back": "Reflectante blanco rectangular en la misma banda negra."
   },
   {
    "id": "ro",
@@ -424,21 +654,23 @@
    "countries": [
     "ro"
    ],
-   "desc": "Blanco con cabeza negra y reflectante rojo; muy frecuentes en carreteras nacionales.",
-   "shape": "rect",
+   "desc": "Poste blanco muy fino y plano, con la cabeza cortada en diagonal, SIN cabeza ni banda negra: solo una tira roja vertical pegada a la parte alta. Son bastante raros en Rumanía; Turquía tiene uno casi igual (allí la tira roja es más corta y suele llevar letras debajo).",
+   "back": "La misma tira, pero blanca; a menudo nada visible por detrás.",
+   "w": 12,
+   "h": 112,
+   "top": "slant",
+   "taper": 0,
+   "side": 4,
    "body": "#f4f4f4",
-   "cap": {
-    "h": 12,
-    "color": "#111"
-   },
    "refl": [
     {
-     "y": 20,
-     "h": 12,
-     "color": "#e02020"
+     "y": 4,
+     "h": 26,
+     "w": 7,
+     "color": "#e02020",
+     "shape": "vrect"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "gr",
@@ -446,21 +678,30 @@
    "countries": [
     "gr"
    ],
-   "desc": "Blanco con cabeza negra y reflectante rojo; en Grecia muchos están rotos o torcidos.",
-   "shape": "taper",
-   "body": "#f4f4f4",
-   "cap": {
-    "h": 12,
-    "color": "#111"
-   },
-   "refl": [
+   "desc": "Poste blanco-crema en forma de cuña, cabeza blanca (sin negro arriba) y, justo debajo, una banda negra muy inclinada en forma de paralelogramo con un reflectante rojo casi cuadrado que la llena casi entera. Muchos están torcidos o rotos.",
+   "back": "La misma banda negra inclinada con un reflectante blanco casi cuadrado.",
+   "w": 15,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 6,
+   "body": "#f3f1e8",
+   "bands": [
     {
-     "y": 22,
-     "h": 10,
-     "color": "#e02020"
+     "y": 6,
+     "h": 30,
+     "color": "#111",
+     "slant": 9
     }
    ],
-   "back": "Reflectante amarillo o blanco."
+   "refl": [
+    {
+     "y": 11,
+     "h": 14,
+     "w": 12,
+     "color": "#e02020"
+    }
+   ]
   },
   {
    "id": "tr",
@@ -468,84 +709,139 @@
    "countries": [
     "tr"
    ],
-   "desc": "Blanco con cabeza negra y reflectante rojo; también hitos de hormigón blancos y negros.",
-   "shape": "rect",
+   "desc": "Poste plano y fino, todo blanco, sin cabeza negra: solo un rectángulo reflectante rojo cerca de la parte alta (a veces con texto debajo). Visto de lado casi desaparece. Rumanía usa algo parecido pero allí son raros.",
+   "w": 15,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 3,
    "body": "#f4f4f4",
-   "cap": {
-    "h": 12,
-    "color": "#111"
-   },
    "refl": [
     {
-     "y": 22,
-     "h": 10,
+     "y": 10,
+     "h": 18,
+     "w": 10,
      "color": "#e02020"
     }
    ],
-   "back": "Reflectante blanco."
+   "back": "Nada: la parte trasera es blanca lisa, sin reflectante."
   },
   {
    "id": "yu",
-   "name": "Balcanes (ex-Yugoslavia)",
+   "name": "Balcanes (Eslovenia, Serbia, Bosnia, Montenegro)",
    "countries": [
-    "hr",
     "si",
+    "me",
     "rs",
     "ba",
-    "me",
-    "mk",
     "xk"
    ],
-   "desc": "Blancos con cabeza negra, reflectante rojo y a menudo una franja negra extra: Croacia, Eslovenia, Serbia, Bosnia, Montenegro, Macedonia del Norte, Kosovo.",
-   "shape": "rect",
+   "desc": "Poste blanco de sección cuadrada con cabeza negra y una tira reflectante vertical roja justo debajo (Eslovenia, Montenegro, Serbia, Bosnia). En Croacia y Macedonia del Norte el negro no es cabeza sino un rectángulo inset con la tira roja dentro, en un poste plano con cantos afilados.",
+   "w": 20,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 10,
    "body": "#f4f4f4",
    "cap": {
-    "h": 10,
+    "h": 11,
     "color": "#111"
    },
-   "bands": [
-    {
-     "y": 40,
-     "h": 6,
-     "color": "#111"
-    }
-   ],
    "refl": [
     {
-     "y": 18,
-     "h": 12,
-     "color": "#e02020"
+     "y": 16,
+     "h": 19,
+     "w": 5,
+     "color": "#e02020",
+     "shape": "vrect"
     }
    ],
-   "back": "Reflectante blanco."
+   "back": "La misma cabeza negra y una tira vertical blanca en vez de roja."
+  },
+  {
+   "id": "hr",
+   "name": "Croacia · Macedonia del Norte",
+   "countries": [
+    "hr",
+    "mk"
+   ],
+   "w": 16,
+   "h": 112,
+   "top": "slant",
+   "side": 5,
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 8,
+     "h": 24,
+     "w": 13,
+     "color": "#111",
+     "shape": "rect"
+    },
+    {
+     "y": 11,
+     "h": 18,
+     "w": 5,
+     "color": "#e02020",
+     "shape": "vrect"
+    }
+   ],
+   "desc": "Cuña blanca plana sin cabeza negra: un rectángulo negro encajado cerca de la cabeza con una tira roja vertical dentro. Macedonia del Norte usa el mismo y también un poste redondo muy fino.",
+   "back": "El mismo rectángulo negro con tira blanca."
   },
   {
    "id": "ru",
-   "name": "Rusia · Ucrania · Bielorrusia",
+   "name": "Rusia · Ucrania · Kazajistán",
    "countries": [
     "ru",
     "ua",
-    "kz",
+    "kz"
+   ],
+   "desc": "Poste plano blanco con la parte alta negra y una tira reflectante vertical roja pegada debajo, algo descentrada; en Rusia a menudo va montado sobre una varilla fina. Variantes: banda negra inclinada sin reflectante (Kirguistán, también Rusia y Kazajistán) y dos tablas en ángulo recto solo en Kazajistán.",
+   "w": 18,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 4,
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 16,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 17,
+     "h": 15,
+     "w": 5,
+     "color": "#e02020",
+     "shape": "vrect",
+     "dx": -2
+    }
+   ],
+   "back": "Blanco liso o con una tira blanca; en Rusia se ve la varilla de soporte."
+  },
+  {
+   "id": "kg",
+   "name": "Kirguistán",
+   "countries": [
     "kg"
    ],
-   "desc": "Blanco con una banda negra inclinada o recta y reflectante rojo; en Asia Central son parecidos.",
-   "shape": "rect",
+   "w": 14,
+   "h": 112,
+   "top": "flat",
+   "side": 7,
    "body": "#f4f4f4",
    "bands": [
     {
      "y": 14,
-     "h": 10,
-     "color": "#111"
+     "h": 16,
+     "color": "#111",
+     "slant": 9
     }
    ],
-   "refl": [
-    {
-     "y": 28,
-     "h": 10,
-     "color": "#e02020"
-    }
-   ],
-   "back": "Reflectante blanco."
+   "refl": [],
+   "desc": "Poste cuadrado blanco con una banda negra diagonal cerca de la cabeza y sin reflectante: se distingue del ruso, que lleva tira roja.",
+   "back": "Igual que delante."
   },
   {
    "id": "gb",
@@ -556,17 +852,31 @@
     "je",
     "gi"
    ],
-   "desc": "Blanco, con reflectante rojo en el lado izquierdo de la carretera y blanco en el derecho. Rectángulo bajo, poco visible.",
-   "shape": "low",
+   "desc": "Poste cilíndrico y rechoncho de cabeza redondeada: tercio superior negro con un gran reflectante rojo en la cara frontal, franja blanca en medio y base negra. En Escocia también uno blanco grueso con una banda roja y gris alrededor (parecido al francés, pero de cabeza roma).",
+   "w": 22,
+   "h": 88,
+   "top": "round",
+   "taper": 0,
+   "side": 4,
+   "round": true,
    "body": "#f4f4f4",
+   "cap": {
+    "h": 29,
+    "color": "#1a1a1a"
+   },
+   "base": {
+    "h": 32,
+    "color": "#1a1a1a"
+   },
    "refl": [
     {
-     "y": 8,
-     "h": 10,
+     "y": 3,
+     "h": 21,
+     "w": 16,
      "color": "#e02020"
     }
    ],
-   "back": "Blanco."
+   "back": "El mismo negro-blanco-negro, pero el reflectante de arriba es blanco."
   },
   {
    "id": "ie",
@@ -574,18 +884,27 @@
    "countries": [
     "ie"
    ],
-   "desc": "Blanco con reflectante rojo redondeado; poco frecuentes.",
-   "shape": "rect",
-   "body": "#f4f4f4",
-   "refl": [
+   "desc": "Poco frecuentes. Lo más útil son los postes de plástico verdes con dos bandas blancas (en un 50/50 con el Reino Unido apuntan a Irlanda); también los hay blancos con bandas rojas.",
+   "w": 16,
+   "h": 100,
+   "top": "round",
+   "taper": 0,
+   "side": 4,
+   "round": true,
+   "body": "#2f8f3a",
+   "bands": [
     {
-     "y": 12,
-     "h": 12,
-     "color": "#e02020",
-     "shape": "circle"
+     "y": 14,
+     "h": 9,
+     "color": "#f4f4f4"
+    },
+    {
+     "y": 32,
+     "h": 9,
+     "color": "#f4f4f4"
     }
    ],
-   "back": "Reflectante blanco."
+   "back": "Igual por detrás: verde con las dos bandas blancas."
   },
   {
    "id": "au",
@@ -594,17 +913,23 @@
     "au",
     "cx"
    ],
-   "desc": "Blanco, plano, con reflectante rojo (izquierda) o blanco (derecha); a veces con franja roja ancha.",
-   "shape": "flat",
-   "body": "#f4f4f4",
+   "desc": "Poste blanco plano y fino, de cabeza recta, con un reflectante rojo vertical y estrecho cerca de la parte alta que no llega a los bordes. Igual en la Isla de Navidad; en Nueva Zelanda la franja roja envuelve todo el poste.",
+   "back": "Reflectante gris/plateado vertical, del mismo tamaño.",
+   "w": 13,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 3,
+   "body": "#f0f0f0",
    "refl": [
     {
-     "y": 10,
-     "h": 12,
-     "color": "#e02020"
+     "y": 8,
+     "h": 26,
+     "w": 8,
+     "color": "#c4122e",
+     "shape": "vrect"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "nz",
@@ -612,21 +937,22 @@
    "countries": [
     "nz"
    ],
-   "desc": "Blanco con cabeza negra y reflectante rojo delante, blanco detrás.",
-   "shape": "rect",
+   "desc": "Poste blanco cilíndrico y fino con una franja roja que envuelve todo el poste cerca de la parte alta. A veces lleva un reflectante fino amarillo o blanco; único de Nueva Zelanda (en Australia el rojo es una placa plana que no envuelve).",
+   "back": "La misma franja roja: da la vuelta entera al poste.",
+   "w": 13,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "round": true,
    "body": "#f4f4f4",
-   "cap": {
-    "h": 10,
-    "color": "#111"
-   },
-   "refl": [
+   "bands": [
     {
-     "y": 18,
-     "h": 12,
-     "color": "#e02020"
+     "y": 13,
+     "h": 14,
+     "color": "#e8301f"
     }
    ],
-   "back": "Reflectante blanco."
+   "refl": []
   },
   {
    "id": "mx",
@@ -634,24 +960,26 @@
    "countries": [
     "mx"
    ],
-   "desc": "Único: blanco con una franja negra ancha abajo y un reflectante amarillo-naranja arriba.",
-   "shape": "rect",
+   "desc": "Poste cilíndrico, corto y grueso, blanco con la base negra y la cabeza redondeada; a veces con una franja amarillo-naranja justo bajo la cabeza. Único de México.",
+   "back": "Igual: blanco con base negra.",
+   "w": 18,
+   "h": 86,
+   "top": "round",
+   "taper": 0,
+   "round": true,
    "body": "#f4f4f4",
+   "base": {
+    "h": 20,
+    "color": "#2b2b2b"
+   },
    "bands": [
     {
-     "y": 48,
-     "h": 30,
-     "color": "#111"
-    }
-   ],
-   "refl": [
-    {
-     "y": 12,
-     "h": 14,
+     "y": 11,
+     "h": 5,
      "color": "#f6a300"
     }
    ],
-   "back": "Igual."
+   "refl": []
   },
   {
    "id": "uy",
@@ -659,17 +987,22 @@
    "countries": [
     "uy"
    ],
-   "desc": "Blanco con reflectante rojo, parecido al francés pero más estrecho.",
-   "shape": "rect",
+   "desc": "Poste blanco de sección cuadrada y cabeza recta, sin franjas; solo un reflectante blanco-gris poco visible arriba. Muchos tienen una cara lateral pintada de amarillo, algo que no hace nadie más.",
+   "back": "Blanco liso, con el reflectante blanco-gris arriba.",
+   "w": 14,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 7,
    "body": "#f4f4f4",
    "refl": [
     {
-     "y": 14,
+     "y": 2,
      "h": 14,
-     "color": "#e02020"
+     "w": 9,
+     "color": "#dedede"
     }
-   ],
-   "back": "Reflectante blanco."
+   ]
   },
   {
    "id": "za",
@@ -681,17 +1014,45 @@
     "bw",
     "na"
    ],
-   "desc": "Blancos con reflectante amarillo (lado izquierdo) o rojo (derecho). Lesoto y Botsuana usan diseños parecidos.",
-   "shape": "rect",
-   "body": "#f4f4f4",
-   "refl": [
+   "desc": "Apenas hay bolardos normales: en las curvas se ven tableros estrechos con rayas diagonales rojas y blancas sobre un poste fino gris (Sudáfrica, Lesoto, Esuatini, Botsuana). Namibia usa pequeños hitos de piedra blancos con un reflectante amarillo.",
+   "back": "Tablero liso (gris o blanco) sobre el mismo poste.",
+   "w": 14,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 3,
+   "body": "#9c9c9c",
+   "bands": [
     {
-     "y": 14,
-     "h": 14,
-     "color": "#ffd400"
+     "y": 0,
+     "h": 58,
+     "color": "#f4f4f4"
+    },
+    {
+     "y": -8,
+     "h": 11,
+     "color": "#e0301e",
+     "slant": 12
+    },
+    {
+     "y": 16,
+     "h": 11,
+     "color": "#e0301e",
+     "slant": 12
+    },
+    {
+     "y": 40,
+     "h": 11,
+     "color": "#e0301e",
+     "slant": 12
+    },
+    {
+     "y": 58,
+     "h": 54,
+     "color": "#9c9c9c"
     }
    ],
-   "back": "Reflectante rojo en el otro lado."
+   "refl": []
   },
   {
    "id": "my",
@@ -700,28 +1061,39 @@
     "my",
     "th"
    ],
-   "desc": "Hitos de hormigón blancos y negros: Malasia a rayas, Tailandia blanco con cabeza negra.",
-   "shape": "rect",
+   "desc": "Hito de hormigón blanco con bloques negros en la mitad inferior y base negra; en Malasia suele llevar un pequeño reflectante rojo vertical arriba (o dos). Tailandia: el mismo tipo de poste cuadrado con la cabeza en punta y bandas negras.",
+   "back": "Las mismas bandas negras; sin reflectante.",
+   "w": 14,
+   "h": 112,
+   "top": "bevel",
+   "taper": 0,
+   "side": 7,
    "body": "#f4f4f4",
    "bands": [
     {
-     "y": 0,
-     "h": 12,
+     "y": 36,
+     "h": 14,
      "color": "#111"
     },
     {
-     "y": 24,
-     "h": 12,
-     "color": "#111"
-    },
-    {
-     "y": 48,
-     "h": 12,
+     "y": 66,
+     "h": 16,
      "color": "#111"
     }
    ],
-   "refl": [],
-   "back": "Igual."
+   "base": {
+    "h": 12,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 8,
+     "h": 18,
+     "w": 5,
+     "color": "#e02020",
+     "shape": "vrect"
+    }
+   ]
   },
   {
    "id": "jp",
@@ -729,24 +1101,354 @@
    "countries": [
     "jp"
    ],
-   "desc": "Casi no hay bolardos: Japón usa postes delineadores finos con reflectantes y flechas colgantes en Hokkaido.",
-   "shape": "thin",
+   "desc": "Casi no hay bolardos: Japón usa delineadores muy finos, blancos, con un único reflectante redondo naranja (blanco por el otro lado) montado en la punta. A veces llevan una banda roja o amarilla debajo; en Hokkaido, flechas colgantes.",
+   "back": "El mismo disco redondo, blanco.",
+   "w": 9,
+   "h": 108,
+   "top": "flat",
+   "taper": 0,
+   "round": true,
+   "body": "#ececec",
+   "refl": [
+    {
+     "y": -2,
+     "h": 18,
+     "color": "#ff7a00",
+     "shape": "circle"
+    }
+   ]
+  },
+  {
+   "id": "ec",
+   "name": "Ecuador",
+   "countries": [
+    "ec"
+   ],
+   "desc": "Muy comunes. Poste cilíndrico blanco y fino con dos franjas rojas en la mitad superior. Variante plana: panel negro con dos reflectantes rojos inclinados.",
+   "w": 12,
+   "h": 108,
+   "top": "flat",
+   "taper": 0,
+   "round": true,
    "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 17,
+     "h": 16,
+     "color": "#e02020"
+    },
+    {
+     "y": 44,
+     "h": 16,
+     "color": "#e02020"
+    }
+   ],
+   "refl": [],
+   "back": "Igual: las franjas dan la vuelta al poste."
+  },
+  {
+   "id": "lk",
+   "name": "Sri Lanka",
+   "countries": [
+    "lk"
+   ],
+   "desc": "Único: bloque de piedra bajo y ancho, en forma de pirámide truncada, blanco con la base negra.",
+   "w": 40,
+   "h": 50,
+   "top": "bevel",
+   "taper": 8,
+   "side": 14,
+   "body": "#ebe9e3",
+   "base": {
+    "h": 11,
+    "color": "#111"
+   },
+   "refl": [],
+   "back": "Igual."
+  },
+  {
+   "id": "fo",
+   "name": "Islas Feroe",
+   "countries": [
+    "fo"
+   ],
+   "desc": "Estaca de madera cuadrada, fina y amarilla, a veces con el tercio superior pintado de rojo; lleva una tira reflectante blanca vertical.",
+   "w": 11,
+   "h": 112,
+   "top": "flat",
+   "taper": 0,
+   "side": 9,
+   "body": "#e6c230",
+   "cap": {
+    "h": 42,
+    "color": "#d42a1e"
+   },
    "refl": [
     {
      "y": 6,
-     "h": 6,
-     "color": "#e02020",
-     "shape": "circle"
-    },
-    {
-     "y": 16,
-     "h": 6,
-     "color": "#e02020",
-     "shape": "circle"
+     "h": 30,
+     "w": 4,
+     "color": "#f2f2f2",
+     "shape": "vrect"
     }
    ],
-   "back": "Igual."
+   "back": "Sin dato."
+  },
+  {
+   "id": "pe",
+   "name": "Perú",
+   "countries": [
+    "pe"
+   ],
+   "desc": "Poste de hormigón gris de sección triangular (se ve la arista hacia la carretera) con una franja naranja o roja en forma de chevrón (Λ) cerca de la punta. También hay variantes cilíndricas pintadas de rojo o amarillo.",
+   "w": 16,
+   "h": 104,
+   "top": "point",
+   "taper": 0,
+   "side": 11,
+   "body": "#cfcfcf",
+   "refl": [
+    {
+     "y": 7,
+     "h": 28,
+     "w": 17,
+     "color": "#f6a300",
+     "shape": "tri"
+    },
+    {
+     "y": 21,
+     "h": 15,
+     "w": 9,
+     "color": "#cfcfcf",
+     "shape": "tri"
+    }
+   ],
+   "back": "Sin dato."
+  },
+  {
+   "id": "kh",
+   "name": "Camboya",
+   "countries": [
+    "kh"
+   ],
+   "desc": "Hito de piedra cuadrado a franjas rojas y blancas (cabeza roja, franja roja a media altura). Otra variante: punta roja piramidal y cuerpo blanco, con reflectante en la parte roja.",
+   "w": 24,
+   "h": 100,
+   "top": "bevel",
+   "taper": 0,
+   "side": 14,
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 26,
+    "color": "#d8321e"
+   },
+   "bands": [
+    {
+     "y": 50,
+     "h": 26,
+     "color": "#d8321e"
+    }
+   ],
+   "refl": [],
+   "back": "Igual: las franjas dan la vuelta al hito."
+  },
+  {
+   "id": "id",
+   "name": "Indonesia",
+   "countries": [
+    "id"
+   ],
+   "desc": "Hito de hormigón cuadrado o redondo a franjas blancas y negras (blanco arriba, dos bandas negras). También los hay amarillos y negros, a veces con reflectante rojo. Estilo británico sobre todo en Kalimantan.",
+   "w": 20,
+   "h": 104,
+   "top": "flat",
+   "taper": 0,
+   "side": 13,
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 22,
+     "h": 25,
+     "color": "#111"
+    },
+    {
+     "y": 70,
+     "h": 34,
+     "color": "#111"
+    }
+   ],
+   "refl": [],
+   "back": "Igual: las franjas dan la vuelta al hito."
+  },
+  {
+   "id": "vn",
+   "name": "Vietnam",
+   "countries": [
+    "vn"
+   ],
+   "desc": "Hito pequeño de hormigón, de sección cuadrada, pintado de blanco con la cabeza roja.",
+   "w": 22,
+   "h": 100,
+   "top": "bevel",
+   "taper": 0,
+   "side": 14,
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 22,
+    "color": "#d8321e"
+   },
+   "refl": [],
+   "back": "Igual: blanco con cabeza roja."
+  },
+  {
+   "id": "ca",
+   "name": "Canadá",
+   "countries": [
+    "ca"
+   ],
+   "desc": "Alberta: poste cilíndrico blanco y fino con dos bandas negras cerca de la cabeza redondeada (a veces la franja entre ellas es amarilla o azul). Quebec: varilla blanca muy fina sujeta al guardarraíl con reflectante rojo o verde en la punta.",
+   "w": 12,
+   "h": 112,
+   "top": "round",
+   "taper": 0,
+   "round": true,
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 6,
+     "h": 11,
+     "color": "#111"
+    },
+    {
+     "y": 28,
+     "h": 11,
+     "color": "#111"
+    }
+   ],
+   "refl": [],
+   "back": "Igual: las bandas dan la vuelta completa al poste."
+  },
+  {
+   "id": "mn",
+   "name": "Mongolia",
+   "countries": [
+    "mn"
+   ],
+   "desc": "Único: bolardo blanco con forma de bolo (más estrecho arriba) y dos franjas rojas alrededor de la cabeza.",
+   "w": 20,
+   "h": 104,
+   "top": "round",
+   "taper": 3,
+   "round": true,
+   "body": "#e4e4e4",
+   "bands": [
+    {
+     "y": 4,
+     "h": 8,
+     "color": "#e02020"
+    },
+    {
+     "y": 19,
+     "h": 8,
+     "color": "#e02020"
+    }
+   ],
+   "refl": [],
+   "back": "Igual: las franjas dan la vuelta."
+  },
+  {
+   "id": "cy",
+   "name": "Chipre",
+   "countries": [
+    "cy"
+   ],
+   "desc": "Blanco, de sección triangular y cabeza cortada en diagonal, con un reflectante rojo cuadrado cerca de la punta. Parecido al turco, pero sin la cabeza negra y no es plano.",
+   "w": 16,
+   "h": 112,
+   "top": "slant",
+   "taper": 1,
+   "side": 8,
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 12,
+     "h": 11,
+     "w": 11,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco cuadrado."
+  },
+  {
+   "id": "cl",
+   "name": "Chile",
+   "countries": [
+    "cl"
+   ],
+   "desc": "Poco frecuente. Poste blanco plano tipo español, cabeza biselada, con un reflectante blanco (se ve como un rectángulo oscuro con brillo) delante. También hay bolardos temporales naranjas de plástico con dos franjas blancas arriba.",
+   "w": 14,
+   "h": 112,
+   "top": "bevel",
+   "taper": 1,
+   "side": 4,
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 8,
+     "h": 20,
+     "w": 10,
+     "color": "#1e1e1e"
+    },
+    {
+     "y": 10,
+     "h": 16,
+     "w": 4,
+     "color": "#9a9a9a",
+     "shape": "vrect",
+     "dx": -1
+    }
+   ],
+   "back": "Reflectante amarillo-naranja rectangular con borde negro."
+  },
+  {
+   "id": "np",
+   "name": "Nepal",
+   "countries": [
+    "np"
+   ],
+   "desc": "Hito de hormigón a franjas blancas y negras (de 3 a 5), normalmente con una marca roja pequeña en la parte blanca de arriba.",
+   "w": 16,
+   "h": 110,
+   "top": "flat",
+   "taper": 0,
+   "side": 10,
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 18,
+     "h": 18,
+     "color": "#111"
+    },
+    {
+     "y": 54,
+     "h": 18,
+     "color": "#111"
+    },
+    {
+     "y": 90,
+     "h": 18,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 4,
+     "h": 8,
+     "w": 7,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Igual: las franjas dan la vuelta al hito."
   }
  ],
  "poles": [
@@ -756,9 +1458,16 @@
    "countries": [
     "ar"
    ],
-   "desc": "Dos postes de hormigón pegados, unidos por travesaños: el poste 'doble' argentino.",
-   "type": "double",
-   "color": "#b9b9b9"
+   "desc": "Poste 'doble' argentino: dos postes redondos de hormigón, paralelos y unidos por varios travesaños, con aisladores colgando de los brazos superiores. También muy típico el poste redondo de hormigón con tres brazos cortos alternando lados (zigzag) y, en el campo, postes de madera o en A.",
+   "material": "concrete",
+   "shape": "hpair",
+   "color": "#b7b4ae",
+   "w": 8,
+   "wt": 7,
+   "top": "cross2",
+   "insN": 3,
+   "armSpan": 26,
+   "ins": "#4a3524"
   },
   {
    "id": "gr",
@@ -766,10 +1475,15 @@
    "countries": [
     "gr"
    ],
-   "desc": "Poste de madera con un armazón metálico arriba que sujeta cinco cables en línea.",
-   "type": "wood",
-   "color": "#9a6b3f",
-   "top": "frame5"
+   "desc": "Poste de madera muy alto y de color marrón oscuro, con una columna de cinco aisladores blancos en vertical sujetos al lateral (o a un bastidor metálico). A menudo lleva una farola pequeña con pantalla redonda.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#5c3b1e",
+   "w": 8,
+   "wt": 6,
+   "top": "vertical",
+   "ins": "#e8e8e8",
+   "wires": 3
   },
   {
    "id": "fr",
@@ -779,10 +1493,20 @@
     "es",
     "pt"
    ],
-   "desc": "Remate 'francés': barra superior algo curvada, con aisladores en forma de rombo. También en España y Portugal.",
-   "type": "concrete",
-   "color": "#bdbdbd",
-   "top": "french"
+   "desc": "Remate 'francés': barra horizontal arriba, ligeramente curvada hacia arriba en los extremos, con tirantes que bajan al poste formando un triángulo invertido y tres aisladores colgantes. Suele ir sobre postes de hormigón de peldaños (escalera) o postes metálicos medianos.",
+   "material": "concrete",
+   "shape": "taper",
+   "color": "#bdb9b2",
+   "w": 14,
+   "wt": 9,
+   "holes": "ladder",
+   "holesFrom": 26,
+   "holeStep": 10,
+   "top": "french",
+   "insN": 3,
+   "armSpan": 36,
+   "ins": "#cfd8e6",
+   "wires": 3
   },
   {
    "id": "es",
@@ -791,10 +1515,19 @@
     "es",
     "pt"
    ],
-   "desc": "Hormigón con huecos cuadrados que parecen peldaños; grises y muy frecuentes en pueblos.",
-   "type": "holes",
-   "color": "#bdbdbd",
-   "holes": "square"
+   "desc": "Poste 'escalera': hormigón cuadrado que se estrecha arriba, con una fila de rebajes anchos y poco altos (como peldaños) casi hasta el suelo; gris y muy frecuente en pueblos, a menudo con farola. En Portugal los peldaños son mucho más altos y cada uno lleva un pequeño agujero pasante.",
+   "material": "concrete",
+   "shape": "taper",
+   "color": "#b9b5ad",
+   "w": 14,
+   "wt": 9,
+   "holes": "ladder",
+   "holesFrom": 20,
+   "holeStep": 10,
+   "top": "none",
+   "lamp": true,
+   "wires": 2,
+   "holesTo": 6
   },
   {
    "id": "hu",
@@ -802,11 +1535,19 @@
    "countries": [
     "hu"
    ],
-   "desc": "Hormigón con huecos cuadrados, más estrecho y afilado arriba.",
-   "type": "holes",
-   "color": "#c9c9c9",
-   "holes": "square",
-   "taper": true
+   "desc": "Hormigón cuadrado y bastante estrecho, con ranuras altas y finas que bajan seguidas hasta el suelo; arriba suele llevar un travesaño o soporte metálico. Los de madera también son comunes. En Polonia y Rumanía hay postes con huecos parecidos.",
+   "material": "concrete",
+   "shape": "taper",
+   "color": "#c4c1bb",
+   "w": 11,
+   "wt": 7,
+   "holes": "slots",
+   "holesFrom": 22,
+   "holeStep": 13,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 18,
+   "wires": 2
   },
   {
    "id": "ro",
@@ -814,10 +1555,23 @@
    "countries": [
     "ro"
    ],
-   "desc": "Hormigón con huecos redondos; los pueblos están llenos de ellos.",
-   "type": "holes",
+   "desc": "Hormigón fino de sección cuadrada que se estrecha, con ranuras altas que llegan hasta el suelo (en Polonia paran antes y en Hungría son cuadradas). A menudo con una gran pegatina amarilla de aviso o la base pintada de blanco.",
+   "material": "concrete",
+   "shape": "taper",
    "color": "#c5c5c5",
-   "holes": "round"
+   "w": 12,
+   "wt": 8,
+   "holes": "slots",
+   "holesFrom": 30,
+   "holeStep": 15,
+   "top": "none",
+   "wires": 2,
+   "plate": {
+    "y": 64,
+    "h": 18,
+    "color": "#ffdf64"
+   },
+   "holesTo": 6
   },
   {
    "id": "br",
@@ -825,11 +1579,24 @@
    "countries": [
     "br"
    ],
-   "desc": "Hormigón redondo con huecos a lo largo del poste y base pintada de negro o amarillo.",
-   "type": "holes",
+   "desc": "Hormigón rectangular con largas ranuras tipo escalera en la mitad inferior y agujeros pequeños arriba; base pintada de blanco. Travesaño con aisladores y farola; Paraguay usa postes parecidos.",
+   "material": "concrete",
+   "shape": "square",
    "color": "#cfcfcf",
-   "holes": "round",
-   "base": "#222"
+   "w": 15,
+   "wt": 12,
+   "holes": "slots",
+   "holesFrom": 44,
+   "holeStep": 17,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "lamp": true,
+   "wires": 3,
+   "base": {
+    "h": 24,
+    "color": "#f4f4f4"
+   }
   },
   {
    "id": "pl",
@@ -837,23 +1604,47 @@
    "countries": [
     "pl"
    ],
-   "desc": "Hormigón plano y ancho con huecos en escalera, a veces doble.",
-   "type": "holes",
+   "desc": "Hormigón fino que se estrecha, con ranuras verticales de bordes redondeados que NO llegan hasta la base (en Rumanía sí). También los hay en A o dobles, y redondos.",
+   "material": "concrete",
+   "shape": "taper",
    "color": "#b5b5b5",
-   "holes": "ladder"
+   "w": 11,
+   "wt": 7,
+   "holes": "slots",
+   "holesFrom": 28,
+   "holeStep": 14,
+   "top": "none",
+   "wires": 2,
+   "base": {
+    "h": 40,
+    "color": "#b5b5b5"
+   }
   },
   {
    "id": "ru",
-   "name": "Rusia · Ucrania",
+   "name": "Rusia · Ucrania · Kazajistán",
    "countries": [
+    "kz",
+    "mn",
     "ru",
-    "ua",
-    "by",
-    "kz"
+    "ua"
    ],
-   "desc": "Hormigón en forma de A con un poste de madera atado encima: el 'poste soviético'.",
-   "type": "aframe",
-   "color": "#a8a8a8"
+   "desc": "Poste soviético: hormigón gris de sección cuadrada que se estrecha, sin agujeros, con una barra metálica corta de aisladores arriba y a menudo la base pintada de blanco. Muy común también el poste de madera sujeto a un pie de hormigón (un solo tocón, no en A).",
+   "material": "concrete",
+   "shape": "taper",
+   "color": "#a8a8a8",
+   "w": 13,
+   "wt": 9,
+   "holes": "none",
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 16,
+   "ins": "#cfd8e6",
+   "wires": 2,
+   "base": {
+    "h": 26,
+    "color": "#f4f4f4"
+   }
   },
   {
    "id": "jp",
@@ -861,10 +1652,34 @@
    "countries": [
     "jp"
    ],
-   "desc": "Hormigón redondo gris, muy alto, con muchos cables y transformadores; numerados con placa amarilla.",
-   "type": "round",
+   "desc": "Hormigón redondo gris, muy alto y liso, con travesaños cortos, transformador y muchísimos cables; lleva placas de identificación (blancas, a veces amarillas) y a menudo una banda reflectante amarilla y negra en la base.",
+   "material": "concrete",
+   "shape": "round",
    "color": "#b0b0b0",
-   "plate": "#ffdf64"
+   "w": 12,
+   "wt": 10,
+   "holes": "none",
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "transformer": true,
+   "wires": 4,
+   "plate": {
+    "y": 70,
+    "h": 16,
+    "color": "#f4f4f4",
+    "text": "12"
+   },
+   "stripes": {
+    "n": 4,
+    "colors": [
+     "#111",
+     "#ffd400"
+    ],
+    "h": 22,
+    "y": 10,
+    "vert": true
+   }
   },
   {
    "id": "kr",
@@ -872,10 +1687,29 @@
    "countries": [
     "kr"
    ],
-   "desc": "Hormigón redondo gris con una franja amarilla o placa negra; cables muy abundantes.",
-   "type": "round",
-   "color": "#b8b8b8",
-   "plate": "#222"
+   "desc": "Hormigón redondo gris que se estrecha en una punta cónica arriba; travesaño metálico con aisladores oscuros y muchísimos cables. Casi siempre lleva, a media altura de la base, una banda de franjas diagonales negras y amarillas que NO llega al suelo (en Taiwán sí llega).",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#bcbcb8",
+   "w": 12,
+   "wt": 5,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 30,
+   "ins": "#3a3a3a",
+   "stripes": {
+    "n": 14,
+    "colors": [
+     "#111",
+     "#ffd400"
+    ],
+    "h": 4
+   },
+   "base": {
+    "h": 18,
+    "color": "#bcbcb8"
+   },
+   "wires": 4
   },
   {
    "id": "us",
@@ -884,10 +1718,23 @@
     "us",
     "ca"
    ],
-   "desc": "Madera marrón con travesaño horizontal y aisladores; en Canadá a menudo con placas amarillas.",
-   "type": "wood",
-   "color": "#8b5a2b",
-   "top": "cross"
+   "desc": "Madera marrón oscura (creosota), alta y gruesa, con travesaño de madera con tirantes y aisladores; muy a menudo lleva un transformador cilíndrico gris colgado. En Hawái bandas amarillas gruesas; en California tres franjas; en Canadá placas amarillas con números.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#7a4e28",
+   "w": 12,
+   "wt": 9,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 34,
+   "brace": true,
+   "ins": "#cfd8e6",
+   "transformer": true,
+   "base": {
+    "h": 14,
+    "color": "#3a2a1a"
+   },
+   "wires": 3
   },
   {
    "id": "au",
@@ -895,11 +1742,23 @@
    "countries": [
     "au"
    ],
-   "desc": "Madera con travesaño y, a menudo, un cilindro blanco o tubo en la base.",
-   "type": "wood",
-   "color": "#7d5a3c",
+   "desc": "Madera dura gastada, a menudo de tono gris verdoso (tratamiento CCA), con travesaño y aisladores; en Queensland lleva una placa negra cuadrada con números. En Australia Meridional son 'Stobie poles' (dos vigas de acero con hormigón en medio) y en el Territorio del Norte, postes metálicos con agujeros.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#8f8a70",
+   "w": 12,
+   "wt": 9,
    "top": "cross",
-   "base": "#eee"
+   "insN": 3,
+   "armSpan": 32,
+   "ins": "#cfd8e6",
+   "wires": 3,
+   "brace": false,
+   "plate": {
+    "y": 84,
+    "h": 10,
+    "color": "#222"
+   }
   },
   {
    "id": "nz",
@@ -907,11 +1766,25 @@
    "countries": [
     "nz"
    ],
-   "desc": "Hormigón cuadrado afilado, gris claro, con travesaño.",
-   "type": "concrete",
-   "color": "#c8c8c8",
+   "desc": "Hormigón cuadrado gris claro que se estrecha, con una sola ranura larga que recorre casi todo el poste y un travesaño con aisladores; casi todos llevan un anillo plateado anti-zarigüeyas. También hay postes redondos de madera (con el mismo anillo) y hormigón con agujeros.",
+   "material": "concrete",
+   "shape": "taper",
+   "color": "#c6c4bc",
+   "w": 13,
+   "wt": 7,
+   "holes": "square",
+   "holesFrom": 28,
+   "holeStep": 4.94,
    "top": "cross",
-   "taper": true
+   "insN": 2,
+   "armSpan": 26,
+   "ins": "#cfd8e6",
+   "plate": {
+    "y": 56,
+    "h": 6,
+    "color": "#dcdcdc"
+   },
+   "wires": 3
   },
   {
    "id": "gb",
@@ -920,11 +1793,21 @@
     "gb",
     "ie"
    ],
-   "desc": "Madera con una placa amarilla 'Danger of death'; en Irlanda, placas amarillas con números.",
-   "type": "wood",
-   "color": "#8a6a4a",
-   "top": "none",
-   "plate": "#ffdf64"
+   "desc": "Madera clara y fina, sin travesaño: los aisladores van en soportes cortos apilados en vertical por el lateral, con peldaños metálicos clavados al poste. Pegatina amarilla de peligro: en el Reino Unido con un hombre electrocutado, en Irlanda solo el rayo.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#b0a088",
+   "w": 10,
+   "wt": 8,
+   "top": "vertical",
+   "ins": "#cfd8e6",
+   "plate": {
+    "y": 72,
+    "h": 10,
+    "color": "#ffdf64"
+   },
+   "wires": 3,
+   "steps": true
   },
   {
    "id": "fi",
@@ -933,20 +1816,38 @@
     "fi",
     "se"
    ],
-   "desc": "Madera clara, a veces con un cono o escalera de metal; Suecia con cables en forma de triángulo.",
-   "type": "wood",
-   "color": "#c9a97a",
-   "top": "tri"
+   "desc": "Madera oscura y envejecida (gris-marrón), fina y redonda, con un pequeño capuchón negro de metal en la punta (sólo en los países nórdicos). Remate variable: travesaño corto con aisladores de pie o aisladores en vertical; en Suecia la farola va un poco por debajo de la punta con doble abrazadera, en Finlandia en la punta misma.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#6e5a48",
+   "w": 10,
+   "wt": 7,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 24,
+   "ins": "#cfd8e6",
+   "plate": {
+    "y": -2,
+    "h": 3,
+    "color": "#1a1a1a"
+   },
+   "wires": 3
   },
   {
    "id": "it",
    "name": "Italia",
    "countries": [
-    "it"
+    "it",
+    "sm"
    ],
-   "desc": "Hormigón redondo o hexagonal gris, con aisladores en 'uve' o sin travesaño.",
-   "type": "round",
-   "color": "#bfbfbf"
+   "desc": "Hormigón redondo gris claro, muy fino y estrechándose hacia arriba, sin travesaño: el cable se sujeta directamente en la punta. Raro en el Mediterráneo (España y Francia usan madera). Los de madera italianos llevan una pegatina blanca pequeña.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b9b9b9",
+   "w": 12,
+   "wt": 5,
+   "top": "none",
+   "wires": 1
   },
   {
    "id": "mx",
@@ -954,11 +1855,18 @@
    "countries": [
     "mx"
    ],
-   "desc": "Madera o hormigón con transformadores grises y muchos cables; a menudo pintado por abajo.",
-   "type": "wood",
-   "color": "#9a7a5a",
+   "desc": "Hormigón gris de sección octogonal (facetas visibles), liso, sin agujeros, a menudo con inscripciones grabadas en un lado. Suele llevar travesaño con transformador gris y muchos cables. Los postes octogonales también se ven en Colombia.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c4c4c4",
+   "w": 13,
+   "wt": 9,
+   "holes": "none",
    "top": "cross",
-   "base": "#fff"
+   "insN": 3,
+   "armSpan": 26,
+   "transformer": true,
+   "wires": 3
   },
   {
    "id": "th",
@@ -966,11 +1874,20 @@
    "countries": [
     "th"
    ],
-   "desc": "Hormigón cuadrado muy alto con huecos y travesaño; a menudo con cables desordenados.",
-   "type": "holes",
-   "color": "#cfcfcf",
+   "desc": "Hormigón cuadrado muy alto y estrecho, con una fila vertical de agujeros pequeños en toda su longitud; travesaño con aisladores y cables desordenados. Postes parecidos en Sri Lanka, Camboya y Laos.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c8c8c8",
+   "w": 11,
+   "wt": 8,
    "holes": "square",
-   "tall": true
+   "holesFrom": 28,
+   "holeStep": 10,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 26,
+   "ins": "#cfd8e6",
+   "wires": 4
   },
   {
    "id": "ph",
@@ -979,10 +1896,17 @@
     "ph",
     "id"
    ],
-   "desc": "Hormigón redondo o cuadrado con agujeros; en Indonesia muchos son cortos con cables bajos.",
-   "type": "holes",
-   "color": "#c0c0c0",
-   "holes": "round"
+   "desc": "Filipinas: acero galvanizado gris, octogonal, muy fino, con una hilera de agujeros redondos pequeños y a menudo un único aislador en una barra vertical en la punta; cajas negras o blancas con tres letras del municipio. Indonesia: redondos de acero o hormigón, muchos pintados de negro con franjas rojo-blancas (bandera), con travesaño simétrico o asimétrico.",
+   "material": "steel",
+   "shape": "square",
+   "color": "#aab0b6",
+   "w": 10,
+   "wt": 6,
+   "holes": "round",
+   "holesFrom": 24,
+   "holeStep": 14,
+   "top": "none",
+   "wires": 2
   },
   {
    "id": "za",
@@ -990,11 +1914,18 @@
    "countries": [
     "za"
    ],
-   "desc": "Madera con travesaño y aisladores; muchos postes dobles en forma de H.",
-   "type": "wood",
-   "color": "#7a5a40",
-   "top": "cross",
-   "double": true
+   "desc": "«Bird poles»: madera oscura con 1-5 travesaños largos llenos de aisladores blancos finos, como filas de pájaros posados; suelen llevar un tirante en V bajo el travesaño. Variantes regionales: remate en A (Cabo Occidental), tridente (KwaZulu-Natal) y tres aisladores alternos en el lateral (provincias del norte).",
+   "material": "wood",
+   "shape": "round",
+   "color": "#5e4532",
+   "w": 11,
+   "wt": 8,
+   "top": "cross2",
+   "insN": 7,
+   "armSpan": 38,
+   "brace": true,
+   "ins": "#f2f4f6",
+   "wires": 3
   },
   {
    "id": "ke",
@@ -1003,10 +1934,18 @@
     "ke",
     "ug"
    ],
-   "desc": "Madera tratada, oscura, a menudo torcida y con pocos cables.",
-   "type": "wood",
-   "color": "#5a4030",
-   "top": "none"
+   "desc": "Kenia: poste redondo de hormigón gris claro (también de madera) con un travesaño corto con tres aisladores marrones y tirantes diagonales que forman un triángulo (travesaño «en L»). Uganda usa sobre todo madera oscura sin apenas remate.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#c8c8c4",
+   "w": 11,
+   "wt": 9,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 26,
+   "brace": true,
+   "ins": "#6b4a2a",
+   "wires": 3
   },
   {
    "id": "tr",
@@ -1014,10 +1953,18 @@
    "countries": [
     "tr"
    ],
-   "desc": "Hormigón gris con placas de aviso negras y amarillas; también muchos postes de alumbrado.",
-   "type": "concrete",
-   "color": "#bdbdbd",
-   "plate": "#ffdf64"
+   "desc": "Postes metálicos estrechos, grises o blanquecinos, con grandes huecos cuadrados en toda su altura (parecen una escalera calada), a menudo con farola encima; se distinguen de los de hormigón con huecos de Rumanía, Hungría o Polonia por ser de metal y tener huecos más grandes. También hay muchos de hormigón.",
+   "material": "steel",
+   "shape": "square",
+   "color": "#b9bcbd",
+   "w": 13,
+   "wt": 11,
+   "holes": "ladder",
+   "holesFrom": 12,
+   "holeStep": 9,
+   "top": "none",
+   "lamp": true,
+   "wires": 2
   },
   {
    "id": "cl",
@@ -1025,10 +1972,22 @@
    "countries": [
     "cl"
    ],
-   "desc": "Hormigón con marcas o franjas a media altura; muchos con base negra.",
-   "type": "concrete",
-   "color": "#c4c4c4",
-   "base": "#222"
+   "desc": "Hormigón cuadrado, muy esbelto, con una ranura (hendidura) a cada lado con pocos travesaños dentro, parecido al brasileño pero con menos refuerzos; en la parte alta suele tener agujeritos. Remate con travesaño corto y tirantes, a menudo con transformador. También hay madera.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c2c2bd",
+   "w": 11,
+   "wt": 7,
+   "holes": "slots",
+   "holesFrom": 40,
+   "holeStep": 16,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "brace": true,
+   "ins": "#cfd8e6",
+   "transformer": true,
+   "wires": 3
   },
   {
    "id": "bd",
@@ -1037,10 +1996,564 @@
     "bd",
     "in"
    ],
-   "desc": "Hormigón con placas de publicidad y cables en madeja; en India muchos con franjas blancas y negras.",
-   "type": "concrete",
+   "desc": "Hormigón cuadrado que se estrecha hacia arriba, con cables en madeja y aisladores sobre un travesaño pequeño; en India es muy común la base pintada a franjas negras y blancas (o negras y amarillas) y también postes hechos con raíles viejos. En Bangladés aparecen además postes metálicos octogonales.",
+   "material": "concrete",
+   "shape": "taper",
+   "color": "#b8b8b4",
+   "w": 13,
+   "wt": 8,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "ins": "#5a3b1f",
+   "stripes": {
+    "n": 4,
+    "colors": [
+     "#111",
+     "#f4f4f4"
+    ],
+    "h": 9
+   },
+   "wires": 4
+  },
+  {
+   "id": "al",
+   "name": "Albania",
+   "countries": [
+    "al"
+   ],
+   "desc": "Hormigón redondo claro con remate en triángulo invertido: travesaño con tres aisladores oscuros y dos tirantes que bajan al poste. Otros llevan simples barras horizontales con aisladores azulados. Serbia, Chequia y Rumanía tienen algo parecido.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#c4bfb3",
+   "w": 11,
+   "wt": 9,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 26,
+   "brace": true,
+   "ins": "#3a2c24",
+   "wires": 3
+  },
+  {
+   "id": "be",
+   "name": "Bélgica",
+   "countries": [
+    "be"
+   ],
+   "desc": "Hormigón de sección cuadrada, oscuro y estrecho, con una fila de huecos pequeños y muy juntos a lo largo de todo el poste; a menudo con abrazaderas metálicas finas. Los hay también con huecos ovalados.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#6e6a62",
+   "w": 12,
+   "wt": 8,
+   "holes": "round",
+   "holesFrom": 22,
+   "holeStep": 8,
+   "top": "none",
+   "wires": 2,
+   "lamp": true
+  },
+  {
+   "id": "bg",
+   "name": "Bulgaria",
+   "countries": [
+    "bg"
+   ],
+   "desc": "Hormigón cilíndrico gris, a veces con grietas y manchas; sin travesaño: aisladores pequeños en gancho alternando a ambos lados en fila vertical. Hay una variante de 'escalera' de hormigón y algunos de madera.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#a3a19a",
+   "w": 11,
+   "wt": 9,
+   "top": "vertical",
+   "ins": "#555",
+   "wires": 3
+  },
+  {
+   "id": "bt",
+   "name": "Bután",
+   "countries": [
+    "bt"
+   ],
+   "desc": "Poste metálico muy fino, gris oscuro, a menudo pintado de negro en la base; con un travesaño corto.",
+   "material": "steel",
+   "shape": "round",
+   "color": "#7a7a7a",
+   "w": 6,
+   "wt": 5,
+   "top": "cross",
+   "insN": 2,
+   "armSpan": 14,
+   "wires": 2,
+   "base": {
+    "h": 34,
+    "color": "#161616"
+   }
+  },
+  {
+   "id": "co",
+   "name": "Colombia",
+   "countries": [
+    "co"
+   ],
+   "desc": "Hormigón redondo (a veces octogonal) y más oscuro que en países vecinos, con bandas negro-amarillo o negro-naranja; en Antioquia negro-amarillo-negro.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#9c9c9c",
+   "w": 12,
+   "wt": 9,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "wires": 3,
+   "stripes": {
+    "n": 3,
+    "colors": [
+     "#111",
+     "#f2c200",
+     "#111"
+    ],
+    "h": 12
+   }
+  },
+  {
+   "id": "cr",
+   "name": "Costa Rica",
+   "countries": [
+    "cr"
+   ],
+   "desc": "Hormigón redondo con una pegatina negra (o blanca) de varias líneas de números; el primer dígito indica la provincia.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b4b4b4",
+   "w": 12,
+   "top": "none",
+   "wires": 2,
+   "plate": {
+    "y": 60,
+    "h": 18,
+    "color": "#1a1a1a",
+    "fg": "#fff",
+    "text": "3341"
+   }
+  },
+  {
+   "id": "cz",
+   "name": "Chequia · Eslovaquia",
+   "countries": [
+    "cz",
+    "sk"
+   ],
+   "desc": "Hormigón redondo, ancho y gris, muy a menudo en pareja (dos postes pegados). Arriba, barras metálicas cortas con aisladores marrones; a veces una barra con dos tirantes en triángulo invertido o un tridente con brazos hacia arriba.",
+   "material": "concrete",
+   "shape": "hpair",
+   "color": "#b3afa6",
+   "w": 12,
+   "wt": 10,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 26,
+   "ins": "#4a3022"
+  },
+  {
+   "id": "de",
+   "name": "Alemania · Austria",
+   "countries": [
+    "de",
+    "at"
+   ],
+   "desc": "Poste de madera redondo y fino; en Alemania casi siempre lleva una pegatina blanca rectangular. Remate con travesaño y aisladores colgantes o en forma de T; en Austria el mismo poste, a veces doble en A.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#7a5a3a",
+   "w": 9,
+   "wt": 7,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "ins": "#3a3a3a",
+   "plate": {
+    "y": 70,
+    "h": 9,
+    "color": "#f4f4f4"
+   },
+   "wires": 3
+  },
+  {
+   "id": "do",
+   "name": "República Dominicana",
+   "countries": [
+    "do"
+   ],
+   "desc": "Hormigón cuadrado con remate en 'L' invertida (un solo brazo a un lado) y a menudo farola; menos común redondo u octogonal.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c0c0c0",
+   "w": 13,
+   "wt": 10,
+   "top": "bracket",
+   "wires": 2,
+   "lamp": true
+  },
+  {
+   "id": "ec",
+   "name": "Ecuador",
+   "countries": [
+    "ec"
+   ],
+   "desc": "Hormigón 'escalera': cuadrado con una fila de muchas muescas pequeñas como peldaños. Los redondos lisos son genéricos.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c2c2c2",
+   "w": 12,
+   "wt": 9,
+   "holes": "ladder",
+   "holesFrom": 24,
+   "holeStep": 9,
+   "top": "none",
+   "wires": 2,
+   "lamp": true
+  },
+  {
+   "id": "gh",
+   "name": "Ghana",
+   "countries": [
+    "gh"
+   ],
+   "desc": "Madera clara tratada con travesaño METÁLICO gris, 3 aisladores marrones y tirantes; parecido a Kenia.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b39a62",
+   "w": 11,
+   "wt": 9,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 24,
+   "brace": true,
+   "ins": "#5a3b1f",
+   "wires": 3
+  },
+  {
+   "id": "gt",
+   "name": "Guatemala",
+   "countries": [
+    "gt"
+   ],
+   "desc": "Postes pintados de rosa/rojo, verde o ambos (verde arriba, rojo abajo), a menudo con letras blancas de propaganda electoral.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b0b0b0",
+   "w": 12,
+   "top": "none",
+   "wires": 1,
+   "stripes": {
+    "n": 2,
+    "colors": [
+     "#d14a62",
+     "#3f8f4a"
+    ],
+    "h": 60
+   }
+  },
+  {
+   "id": "jo",
+   "name": "Jordania",
+   "countries": [
+    "jo"
+   ],
+   "desc": "Hormigón redondo gris con tres aisladores en vertical sobre brazos laterales, o remates en Y; también celosías metálicas finas.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b9b9b9",
+   "w": 12,
+   "wt": 9,
+   "top": "vertical",
+   "wires": 3
+  },
+  {
+   "id": "kg",
+   "name": "Kirguistán",
+   "countries": [
+    "kg"
+   ],
+   "desc": "Hormigón cuadrado gris con la base pintada de blanco (igual que los troncos de los árboles de la calle).",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#b5b5b5",
+   "w": 13,
+   "wt": 10,
+   "top": "none",
+   "wires": 1,
+   "base": {
+    "h": 44,
+    "color": "#f4f4f4"
+   }
+  },
+  {
+   "id": "kh",
+   "name": "Camboya",
+   "countries": [
+    "kh"
+   ],
+   "desc": "Hormigón cuadrado tipo 'escalera': ventanas rectangulares pasantes a lo largo de todo el poste. También redondos con agujeritos (como Vietnam).",
+   "material": "concrete",
+   "shape": "square",
    "color": "#bdbdbd",
-   "stripes": true
+   "w": 16,
+   "wt": 12,
+   "holes": "slots",
+   "holesFrom": 26,
+   "holeStep": 18,
+   "top": "bracket",
+   "wires": 2
+  },
+  {
+   "id": "lb",
+   "name": "Líbano",
+   "countries": [
+    "lb"
+   ],
+   "desc": "Poste de celosía metálica (enrejado), estrecho y a veces pintado de amarillo vivo; también hormigón y madera genéricos.",
+   "material": "steel",
+   "shape": "square",
+   "color": "#e2b414",
+   "w": 13,
+   "wt": 9,
+   "holes": "slots",
+   "holesFrom": 8,
+   "holeStep": 16,
+   "top": "none",
+   "wires": 2,
+   "lamp": true
+  },
+  {
+   "id": "lk",
+   "name": "Sri Lanka",
+   "countries": [
+    "lk"
+   ],
+   "desc": "Hormigón cuadrado con grandes huecos pasantes solo en la mitad inferior ('holey pole', único de Sri Lanka) o con agujeritos finos solo en la parte alta.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c4c4c4",
+   "w": 14,
+   "wt": 11,
+   "holes": "slots",
+   "holesFrom": 80,
+   "holeStep": 16,
+   "top": "cross2",
+   "insN": 3,
+   "armSpan": 20,
+   "wires": 3
+  },
+  {
+   "id": "lt",
+   "name": "Lituania · Estonia",
+   "countries": [
+    "lt",
+    "ee"
+   ],
+   "desc": "Poste de hormigón de sección cuadrada, gris y liso (sin huecos), que casi siempre lleva una viga diagonal de apoyo en forma de A. En Estonia también muy frecuente el poste redondo de madera con capucha metálica (como en los nórdicos).",
+   "material": "concrete",
+   "shape": "taper",
+   "color": "#a9a9a3",
+   "w": 12,
+   "wt": 7,
+   "holes": "none",
+   "top": "bracket",
+   "ins": "#4a3022",
+   "wires": 2
+  },
+  {
+   "id": "lu",
+   "name": "Luxemburgo",
+   "countries": [
+    "lu"
+   ],
+   "desc": "Poste redondo gris oscuro (hormigón o acero) con remate en tridente invertido: una barra arriba con tres aisladores pequeños y dos tirantes que bajan al poste formando un triángulo. También se ve en Francia, España y Portugal.",
+   "material": "steel",
+   "shape": "round",
+   "color": "#7d7f80",
+   "w": 9,
+   "wt": 8,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 24,
+   "brace": true,
+   "ins": "#9a9a9a",
+   "wires": 3
+  },
+  {
+   "id": "lv",
+   "name": "Letonia",
+   "countries": [
+    "lv"
+   ],
+   "desc": "Poste de madera redondo y gris por la intemperie, sin travesaño: los aisladores van en ganchos clavados en el lateral, alternando izquierda-derecha en fila vertical. Muy raro en Estonia y Lituania.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#9c8b74",
+   "w": 9,
+   "wt": 7,
+   "top": "vertical",
+   "ins": "#e8eef5",
+   "wires": 3
+  },
+  {
+   "id": "me",
+   "name": "Montenegro",
+   "countries": [
+    "me"
+   ],
+   "desc": "Poste simple y fino, redondo, de hormigón gris o de madera, sin travesaño ni remate llamativo y con un solo cable: la ausencia de barras horizontales es lo que lo separa de Albania.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b9b6ae",
+   "w": 9,
+   "wt": 7,
+   "top": "none",
+   "wires": 1
+  },
+  {
+   "id": "my",
+   "name": "Malasia",
+   "countries": [
+    "my"
+   ],
+   "desc": "Hormigón redondo gris claro con una pegatina negra (o blanca) de números y, a veces, una franja roja y blanca o roja y azul justo debajo.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b8b8b8",
+   "w": 12,
+   "top": "none",
+   "wires": 2,
+   "plate": {
+    "y": 70,
+    "h": 16,
+    "color": "#1a1a1a",
+    "fg": "#fff",
+    "text": "555"
+   }
+  },
+  {
+   "id": "ng",
+   "name": "Nigeria",
+   "countries": [
+    "ng"
+   ],
+   "desc": "Hormigón cuadrado con un canal rehundido y nervios horizontales (como el 'waffle' brasileño pero sin agujeros pasantes); travesaño con 3 aisladores.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c4c4c4",
+   "w": 13,
+   "wt": 10,
+   "holes": "ladder",
+   "holesFrom": 30,
+   "holeStep": 12,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "brace": true,
+   "ins": "#5a3b1f",
+   "wires": 3
+  },
+  {
+   "id": "np",
+   "name": "Nepal",
+   "countries": [
+    "np"
+   ],
+   "desc": "Hormigón cuadrado con remate en 'tridente' (tres aisladores) y tirantes triangulares; en montaña, postes metálicos finos.",
+   "material": "concrete",
+   "shape": "square",
+   "color": "#c6c6c6",
+   "w": 13,
+   "wt": 10,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "brace": true,
+   "wires": 3
+  },
+  {
+   "id": "pa",
+   "name": "Panamá",
+   "countries": [
+    "pa"
+   ],
+   "desc": "Hormigón redondo con travesaño y aisladores variables; suelen llevar placas y números pintados en azul, blanco o rojo.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#bcbcbc",
+   "w": 12,
+   "wt": 9,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 22,
+   "wires": 3,
+   "plate": {
+    "y": 64,
+    "h": 12,
+    "color": "#f2f2f2",
+    "fg": "#1f4fc0",
+    "text": "154"
+   }
+  },
+  {
+   "id": "qa",
+   "name": "Catar",
+   "countries": [
+    "qa"
+   ],
+   "desc": "Poste redondo blanco grisáceo con travesaño de 3 aisladores (el central algo más alto) y dos tirantes diagonales bajo el travesaño.",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#d6d6d6",
+   "w": 11,
+   "wt": 8,
+   "top": "cross",
+   "insN": 3,
+   "armSpan": 24,
+   "brace": true,
+   "wires": 3
+  },
+  {
+   "id": "sz",
+   "name": "Esuatini",
+   "countries": [
+    "sz"
+   ],
+   "desc": "Madera marrón muy oscura, sencilla, con 3 aisladores montados en el lateral (en fila vertical) y a menudo un poste de apoyo inclinado.",
+   "material": "wood",
+   "shape": "round",
+   "color": "#4a3222",
+   "w": 10,
+   "wt": 7,
+   "top": "vertical",
+   "wires": 3
+  },
+  {
+   "id": "tw",
+   "name": "Taiwán",
+   "countries": [
+    "tw"
+   ],
+   "desc": "Hormigón redondo gris con franjas diagonales negras y amarillas que bajan hasta el suelo (en Corea son mucho más cortas).",
+   "material": "concrete",
+   "shape": "round",
+   "color": "#b5b5b5",
+   "w": 12,
+   "top": "none",
+   "wires": 2,
+   "stripes": {
+    "n": 12,
+    "colors": [
+     "#111",
+     "#f2c200"
+    ],
+    "h": 8
+   }
   }
  ],
  "roadlines": [
