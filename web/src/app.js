@@ -83,14 +83,43 @@
     return `<svg viewBox="0 0 ${W} ${H}" width="220" height="130">${s}</svg>`;
   };
   SVG.plate = p => {
-    const W = 220, H = 56;
-    let s = `<rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="6" fill="${p.bg}" stroke="#222" stroke-width="2"/>`;
-    let tx = W / 2, ty = 38;
-    if (p.left) s += `<rect x="3" y="3" width="24" height="${H - 6}" rx="5" fill="${p.left}"/><text x="15" y="36" text-anchor="middle" fill="#fff" font-size="9" font-family="Nunito" font-weight="900">${p.id === "ua" ? "" : "★"}</text>`;
-    if (p.right) s += `<rect x="${W - 27}" y="3" width="24" height="${H - 6}" rx="5" fill="${p.right}" stroke="#222" stroke-width="1"/>`;
-    if (p.top) { s += `<rect x="3" y="3" width="${W - 6}" height="12" rx="4" fill="${p.top}"/>`; ty = 44; }
-    s += `<text x="${tx}" y="${ty}" text-anchor="middle" fill="${p.fg}" font-size="${p.text.length > 10 ? 18 : 24}" font-family="JetBrains Mono, monospace" font-weight="700">${esc(p.text)}</text>`;
-    return `<svg viewBox="0 0 ${W} ${H}" width="220" height="56">${s}</svg>`;
+    const F = { long: [216, 46], mid: [176, 60], short: [136, 72] }[p.fmt || "long"];
+    const [w, h] = F, x0 = (220 - w) / 2, y0 = (90 - h) / 2, x1 = x0 + w, y1 = y0 + h;
+    const bw = p.fmt === "short" ? 16 : 22, FF = "Helvetica Neue, Arial, sans-serif";
+    const stripes = (x, y, sw, sh, cols, vert) => cols.map((c, i) => vert
+      ? `<rect x="${x}" y="${y + sh * i / cols.length}" width="${sw}" height="${sh / cols.length}" fill="${c}"/>`
+      : `<rect x="${x + sw * i / cols.length}" y="${y}" width="${sw / cols.length}" height="${sh}" fill="${c}"/>`).join("");
+    let s = `<rect x="${x0}" y="${y0}" width="${w}" height="${h}" rx="5" fill="${p.bg}" stroke="#222" stroke-width="2"/>`;
+    if (p.half) s += `<clipPath id="ph${p.id}"><rect x="${x0}" y="${y0}" width="${w}" height="${h}" rx="5"/></clipPath><rect x="${x0}" y="${y0}" width="${w / 2}" height="${h}" fill="${p.half}" clip-path="url(#ph${p.id})"/><line x1="${x0 + w / 2}" y1="${y0}" x2="${x0 + w / 2}" y2="${y1}" stroke="#222" stroke-width="1" stroke-dasharray="3 2"/><rect x="${x0}" y="${y0}" width="${w}" height="${h}" rx="5" fill="none" stroke="#222" stroke-width="2"/><text x="${x0 + w / 4}" y="${y1 - 4}" text-anchor="middle" fill="#111" font-size="5.5" font-family="${FF}" font-weight="700" opacity=".7">DELANTE</text><text x="${x1 - w / 4}" y="${y1 - 4}" text-anchor="middle" fill="#111" font-size="5.5" font-family="${FF}" font-weight="700" opacity=".7">DETRÁS</text>`;
+    let tx0 = x0 + 4, tx1 = x1 - 4, ty0 = y0 + 3, ty1 = y1 - (p.half ? 9 : 3);
+    if (p.left) {
+      const lx = x0 + 2, ly = y0 + 2, lh = h - 4;
+      s += Array.isArray(p.left) ? `<clipPath id="pl${p.id}"><rect x="${lx}" y="${ly}" width="${bw}" height="${lh}" rx="4"/></clipPath><g clip-path="url(#pl${p.id})">${stripes(lx, ly, bw, lh, p.left, true)}</g>` : `<rect x="${lx}" y="${ly}" width="${bw}" height="${lh}" rx="4" fill="${p.left}"/>`;
+      if (p.stars) s += [...Array(12)].map((_, i) => { const a = i / 12 * Math.PI * 2; return `<circle cx="${lx + bw / 2 + Math.cos(a) * 6}" cy="${ly + 11 + Math.sin(a) * 6}" r="1" fill="#ffd400"/>`; }).join("");
+      if (p.flag) s += `<rect x="${lx + bw / 2 - 7}" y="${ly + 5}" width="14" height="10" fill="#fff" stroke="#fff" stroke-width=".5"/>${stripes(lx + bw / 2 - 7, ly + 5, 14, 10, p.flag, true)}`;
+      if (p.id === "ua") s += `<text x="${lx + bw / 2}" y="${ly + lh / 2 - 2}" text-anchor="middle" fill="#ffd400" font-size="12" font-family="${FF}" font-weight="700">Ψ</text>`;
+      if (p.lab) s += `<text x="${lx + bw / 2}" y="${y1 - 7}" text-anchor="middle" fill="${p.id === "ua" ? "#1b3fa0" : "#fff"}" font-size="${p.lab.length > 2 ? 7 : 9}" font-family="${FF}" font-weight="700">${esc(p.lab)}</text>`;
+      tx0 = lx + bw + 3;
+    }
+    if (p.right) {
+      const rx = x1 - 2 - bw, ry = y0 + 2, rh = h - 4;
+      s += `<rect x="${rx}" y="${ry}" width="${bw}" height="${rh}" rx="4" fill="${p.right}" stroke="${p.right === "#fff" ? "#222" : "none"}" stroke-width="1"/>`;
+      if (p.rflag) s += stripes(rx + 3, y1 - 9, bw - 6, 5, p.rflag, true);
+      if (p.rlab) { const [a, b2] = p.rlab.split(" "); s += `<text x="${rx + bw / 2}" y="${ry + (b2 ? 16 : rh / 2 + 4)}" text-anchor="middle" fill="${p.right === "#fff" ? "#111" : p.right === "#ffd400" ? "#111" : "#fff"}" font-size="${b2 ? 12 : 9}" font-family="${FF}" font-weight="700">${esc(a)}</text>${b2 ? `<text x="${rx + bw / 2}" y="${ry + 25}" text-anchor="middle" fill="#111" font-size="6" font-family="${FF}" font-weight="700">${esc(b2)}</text>` : ""}`; }
+      tx1 = rx - 3;
+    }
+    if (p.top) {
+      s += Array.isArray(p.top) ? `<clipPath id="pt${p.id}"><rect x="${x0 + 2}" y="${y0 + 2}" width="${w - 4}" height="12" rx="3"/></clipPath><g clip-path="url(#pt${p.id})">${stripes(x0 + 2, y0 + 2, w - 4, 12, p.top, true)}</g>` : `<rect x="${x0 + 2}" y="${y0 + 2}" width="${w - 4}" height="12" rx="3" fill="${p.top}"/>`;
+      if (p.tlab) s += `<text x="${220 / 2}" y="${y0 + 11}" text-anchor="middle" fill="${Array.isArray(p.top) ? "#111" : "#fff"}" font-size="7" font-family="${FF}" font-weight="700" letter-spacing="1">${esc(p.tlab)}</text>`;
+      ty0 = y0 + 15;
+    }
+    if (p.ttext) { s += `<text x="${(tx0 + tx1) / 2}" y="${y0 + 11}" text-anchor="middle" fill="${p.fg}" font-size="7" font-family="${FF}" font-weight="700" letter-spacing=".5">${esc(p.ttext)}</text>`; ty0 = y0 + 13; }
+    if (p.btext) { s += `<text x="${(tx0 + tx1) / 2}" y="${y1 - 5}" text-anchor="middle" fill="${p.fg}" font-size="5.5" font-family="${FF}" font-weight="700" opacity=".85">${esc(p.btext)}</text>`; ty1 = y1 - 11; }
+    if (p.id === "ch") { s += `<rect x="${x0 + 5}" y="${y0 + 15}" width="12" height="14" rx="2" fill="#e02020"/><path d="M${x0 + 11} ${y0 + 18} v8 M${x0 + 7} ${y0 + 22} h8" stroke="#fff" stroke-width="2.4"/><rect x="${x1 - 17}" y="${y0 + 15}" width="12" height="14" rx="2" fill="#1b3fa0"/><rect x="${x1 - 17}" y="${y0 + 15}" width="6" height="14" rx="2" fill="#fff"/>`; tx0 = x0 + 20; tx1 = x1 - 20; }
+    const aw = tx1 - tx0, ah = ty1 - ty0, n = Math.max(p.text.length, 4);
+    const fs = Math.min(ah * .78, aw / (n * .62), 30);
+    s += `<text x="${(tx0 + tx1) / 2}" y="${(ty0 + ty1) / 2 + fs * .36}" text-anchor="middle" fill="${p.fg}" font-size="${fs}" font-family="${FF}" font-weight="700" letter-spacing="${fs > 18 ? 1 : 0}">${esc(p.text)}</text>`;
+    return `<svg viewBox="0 0 220 90" width="220" height="90">${s}</svg>`;
   };
   SVG.car = c => {
     const W = 220, H = 110, g = 92;

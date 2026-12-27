@@ -1,196 +1,2885 @@
 {
  "bollards": [
-  {"id":"fr","name":"Francia","countries":["fr","sn","ad"],"desc":"Blanco, plano y ancho, con un reflectante rojo rectangular cerca de la cabeza. Senegal usa el mismo diseño.","shape":"flat","body":"#f4f4f4","refl":[{"y":14,"h":16,"color":"#e02020"}],"back":"Blanco con reflectante blanco."},
-  {"id":"es","name":"España","countries":["es"],"desc":"Blanco, hueco, con reflectante amarillo-naranja delante y dos puntos blancos detrás.","shape":"rect","body":"#f4f4f4","refl":[{"y":16,"h":14,"color":"#f6a300"}],"back":"Dos puntos blancos redondos."},
-  {"id":"pt","name":"Portugal","countries":["pt"],"desc":"Muy parecido al español, pero el reflectante amarillo suele ir en una cabeza biselada y es más estrecho.","shape":"bevel","body":"#f4f4f4","refl":[{"y":12,"h":12,"color":"#f6c000"}],"back":"Dos puntos blancos."},
-  {"id":"it","name":"Italia","countries":["it","sm","al"],"desc":"Blanco con cabeza negra y reflectante rojo rectangular delante. Albania y San Marino usan el mismo.","shape":"rect","body":"#f4f4f4","cap":{"h":12,"color":"#111"},"refl":[{"y":20,"h":14,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"de","name":"Alemania","countries":["de"],"desc":"Blanco, trapezoidal, con banda negra a media altura y un reflectante rectangular dentro de la banda.","shape":"taper","body":"#f4f4f4","bands":[{"y":30,"h":22,"color":"#111"}],"refl":[{"y":34,"h":14,"color":"#fff","w":8}],"back":"Dos puntos blancos redondos en la banda negra."},
-  {"id":"at","name":"Austria","countries":["at"],"desc":"Blanco con cabeza negra, reflectante rojo estrecho delante y dos rectángulos blancos detrás.","shape":"rect","body":"#f4f4f4","cap":{"h":10,"color":"#111"},"refl":[{"y":18,"h":18,"color":"#e02020","w":7}],"back":"Dos rectángulos blancos."},
-  {"id":"ch","name":"Suiza · Liechtenstein","countries":["ch","li"],"desc":"Blanco con banda negra y reflectante rectangular dentro; en curvas, marcas amarillas en el borde.","shape":"rect","body":"#f4f4f4","bands":[{"y":22,"h":18,"color":"#111"}],"refl":[{"y":25,"h":12,"color":"#fff","w":9}],"back":"Reflectante blanco."},
-  {"id":"nl","name":"Países Bajos","countries":["nl"],"desc":"Blanco, plano y fino, con reflectante rojo delante y blanco detrás. Sin cabeza negra.","shape":"flat","body":"#f4f4f4","refl":[{"y":10,"h":12,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"be","name":"Bélgica · Luxemburgo","countries":["be","lu"],"desc":"Blanco, cuadrado, con reflectante rojo o naranja delante y blanco detrás; muy parecido al neerlandés.","shape":"rect","body":"#f4f4f4","refl":[{"y":12,"h":14,"color":"#e84e1b"}],"back":"Reflectante blanco."},
-  {"id":"dk","name":"Dinamarca","countries":["dk"],"desc":"Blanco, muy fino, con reflectante rojo rectangular y un borde rojo alrededor.","shape":"thin","body":"#f4f4f4","refl":[{"y":10,"h":22,"color":"#e02020","w":6}],"back":"Reflectante blanco, a veces nada."},
-  {"id":"se","name":"Suecia","countries":["se"],"desc":"Blanco de plástico con reflectante amarillo-naranja alargado; a veces de color amarillo entero en invierno.","shape":"flat","body":"#f4f4f4","refl":[{"y":10,"h":26,"color":"#f6a300","w":8}],"back":"Igual que delante."},
-  {"id":"no","name":"Noruega","countries":["no"],"desc":"Negro con reflectante blanco: único en Europa.","shape":"thin","body":"#1a1a1a","refl":[{"y":10,"h":18,"color":"#fff","w":6}],"back":"Reflectante blanco."},
-  {"id":"fi","name":"Finlandia","countries":["fi"],"desc":"Blanco con reflectante amarillo; en el norte muchos son altos, de plástico, con franja negra.","shape":"thin","body":"#f4f4f4","bands":[{"y":30,"h":6,"color":"#111"}],"refl":[{"y":8,"h":16,"color":"#ffd400","w":7}],"back":"Reflectante blanco."},
-  {"id":"is","name":"Islandia","countries":["is"],"desc":"Amarillo, alto y fino, con reflectante blanco: único en el juego.","shape":"thin","body":"#ffd400","refl":[{"y":10,"h":10,"color":"#fff","w":6}],"back":"Igual."},
-  {"id":"pl","name":"Polonia","countries":["pl"],"desc":"Blanco con banda roja y reflectante naranja debajo; sección plana con bordes redondeados.","shape":"flat","body":"#f4f4f4","bands":[{"y":12,"h":10,"color":"#e02020"}],"refl":[{"y":26,"h":10,"color":"#f6a300"}],"back":"Reflectante blanco."},
-  {"id":"hu","name":"Hungría","countries":["hu"],"desc":"Blanco con una banda roja ancha a media altura; reflectante dentro de la banda.","shape":"rect","body":"#f4f4f4","bands":[{"y":22,"h":24,"color":"#e02020"}],"refl":[{"y":28,"h":12,"color":"#fff","w":8}],"back":"Igual."},
-  {"id":"cz","name":"Chequia","countries":["cz"],"desc":"Blanco con cabeza negra y reflectante naranja; a menudo con base negra.","shape":"rect","body":"#f4f4f4","cap":{"h":10,"color":"#111"},"refl":[{"y":16,"h":16,"color":"#f6a300"}],"back":"Reflectante blanco."},
-  {"id":"sk","name":"Eslovaquia","countries":["sk"],"desc":"Blanco con cabeza negra y reflectante naranja o rojo; casi igual que Chequia.","shape":"rect","body":"#f4f4f4","cap":{"h":10,"color":"#111"},"refl":[{"y":16,"h":16,"color":"#ff7a00"}],"back":"Reflectante blanco."},
-  {"id":"ee","name":"Estonia · Letonia · Lituania","countries":["ee","lv","lt"],"desc":"Blancos con cabeza negra y reflectante rectangular. Estonia: banda negra ancha; Lituania: reflectante más alto.","shape":"rect","body":"#f4f4f4","bands":[{"y":8,"h":16,"color":"#111"}],"refl":[{"y":30,"h":12,"color":"#fff","w":9}],"back":"Dos puntos blancos."},
-  {"id":"ro","name":"Rumanía","countries":["ro"],"desc":"Blanco con cabeza negra y reflectante rojo; muy frecuentes en carreteras nacionales.","shape":"rect","body":"#f4f4f4","cap":{"h":12,"color":"#111"},"refl":[{"y":20,"h":12,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"gr","name":"Grecia","countries":["gr"],"desc":"Blanco con cabeza negra y reflectante rojo; en Grecia muchos están rotos o torcidos.","shape":"taper","body":"#f4f4f4","cap":{"h":12,"color":"#111"},"refl":[{"y":22,"h":10,"color":"#e02020"}],"back":"Reflectante amarillo o blanco."},
-  {"id":"tr","name":"Turquía","countries":["tr"],"desc":"Blanco con cabeza negra y reflectante rojo; también hitos de hormigón blancos y negros.","shape":"rect","body":"#f4f4f4","cap":{"h":12,"color":"#111"},"refl":[{"y":22,"h":10,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"yu","name":"Balcanes (ex-Yugoslavia)","countries":["hr","si","rs","ba","me","mk","xk"],"desc":"Blancos con cabeza negra, reflectante rojo y a menudo una franja negra extra: Croacia, Eslovenia, Serbia, Bosnia, Montenegro, Macedonia del Norte, Kosovo.","shape":"rect","body":"#f4f4f4","cap":{"h":10,"color":"#111"},"bands":[{"y":40,"h":6,"color":"#111"}],"refl":[{"y":18,"h":12,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"ru","name":"Rusia · Ucrania · Bielorrusia","countries":["ru","ua","kz","kg"],"desc":"Blanco con una banda negra inclinada o recta y reflectante rojo; en Asia Central son parecidos.","shape":"rect","body":"#f4f4f4","bands":[{"y":14,"h":10,"color":"#111"}],"refl":[{"y":28,"h":10,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"gb","name":"Reino Unido","countries":["gb","im","je","gi"],"desc":"Blanco, con reflectante rojo en el lado izquierdo de la carretera y blanco en el derecho. Rectángulo bajo, poco visible.","shape":"low","body":"#f4f4f4","refl":[{"y":8,"h":10,"color":"#e02020"}],"back":"Blanco."},
-  {"id":"ie","name":"Irlanda","countries":["ie"],"desc":"Blanco con reflectante rojo redondeado; poco frecuentes.","shape":"rect","body":"#f4f4f4","refl":[{"y":12,"h":12,"color":"#e02020","shape":"circle"}],"back":"Reflectante blanco."},
-  {"id":"au","name":"Australia","countries":["au","cx"],"desc":"Blanco, plano, con reflectante rojo (izquierda) o blanco (derecha); a veces con franja roja ancha.","shape":"flat","body":"#f4f4f4","refl":[{"y":10,"h":12,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"nz","name":"Nueva Zelanda","countries":["nz"],"desc":"Blanco con cabeza negra y reflectante rojo delante, blanco detrás.","shape":"rect","body":"#f4f4f4","cap":{"h":10,"color":"#111"},"refl":[{"y":18,"h":12,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"mx","name":"México","countries":["mx"],"desc":"Único: blanco con una franja negra ancha abajo y un reflectante amarillo-naranja arriba.","shape":"rect","body":"#f4f4f4","bands":[{"y":48,"h":30,"color":"#111"}],"refl":[{"y":12,"h":14,"color":"#f6a300"}],"back":"Igual."},
-  {"id":"uy","name":"Uruguay","countries":["uy"],"desc":"Blanco con reflectante rojo, parecido al francés pero más estrecho.","shape":"rect","body":"#f4f4f4","refl":[{"y":14,"h":14,"color":"#e02020"}],"back":"Reflectante blanco."},
-  {"id":"za","name":"Sudáfrica","countries":["za","sz","ls","bw","na"],"desc":"Blancos con reflectante amarillo (lado izquierdo) o rojo (derecho). Lesoto y Botsuana usan diseños parecidos.","shape":"rect","body":"#f4f4f4","refl":[{"y":14,"h":14,"color":"#ffd400"}],"back":"Reflectante rojo en el otro lado."},
-  {"id":"my","name":"Malasia · Tailandia","countries":["my","th"],"desc":"Hitos de hormigón blancos y negros: Malasia a rayas, Tailandia blanco con cabeza negra.","shape":"rect","body":"#f4f4f4","bands":[{"y":0,"h":12,"color":"#111"},{"y":24,"h":12,"color":"#111"},{"y":48,"h":12,"color":"#111"}],"refl":[],"back":"Igual."},
-  {"id":"jp","name":"Japón","countries":["jp"],"desc":"Casi no hay bolardos: Japón usa postes delineadores finos con reflectantes y flechas colgantes en Hokkaido.","shape":"thin","body":"#f4f4f4","refl":[{"y":6,"h":6,"color":"#e02020","shape":"circle"},{"y":16,"h":6,"color":"#e02020","shape":"circle"}],"back":"Igual."}
+  {
+   "id": "fr",
+   "name": "Francia",
+   "countries": [
+    "fr",
+    "sn",
+    "ad"
+   ],
+   "desc": "Blanco, plano y ancho, con un reflectante rojo rectangular cerca de la cabeza. Senegal usa el mismo diseño.",
+   "shape": "flat",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 14,
+     "h": 16,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Blanco con reflectante blanco."
+  },
+  {
+   "id": "es",
+   "name": "España",
+   "countries": [
+    "es"
+   ],
+   "desc": "Blanco, hueco, con reflectante amarillo-naranja delante y dos puntos blancos detrás.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 16,
+     "h": 14,
+     "color": "#f6a300"
+    }
+   ],
+   "back": "Dos puntos blancos redondos."
+  },
+  {
+   "id": "pt",
+   "name": "Portugal",
+   "countries": [
+    "pt"
+   ],
+   "desc": "Muy parecido al español, pero el reflectante amarillo suele ir en una cabeza biselada y es más estrecho.",
+   "shape": "bevel",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 12,
+     "h": 12,
+     "color": "#f6c000"
+    }
+   ],
+   "back": "Dos puntos blancos."
+  },
+  {
+   "id": "it",
+   "name": "Italia",
+   "countries": [
+    "it",
+    "sm",
+    "al"
+   ],
+   "desc": "Blanco con cabeza negra y reflectante rojo rectangular delante. Albania y San Marino usan el mismo.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 12,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 20,
+     "h": 14,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "de",
+   "name": "Alemania",
+   "countries": [
+    "de"
+   ],
+   "desc": "Blanco, trapezoidal, con banda negra a media altura y un reflectante rectangular dentro de la banda.",
+   "shape": "taper",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 30,
+     "h": 22,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 34,
+     "h": 14,
+     "color": "#fff",
+     "w": 8
+    }
+   ],
+   "back": "Dos puntos blancos redondos en la banda negra."
+  },
+  {
+   "id": "at",
+   "name": "Austria",
+   "countries": [
+    "at"
+   ],
+   "desc": "Blanco con cabeza negra, reflectante rojo estrecho delante y dos rectángulos blancos detrás.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 10,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 18,
+     "h": 18,
+     "color": "#e02020",
+     "w": 7
+    }
+   ],
+   "back": "Dos rectángulos blancos."
+  },
+  {
+   "id": "ch",
+   "name": "Suiza · Liechtenstein",
+   "countries": [
+    "ch",
+    "li"
+   ],
+   "desc": "Blanco con banda negra y reflectante rectangular dentro; en curvas, marcas amarillas en el borde.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 22,
+     "h": 18,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 25,
+     "h": 12,
+     "color": "#fff",
+     "w": 9
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "nl",
+   "name": "Países Bajos",
+   "countries": [
+    "nl"
+   ],
+   "desc": "Blanco, plano y fino, con reflectante rojo delante y blanco detrás. Sin cabeza negra.",
+   "shape": "flat",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 10,
+     "h": 12,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "be",
+   "name": "Bélgica · Luxemburgo",
+   "countries": [
+    "be",
+    "lu"
+   ],
+   "desc": "Blanco, cuadrado, con reflectante rojo o naranja delante y blanco detrás; muy parecido al neerlandés.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 12,
+     "h": 14,
+     "color": "#e84e1b"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "dk",
+   "name": "Dinamarca",
+   "countries": [
+    "dk"
+   ],
+   "desc": "Blanco, muy fino, con reflectante rojo rectangular y un borde rojo alrededor.",
+   "shape": "thin",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 10,
+     "h": 22,
+     "color": "#e02020",
+     "w": 6
+    }
+   ],
+   "back": "Reflectante blanco, a veces nada."
+  },
+  {
+   "id": "se",
+   "name": "Suecia",
+   "countries": [
+    "se"
+   ],
+   "desc": "Blanco de plástico con reflectante amarillo-naranja alargado; a veces de color amarillo entero en invierno.",
+   "shape": "flat",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 10,
+     "h": 26,
+     "color": "#f6a300",
+     "w": 8
+    }
+   ],
+   "back": "Igual que delante."
+  },
+  {
+   "id": "no",
+   "name": "Noruega",
+   "countries": [
+    "no"
+   ],
+   "desc": "Negro con reflectante blanco: único en Europa.",
+   "shape": "thin",
+   "body": "#1a1a1a",
+   "refl": [
+    {
+     "y": 10,
+     "h": 18,
+     "color": "#fff",
+     "w": 6
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "fi",
+   "name": "Finlandia",
+   "countries": [
+    "fi"
+   ],
+   "desc": "Blanco con reflectante amarillo; en el norte muchos son altos, de plástico, con franja negra.",
+   "shape": "thin",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 30,
+     "h": 6,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 8,
+     "h": 16,
+     "color": "#ffd400",
+     "w": 7
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "is",
+   "name": "Islandia",
+   "countries": [
+    "is"
+   ],
+   "desc": "Amarillo, alto y fino, con reflectante blanco: único en el juego.",
+   "shape": "thin",
+   "body": "#ffd400",
+   "refl": [
+    {
+     "y": 10,
+     "h": 10,
+     "color": "#fff",
+     "w": 6
+    }
+   ],
+   "back": "Igual."
+  },
+  {
+   "id": "pl",
+   "name": "Polonia",
+   "countries": [
+    "pl"
+   ],
+   "desc": "Blanco con banda roja y reflectante naranja debajo; sección plana con bordes redondeados.",
+   "shape": "flat",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 12,
+     "h": 10,
+     "color": "#e02020"
+    }
+   ],
+   "refl": [
+    {
+     "y": 26,
+     "h": 10,
+     "color": "#f6a300"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "hu",
+   "name": "Hungría",
+   "countries": [
+    "hu"
+   ],
+   "desc": "Blanco con una banda roja ancha a media altura; reflectante dentro de la banda.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 22,
+     "h": 24,
+     "color": "#e02020"
+    }
+   ],
+   "refl": [
+    {
+     "y": 28,
+     "h": 12,
+     "color": "#fff",
+     "w": 8
+    }
+   ],
+   "back": "Igual."
+  },
+  {
+   "id": "cz",
+   "name": "Chequia",
+   "countries": [
+    "cz"
+   ],
+   "desc": "Blanco con cabeza negra y reflectante naranja; a menudo con base negra.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 10,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 16,
+     "h": 16,
+     "color": "#f6a300"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "sk",
+   "name": "Eslovaquia",
+   "countries": [
+    "sk"
+   ],
+   "desc": "Blanco con cabeza negra y reflectante naranja o rojo; casi igual que Chequia.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 10,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 16,
+     "h": 16,
+     "color": "#ff7a00"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "ee",
+   "name": "Estonia · Letonia · Lituania",
+   "countries": [
+    "ee",
+    "lv",
+    "lt"
+   ],
+   "desc": "Blancos con cabeza negra y reflectante rectangular. Estonia: banda negra ancha; Lituania: reflectante más alto.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 8,
+     "h": 16,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 30,
+     "h": 12,
+     "color": "#fff",
+     "w": 9
+    }
+   ],
+   "back": "Dos puntos blancos."
+  },
+  {
+   "id": "ro",
+   "name": "Rumanía",
+   "countries": [
+    "ro"
+   ],
+   "desc": "Blanco con cabeza negra y reflectante rojo; muy frecuentes en carreteras nacionales.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 12,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 20,
+     "h": 12,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "gr",
+   "name": "Grecia",
+   "countries": [
+    "gr"
+   ],
+   "desc": "Blanco con cabeza negra y reflectante rojo; en Grecia muchos están rotos o torcidos.",
+   "shape": "taper",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 12,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 22,
+     "h": 10,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante amarillo o blanco."
+  },
+  {
+   "id": "tr",
+   "name": "Turquía",
+   "countries": [
+    "tr"
+   ],
+   "desc": "Blanco con cabeza negra y reflectante rojo; también hitos de hormigón blancos y negros.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 12,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 22,
+     "h": 10,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "yu",
+   "name": "Balcanes (ex-Yugoslavia)",
+   "countries": [
+    "hr",
+    "si",
+    "rs",
+    "ba",
+    "me",
+    "mk",
+    "xk"
+   ],
+   "desc": "Blancos con cabeza negra, reflectante rojo y a menudo una franja negra extra: Croacia, Eslovenia, Serbia, Bosnia, Montenegro, Macedonia del Norte, Kosovo.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 10,
+    "color": "#111"
+   },
+   "bands": [
+    {
+     "y": 40,
+     "h": 6,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 18,
+     "h": 12,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "ru",
+   "name": "Rusia · Ucrania · Bielorrusia",
+   "countries": [
+    "ru",
+    "ua",
+    "kz",
+    "kg"
+   ],
+   "desc": "Blanco con una banda negra inclinada o recta y reflectante rojo; en Asia Central son parecidos.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 14,
+     "h": 10,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 28,
+     "h": 10,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "gb",
+   "name": "Reino Unido",
+   "countries": [
+    "gb",
+    "im",
+    "je",
+    "gi"
+   ],
+   "desc": "Blanco, con reflectante rojo en el lado izquierdo de la carretera y blanco en el derecho. Rectángulo bajo, poco visible.",
+   "shape": "low",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 8,
+     "h": 10,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Blanco."
+  },
+  {
+   "id": "ie",
+   "name": "Irlanda",
+   "countries": [
+    "ie"
+   ],
+   "desc": "Blanco con reflectante rojo redondeado; poco frecuentes.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 12,
+     "h": 12,
+     "color": "#e02020",
+     "shape": "circle"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "countries": [
+    "au",
+    "cx"
+   ],
+   "desc": "Blanco, plano, con reflectante rojo (izquierda) o blanco (derecha); a veces con franja roja ancha.",
+   "shape": "flat",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 10,
+     "h": 12,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "nz",
+   "name": "Nueva Zelanda",
+   "countries": [
+    "nz"
+   ],
+   "desc": "Blanco con cabeza negra y reflectante rojo delante, blanco detrás.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "cap": {
+    "h": 10,
+    "color": "#111"
+   },
+   "refl": [
+    {
+     "y": 18,
+     "h": 12,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "mx",
+   "name": "México",
+   "countries": [
+    "mx"
+   ],
+   "desc": "Único: blanco con una franja negra ancha abajo y un reflectante amarillo-naranja arriba.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 48,
+     "h": 30,
+     "color": "#111"
+    }
+   ],
+   "refl": [
+    {
+     "y": 12,
+     "h": 14,
+     "color": "#f6a300"
+    }
+   ],
+   "back": "Igual."
+  },
+  {
+   "id": "uy",
+   "name": "Uruguay",
+   "countries": [
+    "uy"
+   ],
+   "desc": "Blanco con reflectante rojo, parecido al francés pero más estrecho.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 14,
+     "h": 14,
+     "color": "#e02020"
+    }
+   ],
+   "back": "Reflectante blanco."
+  },
+  {
+   "id": "za",
+   "name": "Sudáfrica",
+   "countries": [
+    "za",
+    "sz",
+    "ls",
+    "bw",
+    "na"
+   ],
+   "desc": "Blancos con reflectante amarillo (lado izquierdo) o rojo (derecho). Lesoto y Botsuana usan diseños parecidos.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 14,
+     "h": 14,
+     "color": "#ffd400"
+    }
+   ],
+   "back": "Reflectante rojo en el otro lado."
+  },
+  {
+   "id": "my",
+   "name": "Malasia · Tailandia",
+   "countries": [
+    "my",
+    "th"
+   ],
+   "desc": "Hitos de hormigón blancos y negros: Malasia a rayas, Tailandia blanco con cabeza negra.",
+   "shape": "rect",
+   "body": "#f4f4f4",
+   "bands": [
+    {
+     "y": 0,
+     "h": 12,
+     "color": "#111"
+    },
+    {
+     "y": 24,
+     "h": 12,
+     "color": "#111"
+    },
+    {
+     "y": 48,
+     "h": 12,
+     "color": "#111"
+    }
+   ],
+   "refl": [],
+   "back": "Igual."
+  },
+  {
+   "id": "jp",
+   "name": "Japón",
+   "countries": [
+    "jp"
+   ],
+   "desc": "Casi no hay bolardos: Japón usa postes delineadores finos con reflectantes y flechas colgantes en Hokkaido.",
+   "shape": "thin",
+   "body": "#f4f4f4",
+   "refl": [
+    {
+     "y": 6,
+     "h": 6,
+     "color": "#e02020",
+     "shape": "circle"
+    },
+    {
+     "y": 16,
+     "h": 6,
+     "color": "#e02020",
+     "shape": "circle"
+    }
+   ],
+   "back": "Igual."
+  }
  ],
  "poles": [
-  {"id":"ar","name":"Argentina","countries":["ar"],"desc":"Dos postes de hormigón pegados, unidos por travesaños: el poste 'doble' argentino.","type":"double","color":"#b9b9b9"},
-  {"id":"gr","name":"Grecia","countries":["gr"],"desc":"Poste de madera con un armazón metálico arriba que sujeta cinco cables en línea.","type":"wood","color":"#9a6b3f","top":"frame5"},
-  {"id":"fr","name":"Francia (remate francés)","countries":["fr","es","pt"],"desc":"Remate 'francés': barra superior algo curvada, con aisladores en forma de rombo. También en España y Portugal.","type":"concrete","color":"#bdbdbd","top":"french"},
-  {"id":"es","name":"España · Portugal","countries":["es","pt"],"desc":"Hormigón con huecos cuadrados que parecen peldaños; grises y muy frecuentes en pueblos.","type":"holes","color":"#bdbdbd","holes":"square"},
-  {"id":"hu","name":"Hungría","countries":["hu"],"desc":"Hormigón con huecos cuadrados, más estrecho y afilado arriba.","type":"holes","color":"#c9c9c9","holes":"square","taper":true},
-  {"id":"ro","name":"Rumanía","countries":["ro"],"desc":"Hormigón con huecos redondos; los pueblos están llenos de ellos.","type":"holes","color":"#c5c5c5","holes":"round"},
-  {"id":"br","name":"Brasil","countries":["br"],"desc":"Hormigón redondo con huecos a lo largo del poste y base pintada de negro o amarillo.","type":"holes","color":"#cfcfcf","holes":"round","base":"#222"},
-  {"id":"pl","name":"Polonia","countries":["pl"],"desc":"Hormigón plano y ancho con huecos en escalera, a veces doble.","type":"holes","color":"#b5b5b5","holes":"ladder"},
-  {"id":"ru","name":"Rusia · Ucrania","countries":["ru","ua","by","kz"],"desc":"Hormigón en forma de A con un poste de madera atado encima: el 'poste soviético'.","type":"aframe","color":"#a8a8a8"},
-  {"id":"jp","name":"Japón","countries":["jp"],"desc":"Hormigón redondo gris, muy alto, con muchos cables y transformadores; numerados con placa amarilla.","type":"round","color":"#b0b0b0","plate":"#ffdf64"},
-  {"id":"kr","name":"Corea del Sur","countries":["kr"],"desc":"Hormigón redondo gris con una franja amarilla o placa negra; cables muy abundantes.","type":"round","color":"#b8b8b8","plate":"#222"},
-  {"id":"us","name":"Estados Unidos · Canadá","countries":["us","ca"],"desc":"Madera marrón con travesaño horizontal y aisladores; en Canadá a menudo con placas amarillas.","type":"wood","color":"#8b5a2b","top":"cross"},
-  {"id":"au","name":"Australia","countries":["au"],"desc":"Madera con travesaño y, a menudo, un cilindro blanco o tubo en la base.","type":"wood","color":"#7d5a3c","top":"cross","base":"#eee"},
-  {"id":"nz","name":"Nueva Zelanda","countries":["nz"],"desc":"Hormigón cuadrado afilado, gris claro, con travesaño.","type":"concrete","color":"#c8c8c8","top":"cross","taper":true},
-  {"id":"gb","name":"Reino Unido · Irlanda","countries":["gb","ie"],"desc":"Madera con una placa amarilla 'Danger of death'; en Irlanda, placas amarillas con números.","type":"wood","color":"#8a6a4a","top":"none","plate":"#ffdf64"},
-  {"id":"fi","name":"Finlandia · Suecia","countries":["fi","se"],"desc":"Madera clara, a veces con un cono o escalera de metal; Suecia con cables en forma de triángulo.","type":"wood","color":"#c9a97a","top":"tri"},
-  {"id":"it","name":"Italia","countries":["it"],"desc":"Hormigón redondo o hexagonal gris, con aisladores en 'uve' o sin travesaño.","type":"round","color":"#bfbfbf"},
-  {"id":"mx","name":"México","countries":["mx"],"desc":"Madera o hormigón con transformadores grises y muchos cables; a menudo pintado por abajo.","type":"wood","color":"#9a7a5a","top":"cross","base":"#fff"},
-  {"id":"th","name":"Tailandia","countries":["th"],"desc":"Hormigón cuadrado muy alto con huecos y travesaño; a menudo con cables desordenados.","type":"holes","color":"#cfcfcf","holes":"square","tall":true},
-  {"id":"ph","name":"Filipinas · Indonesia","countries":["ph","id"],"desc":"Hormigón redondo o cuadrado con agujeros; en Indonesia muchos son cortos con cables bajos.","type":"holes","color":"#c0c0c0","holes":"round"},
-  {"id":"za","name":"Sudáfrica","countries":["za"],"desc":"Madera con travesaño y aisladores; muchos postes dobles en forma de H.","type":"wood","color":"#7a5a40","top":"cross","double":true},
-  {"id":"ke","name":"Kenia · Uganda","countries":["ke","ug"],"desc":"Madera tratada, oscura, a menudo torcida y con pocos cables.","type":"wood","color":"#5a4030","top":"none"},
-  {"id":"tr","name":"Turquía","countries":["tr"],"desc":"Hormigón gris con placas de aviso negras y amarillas; también muchos postes de alumbrado.","type":"concrete","color":"#bdbdbd","plate":"#ffdf64"},
-  {"id":"cl","name":"Chile","countries":["cl"],"desc":"Hormigón con marcas o franjas a media altura; muchos con base negra.","type":"concrete","color":"#c4c4c4","base":"#222"},
-  {"id":"bd","name":"Bangladés · India","countries":["bd","in"],"desc":"Hormigón con placas de publicidad y cables en madeja; en India muchos con franjas blancas y negras.","type":"concrete","color":"#bdbdbd","stripes":true}
+  {
+   "id": "ar",
+   "name": "Argentina",
+   "countries": [
+    "ar"
+   ],
+   "desc": "Dos postes de hormigón pegados, unidos por travesaños: el poste 'doble' argentino.",
+   "type": "double",
+   "color": "#b9b9b9"
+  },
+  {
+   "id": "gr",
+   "name": "Grecia",
+   "countries": [
+    "gr"
+   ],
+   "desc": "Poste de madera con un armazón metálico arriba que sujeta cinco cables en línea.",
+   "type": "wood",
+   "color": "#9a6b3f",
+   "top": "frame5"
+  },
+  {
+   "id": "fr",
+   "name": "Francia (remate francés)",
+   "countries": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "desc": "Remate 'francés': barra superior algo curvada, con aisladores en forma de rombo. También en España y Portugal.",
+   "type": "concrete",
+   "color": "#bdbdbd",
+   "top": "french"
+  },
+  {
+   "id": "es",
+   "name": "España · Portugal",
+   "countries": [
+    "es",
+    "pt"
+   ],
+   "desc": "Hormigón con huecos cuadrados que parecen peldaños; grises y muy frecuentes en pueblos.",
+   "type": "holes",
+   "color": "#bdbdbd",
+   "holes": "square"
+  },
+  {
+   "id": "hu",
+   "name": "Hungría",
+   "countries": [
+    "hu"
+   ],
+   "desc": "Hormigón con huecos cuadrados, más estrecho y afilado arriba.",
+   "type": "holes",
+   "color": "#c9c9c9",
+   "holes": "square",
+   "taper": true
+  },
+  {
+   "id": "ro",
+   "name": "Rumanía",
+   "countries": [
+    "ro"
+   ],
+   "desc": "Hormigón con huecos redondos; los pueblos están llenos de ellos.",
+   "type": "holes",
+   "color": "#c5c5c5",
+   "holes": "round"
+  },
+  {
+   "id": "br",
+   "name": "Brasil",
+   "countries": [
+    "br"
+   ],
+   "desc": "Hormigón redondo con huecos a lo largo del poste y base pintada de negro o amarillo.",
+   "type": "holes",
+   "color": "#cfcfcf",
+   "holes": "round",
+   "base": "#222"
+  },
+  {
+   "id": "pl",
+   "name": "Polonia",
+   "countries": [
+    "pl"
+   ],
+   "desc": "Hormigón plano y ancho con huecos en escalera, a veces doble.",
+   "type": "holes",
+   "color": "#b5b5b5",
+   "holes": "ladder"
+  },
+  {
+   "id": "ru",
+   "name": "Rusia · Ucrania",
+   "countries": [
+    "ru",
+    "ua",
+    "by",
+    "kz"
+   ],
+   "desc": "Hormigón en forma de A con un poste de madera atado encima: el 'poste soviético'.",
+   "type": "aframe",
+   "color": "#a8a8a8"
+  },
+  {
+   "id": "jp",
+   "name": "Japón",
+   "countries": [
+    "jp"
+   ],
+   "desc": "Hormigón redondo gris, muy alto, con muchos cables y transformadores; numerados con placa amarilla.",
+   "type": "round",
+   "color": "#b0b0b0",
+   "plate": "#ffdf64"
+  },
+  {
+   "id": "kr",
+   "name": "Corea del Sur",
+   "countries": [
+    "kr"
+   ],
+   "desc": "Hormigón redondo gris con una franja amarilla o placa negra; cables muy abundantes.",
+   "type": "round",
+   "color": "#b8b8b8",
+   "plate": "#222"
+  },
+  {
+   "id": "us",
+   "name": "Estados Unidos · Canadá",
+   "countries": [
+    "us",
+    "ca"
+   ],
+   "desc": "Madera marrón con travesaño horizontal y aisladores; en Canadá a menudo con placas amarillas.",
+   "type": "wood",
+   "color": "#8b5a2b",
+   "top": "cross"
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "countries": [
+    "au"
+   ],
+   "desc": "Madera con travesaño y, a menudo, un cilindro blanco o tubo en la base.",
+   "type": "wood",
+   "color": "#7d5a3c",
+   "top": "cross",
+   "base": "#eee"
+  },
+  {
+   "id": "nz",
+   "name": "Nueva Zelanda",
+   "countries": [
+    "nz"
+   ],
+   "desc": "Hormigón cuadrado afilado, gris claro, con travesaño.",
+   "type": "concrete",
+   "color": "#c8c8c8",
+   "top": "cross",
+   "taper": true
+  },
+  {
+   "id": "gb",
+   "name": "Reino Unido · Irlanda",
+   "countries": [
+    "gb",
+    "ie"
+   ],
+   "desc": "Madera con una placa amarilla 'Danger of death'; en Irlanda, placas amarillas con números.",
+   "type": "wood",
+   "color": "#8a6a4a",
+   "top": "none",
+   "plate": "#ffdf64"
+  },
+  {
+   "id": "fi",
+   "name": "Finlandia · Suecia",
+   "countries": [
+    "fi",
+    "se"
+   ],
+   "desc": "Madera clara, a veces con un cono o escalera de metal; Suecia con cables en forma de triángulo.",
+   "type": "wood",
+   "color": "#c9a97a",
+   "top": "tri"
+  },
+  {
+   "id": "it",
+   "name": "Italia",
+   "countries": [
+    "it"
+   ],
+   "desc": "Hormigón redondo o hexagonal gris, con aisladores en 'uve' o sin travesaño.",
+   "type": "round",
+   "color": "#bfbfbf"
+  },
+  {
+   "id": "mx",
+   "name": "México",
+   "countries": [
+    "mx"
+   ],
+   "desc": "Madera o hormigón con transformadores grises y muchos cables; a menudo pintado por abajo.",
+   "type": "wood",
+   "color": "#9a7a5a",
+   "top": "cross",
+   "base": "#fff"
+  },
+  {
+   "id": "th",
+   "name": "Tailandia",
+   "countries": [
+    "th"
+   ],
+   "desc": "Hormigón cuadrado muy alto con huecos y travesaño; a menudo con cables desordenados.",
+   "type": "holes",
+   "color": "#cfcfcf",
+   "holes": "square",
+   "tall": true
+  },
+  {
+   "id": "ph",
+   "name": "Filipinas · Indonesia",
+   "countries": [
+    "ph",
+    "id"
+   ],
+   "desc": "Hormigón redondo o cuadrado con agujeros; en Indonesia muchos son cortos con cables bajos.",
+   "type": "holes",
+   "color": "#c0c0c0",
+   "holes": "round"
+  },
+  {
+   "id": "za",
+   "name": "Sudáfrica",
+   "countries": [
+    "za"
+   ],
+   "desc": "Madera con travesaño y aisladores; muchos postes dobles en forma de H.",
+   "type": "wood",
+   "color": "#7a5a40",
+   "top": "cross",
+   "double": true
+  },
+  {
+   "id": "ke",
+   "name": "Kenia · Uganda",
+   "countries": [
+    "ke",
+    "ug"
+   ],
+   "desc": "Madera tratada, oscura, a menudo torcida y con pocos cables.",
+   "type": "wood",
+   "color": "#5a4030",
+   "top": "none"
+  },
+  {
+   "id": "tr",
+   "name": "Turquía",
+   "countries": [
+    "tr"
+   ],
+   "desc": "Hormigón gris con placas de aviso negras y amarillas; también muchos postes de alumbrado.",
+   "type": "concrete",
+   "color": "#bdbdbd",
+   "plate": "#ffdf64"
+  },
+  {
+   "id": "cl",
+   "name": "Chile",
+   "countries": [
+    "cl"
+   ],
+   "desc": "Hormigón con marcas o franjas a media altura; muchos con base negra.",
+   "type": "concrete",
+   "color": "#c4c4c4",
+   "base": "#222"
+  },
+  {
+   "id": "bd",
+   "name": "Bangladés · India",
+   "countries": [
+    "bd",
+    "in"
+   ],
+   "desc": "Hormigón con placas de publicidad y cables en madeja; en India muchos con franjas blancas y negras.",
+   "type": "concrete",
+   "color": "#bdbdbd",
+   "stripes": true
+  }
  ],
  "roadlines": [
-  {"id":"w-w","name":"Centro blanco · bordes blancos","center":{"color":"#fff","dash":true},"edge":{"color":"#fff","dash":false},"countries":["es","pt","fr","de","it","nl","be","lu","at","ch","li","dk","se","is","pl","cz","sk","hu","si","hr","rs","ba","me","mk","al","xk","bg","ro","ua","ru","ee","lv","lt","gr","tr","mt","gb","ie","jp","au","nz","tw","sg","hk","mo","kz","kg","ge","mn","in","lk","bd","np","bt","id","ph","vn","kh","la","my","ae","qa","om","jo","lb","sn","ng","gh","ke","ug","rw","tn","mg","st","gl","fo","bm","gu","as","mp","cx","cw","vi","pr","do","pa","gi","je","im","ad","mc","sm","cy","bo","ec","fi","no","th"],"desc":"La combinación más común. No descarta casi nada por sí sola: Europa, Asia, África y Oceanía casi enteras."},
-  {"id":"y-w","name":"Centro amarillo · bordes blancos","center":{"color":"#ffd400","dash":true},"edge":{"color":"#fff","dash":false},"countries":["us","ca","mx","gt","cr","pa","do","pr","co","pe","cl","ar","br","uy","py","bo","ec","kr","th","ph","my","id","kh","vn","no","fi"],"desc":"América casi entera, Corea del Sur, Tailandia, Filipinas. Noruega y Finlandia pintaban el centro amarillo (están pasando al blanco)."},
-  {"id":"yy-w","name":"Doble amarilla central","center":{"color":"#ffd400","dash":false,"double":true},"edge":{"color":"#fff","dash":false},"countries":["us","ca","mx","cl","ar","br","co","pe","kr"],"desc":"Dos líneas amarillas continuas en el centro: típico de Estados Unidos, Canadá, México, Chile, Argentina, Brasil y Corea."},
-  {"id":"w-y","name":"Centro blanco · bordes amarillos","center":{"color":"#fff","dash":true},"edge":{"color":"#ffd400","dash":false},"countries":["za","sz","ls","bw","na","il","cy","ie"],"desc":"Bordes amarillos: sur de África (Sudáfrica, Esuatini, Lesoto, Botsuana, Namibia), Israel y Chipre. Irlanda: amarillos discontinuos."},
-  {"id":"y-y","name":"Todo amarillo","center":{"color":"#ffd400","dash":true},"edge":{"color":"#ffd400","dash":false},"countries":["sz","na","ke"],"desc":"Centro y bordes amarillos: parte de Namibia y Esuatini. Kenia mezcla centro amarillo y bordes blancos."},
-  {"id":"long","name":"Rayas exteriores largas","center":{"color":"#fff","dash":true},"edge":{"color":"#fff","dash":true,"long":true},"countries":["no","se"],"desc":"Noruega es el único país nórdico con rayas exteriores largas; en Suecia son cortas."},
-  {"id":"none","name":"Sin líneas","center":null,"edge":null,"countries":["mn","ru","ua","ro","bg","al","mk","ke","ug","rw","gh","sn","ng","bo","pe","kg","kz","in","bd","np","bt","la","kh","id","ph","mg","st","ls","sz"],"desc":"Carretera sin pintar o de tierra: Mongolia, Europa del Este rural, África, Asia rural. No descarta nada por sí solo; mira el suelo y el coche."},
-  {"id":"nz-y","name":"Amarilla discontinua junto a la blanca","center":{"color":"#fff","dash":true,"side":"#ffd400"},"edge":{"color":"#fff","dash":false},"countries":["nz"],"desc":"Nueva Zelanda: línea amarilla discontinua al lado de la blanca central (prohibido adelantar)."}
+  {
+   "id": "w-w",
+   "name": "Centro blanco · bordes blancos",
+   "center": {
+    "color": "#fff",
+    "dash": true
+   },
+   "edge": {
+    "color": "#fff",
+    "dash": false
+   },
+   "countries": [
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "nl",
+    "be",
+    "lu",
+    "at",
+    "ch",
+    "li",
+    "dk",
+    "se",
+    "is",
+    "pl",
+    "cz",
+    "sk",
+    "hu",
+    "si",
+    "hr",
+    "rs",
+    "ba",
+    "me",
+    "mk",
+    "al",
+    "xk",
+    "bg",
+    "ro",
+    "ua",
+    "ru",
+    "ee",
+    "lv",
+    "lt",
+    "gr",
+    "tr",
+    "mt",
+    "gb",
+    "ie",
+    "jp",
+    "au",
+    "nz",
+    "tw",
+    "sg",
+    "hk",
+    "mo",
+    "kz",
+    "kg",
+    "ge",
+    "mn",
+    "in",
+    "lk",
+    "bd",
+    "np",
+    "bt",
+    "id",
+    "ph",
+    "vn",
+    "kh",
+    "la",
+    "my",
+    "ae",
+    "qa",
+    "om",
+    "jo",
+    "lb",
+    "sn",
+    "ng",
+    "gh",
+    "ke",
+    "ug",
+    "rw",
+    "tn",
+    "mg",
+    "st",
+    "gl",
+    "fo",
+    "bm",
+    "gu",
+    "as",
+    "mp",
+    "cx",
+    "cw",
+    "vi",
+    "pr",
+    "do",
+    "pa",
+    "gi",
+    "je",
+    "im",
+    "ad",
+    "mc",
+    "sm",
+    "cy",
+    "bo",
+    "ec",
+    "fi",
+    "no",
+    "th"
+   ],
+   "desc": "La combinación más común. No descarta casi nada por sí sola: Europa, Asia, África y Oceanía casi enteras."
+  },
+  {
+   "id": "y-w",
+   "name": "Centro amarillo · bordes blancos",
+   "center": {
+    "color": "#ffd400",
+    "dash": true
+   },
+   "edge": {
+    "color": "#fff",
+    "dash": false
+   },
+   "countries": [
+    "us",
+    "ca",
+    "mx",
+    "gt",
+    "cr",
+    "pa",
+    "do",
+    "pr",
+    "co",
+    "pe",
+    "cl",
+    "ar",
+    "br",
+    "uy",
+    "py",
+    "bo",
+    "ec",
+    "kr",
+    "th",
+    "ph",
+    "my",
+    "id",
+    "kh",
+    "vn",
+    "no",
+    "fi"
+   ],
+   "desc": "América casi entera, Corea del Sur, Tailandia, Filipinas. Noruega y Finlandia pintaban el centro amarillo (están pasando al blanco)."
+  },
+  {
+   "id": "yy-w",
+   "name": "Doble amarilla central",
+   "center": {
+    "color": "#ffd400",
+    "dash": false,
+    "double": true
+   },
+   "edge": {
+    "color": "#fff",
+    "dash": false
+   },
+   "countries": [
+    "us",
+    "ca",
+    "mx",
+    "cl",
+    "ar",
+    "br",
+    "co",
+    "pe",
+    "kr"
+   ],
+   "desc": "Dos líneas amarillas continuas en el centro: típico de Estados Unidos, Canadá, México, Chile, Argentina, Brasil y Corea."
+  },
+  {
+   "id": "w-y",
+   "name": "Centro blanco · bordes amarillos",
+   "center": {
+    "color": "#fff",
+    "dash": true
+   },
+   "edge": {
+    "color": "#ffd400",
+    "dash": false
+   },
+   "countries": [
+    "za",
+    "sz",
+    "ls",
+    "bw",
+    "na",
+    "il",
+    "cy",
+    "ie"
+   ],
+   "desc": "Bordes amarillos: sur de África (Sudáfrica, Esuatini, Lesoto, Botsuana, Namibia), Israel y Chipre. Irlanda: amarillos discontinuos."
+  },
+  {
+   "id": "y-y",
+   "name": "Todo amarillo",
+   "center": {
+    "color": "#ffd400",
+    "dash": true
+   },
+   "edge": {
+    "color": "#ffd400",
+    "dash": false
+   },
+   "countries": [
+    "sz",
+    "na",
+    "ke"
+   ],
+   "desc": "Centro y bordes amarillos: parte de Namibia y Esuatini. Kenia mezcla centro amarillo y bordes blancos."
+  },
+  {
+   "id": "long",
+   "name": "Rayas exteriores largas",
+   "center": {
+    "color": "#fff",
+    "dash": true
+   },
+   "edge": {
+    "color": "#fff",
+    "dash": true,
+    "long": true
+   },
+   "countries": [
+    "no",
+    "se"
+   ],
+   "desc": "Noruega es el único país nórdico con rayas exteriores largas; en Suecia son cortas."
+  },
+  {
+   "id": "none",
+   "name": "Sin líneas",
+   "center": null,
+   "edge": null,
+   "countries": [
+    "mn",
+    "ru",
+    "ua",
+    "ro",
+    "bg",
+    "al",
+    "mk",
+    "ke",
+    "ug",
+    "rw",
+    "gh",
+    "sn",
+    "ng",
+    "bo",
+    "pe",
+    "kg",
+    "kz",
+    "in",
+    "bd",
+    "np",
+    "bt",
+    "la",
+    "kh",
+    "id",
+    "ph",
+    "mg",
+    "st",
+    "ls",
+    "sz"
+   ],
+   "desc": "Carretera sin pintar o de tierra: Mongolia, Europa del Este rural, África, Asia rural. No descarta nada por sí solo; mira el suelo y el coche."
+  },
+  {
+   "id": "nz-y",
+   "name": "Amarilla discontinua junto a la blanca",
+   "center": {
+    "color": "#fff",
+    "dash": true,
+    "side": "#ffd400"
+   },
+   "edge": {
+    "color": "#fff",
+    "dash": false
+   },
+   "countries": [
+    "nz"
+   ],
+   "desc": "Nueva Zelanda: línea amarilla discontinua al lado de la blanca central (prohibido adelantar)."
+  }
  ],
  "plates": [
-  {"id":"eu","name":"Unión Europea","countries":["es","pt","fr","de","it","nl","be","lu","at","dk","se","fi","pl","cz","sk","hu","si","hr","ro","bg","ee","lv","lt","gr","ie","mt","cy"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"1234 BCD","desc":"Blanca con franja azul UE a la izquierda (estrellas + letra del país). Fíjate en el formato: España 1234 BCD; Francia AB-123-CD con franja azul a ambos lados; Italia dos franjas azules."},
-  {"id":"fr","name":"Francia","countries":["fr"],"bg":"#fff","fg":"#111","left":"#1b3fa0","right":"#1b3fa0","text":"AB-123-CD","desc":"Franja azul a izquierda y derecha (la derecha con el número de departamento)."},
-  {"id":"it","name":"Italia","countries":["it"],"bg":"#fff","fg":"#111","left":"#1b3fa0","right":"#1b3fa0","text":"AB 123 CD","desc":"Dos franjas azules; la delantera es más corta y cuadrada."},
-  {"id":"pt","name":"Portugal","countries":["pt"],"bg":"#fff","fg":"#111","left":"#1b3fa0","right":"#ffd400","text":"AA-00-AA","desc":"Franja amarilla a la derecha con el año (coches antiguos)."},
-  {"id":"nl","name":"Países Bajos","countries":["nl"],"bg":"#ffd400","fg":"#111","left":"#1b3fa0","text":"AB-12-CD","desc":"Amarilla con franja azul UE: única en Europa continental (Luxemburgo también amarilla sin franja)."},
-  {"id":"lu","name":"Luxemburgo","countries":["lu"],"bg":"#ffd400","fg":"#111","left":"#1b3fa0","text":"AB 1234","desc":"Amarilla con franja azul; formato corto."},
-  {"id":"gb","name":"Reino Unido","countries":["gb","gi","je","im"],"bg":"#ffd400","fg":"#111","text":"AB12 CDE","desc":"Delantera blanca y trasera amarilla; desde 2021 sin franja UE. Gibraltar, Jersey e Isla de Man parecidas."},
-  {"id":"ch","name":"Suiza · Liechtenstein","countries":["ch","li"],"bg":"#fff","fg":"#111","text":"ZH 123456","desc":"Blanca sin franja, con escudo del cantón; Liechtenstein negra con texto blanco."},
-  {"id":"no","name":"Noruega","countries":["no"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"AB 12345","desc":"Blanca con franja azul (no UE pero mismo estilo); en Noruega se ven muchas verdes (comerciales)."},
-  {"id":"is","name":"Islandia","countries":["is"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"AB C12","desc":"Blanca con franja azul y bandera islandesa."},
-  {"id":"al","name":"Albania","countries":["al"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"AA 123 BB","desc":"Blanca con franja azul y 'AL'; tres bloques."},
-  {"id":"yu","name":"Balcanes","countries":["rs","ba","me","mk","xk"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"BG 123-AB","desc":"Serbia, Bosnia, Montenegro, Macedonia del Norte, Kosovo: blancas con franja azul (sin estrellas) y código de ciudad (Serbia, Montenegro, Macedonia) o sin él (Bosnia, Kosovo con 'RKS')."},
-  {"id":"ua","name":"Ucrania","countries":["ua"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"AA 1234 BB","desc":"Blanca con franja azul-amarilla (bandera) a la izquierda."},
-  {"id":"ru","name":"Rusia","countries":["ru"],"bg":"#fff","fg":"#111","right":"#fff","text":"A 123 BC 77","desc":"Blanca con la región en un recuadro a la derecha y banderita rusa; letras solo las que existen en cirílico y latino."},
-  {"id":"by","name":"Bielorrusia · Kazajistán","countries":["kz"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"123 ABC 01","desc":"Kazajistán: blanca con franja azul y código de región al final."},
-  {"id":"ge","name":"Georgia","countries":["ge"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"AA-123-AA","desc":"Blanca con franja azul 'GE' y bandera; formato letras-números-letras."},
-  {"id":"tr","name":"Turquía","countries":["tr"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"34 ABC 123","desc":"Blanca con franja azul 'TR'; empieza por el código de provincia (34 = Estambul)."},
-  {"id":"us","name":"Estados Unidos","countries":["us"],"bg":"#eef4ff","fg":"#1b3fa0","text":"ABC 1234","desc":"Una por estado, con dibujos y colores; muchos estados solo matrícula trasera. Fondo claro con texto azul o verde es lo más común."},
-  {"id":"ca","name":"Canadá","countries":["ca"],"bg":"#fff","fg":"#1b3fa0","text":"ABCD 123","desc":"Blancas con texto azul (Ontario, Quebec) o rojo; Quebec en francés."},
-  {"id":"mx","name":"México","countries":["mx"],"bg":"#fff","fg":"#111","text":"ABC-12-34","desc":"Una por estado, blancas con dibujos de colores; formato letras-número-número."},
-  {"id":"br","name":"Brasil","countries":["br"],"bg":"#fff","fg":"#111","top":"#1b3fa0","text":"ABC 1D23","desc":"Mercosur: blanca con franja azul arriba ('BRASIL'); las antiguas grises. Comerciales rojas."},
-  {"id":"ar","name":"Argentina","countries":["ar"],"bg":"#fff","fg":"#111","top":"#1b3fa0","text":"AB 123 CD","desc":"Mercosur: franja azul arriba. Antiguas: negras con letras blancas (muy reconocibles)."},
-  {"id":"ar-old","name":"Argentina (antigua)","countries":["ar"],"bg":"#111","fg":"#fff","text":"ABC 123","desc":"Negra con texto blanco: solo Argentina."},
-  {"id":"uy","name":"Uruguay","countries":["uy"],"bg":"#fff","fg":"#111","top":"#1b3fa0","text":"ABC 1234","desc":"Mercosur: franja azul arriba con 'URUGUAY'; antiguas blancas con texto negro y escudo."},
-  {"id":"py","name":"Paraguay","countries":["py"],"bg":"#fff","fg":"#111","top":"#1b3fa0","text":"AAAA 123","desc":"Mercosur: franja azul arriba; formato cuatro letras y tres cifras."},
-  {"id":"cl","name":"Chile","countries":["cl"],"bg":"#fff","fg":"#111","text":"AB·CD·12","desc":"Blanca con texto negro, dos letras-dos letras-dos cifras; comerciales con fondo naranja no."},
-  {"id":"co","name":"Colombia","countries":["co"],"bg":"#ffd400","fg":"#111","text":"ABC 123","desc":"Amarilla con texto negro: única en Latinoamérica (privados)."},
-  {"id":"pe","name":"Perú","countries":["pe"],"bg":"#fff","fg":"#111","left":"#fff","text":"A1B-234","desc":"Blanca con texto negro y franja blanca con 'PERÚ' a la izquierda; a menudo con marco."},
-  {"id":"ec","name":"Ecuador","countries":["ec"],"bg":"#fff","fg":"#111","text":"ABC-1234","desc":"Blanca con texto negro; a veces con franja de bandera arriba. Comerciales naranjas."},
-  {"id":"bo","name":"Bolivia","countries":["bo"],"bg":"#fff","fg":"#111","text":"1234 ABC","desc":"Blanca con texto negro y 'BOLIVIA' pequeño; muchos coches con la trasera deformada."},
-  {"id":"gt","name":"Guatemala · Centroamérica","countries":["gt","cr","pa","do"],"bg":"#fff","fg":"#111","text":"P 123ABC","desc":"Guatemala: blanca con 'P' delante. Costa Rica: blanca con marco azul. Panamá: blanca. Rep. Dominicana: blanca con texto azul."},
-  {"id":"jp","name":"Japón","countries":["jp"],"bg":"#fff","fg":"#1b7a3a","text":"品川 330","desc":"Blanca con texto verde (privados) o amarilla (coches pequeños 'kei'); kanji de la prefectura arriba."},
-  {"id":"kr","name":"Corea del Sur","countries":["kr"],"bg":"#fff","fg":"#111","text":"12가 3456","desc":"Blanca con texto negro y hangul en medio; antiguas verdes."},
-  {"id":"tw","name":"Taiwán","countries":["tw"],"bg":"#fff","fg":"#111","text":"ABC-1234","desc":"Blanca con texto negro; formato letras-cifras. Motos muchas."},
-  {"id":"hk","name":"Hong Kong","countries":["hk"],"bg":"#ffd400","fg":"#111","text":"AB 1234","desc":"Delantera blanca y trasera amarilla (estilo británico); texto negro."},
-  {"id":"cn","name":"China","countries":["cn"],"bg":"#1b3fa0","fg":"#fff","text":"京A·12345","desc":"Azul con texto blanco (privados); verdes los eléctricos."},
-  {"id":"mn","name":"Mongolia","countries":["mn"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"1234 УБА","desc":"Blanca con franja azul y bandera, letras cirílicas."},
-  {"id":"th","name":"Tailandia","countries":["th"],"bg":"#fff","fg":"#111","text":"กข 1234","desc":"Blanca con texto negro en tailandés (privados); amarillas para taxis y comerciales."},
-  {"id":"my","name":"Malasia","countries":["my"],"bg":"#111","fg":"#fff","text":"ABC 1234","desc":"Negra con texto blanco: muy reconocible en el sudeste asiático."},
-  {"id":"sg","name":"Singapur","countries":["sg"],"bg":"#111","fg":"#fff","text":"SBA 1234 A","desc":"Negra con texto blanco (privados), delantera y trasera; empieza por S."},
-  {"id":"id","name":"Indonesia","countries":["id"],"bg":"#111","fg":"#fff","text":"B 1234 ABC","desc":"Negra con texto blanco y fecha debajo; amarillas los transportes públicos."},
-  {"id":"ph","name":"Filipinas","countries":["ph"],"bg":"#fff","fg":"#111","text":"ABC 1234","desc":"Blanca con texto negro; motos y triciclos por todas partes."},
-  {"id":"vn","name":"Vietnam","countries":["vn"],"bg":"#fff","fg":"#111","text":"30A-123.45","desc":"Blanca con texto negro, con punto en las cifras; motos con placas cuadradas."},
-  {"id":"kh","name":"Camboya","countries":["kh"],"bg":"#fff","fg":"#1b3fa0","text":"2A-1234","desc":"Blanca con texto azul y nombre de provincia en jemer arriba."},
-  {"id":"la","name":"Laos","countries":["la"],"bg":"#ffd400","fg":"#111","text":"ກຂ 1234","desc":"Amarilla con texto negro (privados)."},
-  {"id":"in","name":"India","countries":["in"],"bg":"#fff","fg":"#111","text":"MH 12 AB 1234","desc":"Blanca con texto negro (privados); amarilla para taxis. Empieza por el estado (MH, KA, TN…)."},
-  {"id":"lk","name":"Sri Lanka","countries":["lk"],"bg":"#fff","fg":"#111","text":"WP ABC-1234","desc":"Blanca con texto negro y provincia (WP, CP…); amarillas los tuk-tuks no, esas son blancas también."},
-  {"id":"bd","name":"Bangladés","countries":["bd"],"bg":"#1b7a3a","fg":"#fff","text":"ঢাকা মেট্রো","desc":"Verde con texto blanco en bengalí (privados), antiguas negras."},
-  {"id":"np","name":"Nepal","countries":["np"],"bg":"#e02020","fg":"#fff","text":"बा १ च १२३४","desc":"Roja con texto blanco en devanagari (privados). Bután también roja."},
-  {"id":"bt","name":"Bután","countries":["bt"],"bg":"#e02020","fg":"#fff","text":"BP-1-A1234","desc":"Roja con texto blanco (privados), letras latinas."},
-  {"id":"ae","name":"Emiratos · Catar · Omán","countries":["ae","qa","om"],"bg":"#fff","fg":"#111","text":"A 12345","desc":"Blancas con texto negro y cifras grandes. Catar: fondo azul los de alquiler. Omán: amarilla con franja."},
-  {"id":"jo","name":"Jordania","countries":["jo"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"12-34567","desc":"Blanca con cifras y franja azul o verde a la izquierda; texto árabe."},
-  {"id":"il","name":"Israel","countries":["il"],"bg":"#ffd400","fg":"#111","left":"#1b3fa0","text":"12-345-67","desc":"Amarilla con franja azul 'IL': única en Oriente Medio."},
-  {"id":"lb","name":"Líbano","countries":["lb"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"B 123456","desc":"Blanca con franja azul y cedro; cifras grandes."},
-  {"id":"za","name":"Sudáfrica","countries":["za"],"bg":"#fff","fg":"#111","text":"CA 123-456","desc":"Una por provincia: blanca con texto negro o azul y marco; 'GP', 'WC'… a la derecha."},
-  {"id":"ke","name":"Kenia","countries":["ke"],"bg":"#fff","fg":"#111","text":"KCA 123A","desc":"Blanca con texto negro, empieza por K; nuevas con franja de bandera."},
-  {"id":"ug","name":"Uganda","countries":["ug"],"bg":"#fff","fg":"#111","text":"UAA 123A","desc":"Blanca con texto negro (delantera) y amarilla (trasera); empieza por U."},
-  {"id":"gh","name":"Ghana","countries":["gh"],"bg":"#fff","fg":"#111","text":"GR 1234-20","desc":"Blanca (privados) o amarilla (comerciales) con región y año; bandera en el centro."},
-  {"id":"ng","name":"Nigeria","countries":["ng"],"bg":"#fff","fg":"#1b3fa0","text":"ABC-123-DE","desc":"Blanca con texto azul y mapa verde de fondo; estado arriba."},
-  {"id":"sn","name":"Senegal","countries":["sn"],"bg":"#fff","fg":"#111","left":"#1b3fa0","text":"AA-123-BB","desc":"Blanca con franja azul estilo francés; también azules antiguas."},
-  {"id":"bw","name":"Botsuana","countries":["bw"],"bg":"#fff","fg":"#111","text":"B 123 ABC","desc":"Blanca con texto negro, empieza por B."},
-  {"id":"na","name":"Namibia","countries":["na"],"bg":"#fff","fg":"#111","text":"N 12345 W","desc":"Blanca con texto negro, N al principio y letra de región al final."},
-  {"id":"rw","name":"Ruanda","countries":["rw"],"bg":"#fff","fg":"#111","text":"RAB 123 A","desc":"Blanca con texto negro, empieza por RA."},
-  {"id":"tn","name":"Túnez","countries":["tn"],"bg":"#111","fg":"#fff","text":"123 تونس 4567","desc":"Negra con texto blanco y 'تونس' (Túnez) en medio."},
-  {"id":"au","name":"Australia","countries":["au"],"bg":"#fff","fg":"#111","text":"ABC 123","desc":"Una por estado: Victoria blanca-azul, NSW amarilla, Queensland verde-blanca…"},
-  {"id":"nz","name":"Nueva Zelanda","countries":["nz"],"bg":"#fff","fg":"#111","text":"ABC123","desc":"Blanca con texto negro, seis caracteres sin espacio; también negras con texto blanco."}
+  {
+   "id": "eu",
+   "name": "Unión Europea (España)",
+   "countries": [
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "nl",
+    "be",
+    "lu",
+    "at",
+    "dk",
+    "se",
+    "fi",
+    "pl",
+    "cz",
+    "sk",
+    "hu",
+    "si",
+    "hr",
+    "ro",
+    "bg",
+    "ee",
+    "lv",
+    "lt",
+    "gr",
+    "ie",
+    "mt",
+    "cy"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "1234 BCD",
+   "desc": "Formato europeo alargado, blanca con franja azul UE a la izquierda (12 estrellas + letra del país). España: 4 cifras y 3 consonantes. Alemania: letras de ciudad y pegatinas redondas. Bélgica: texto rojo granate. Dinamarca: marco rojo.",
+   "left": "#1b3fa0",
+   "lab": "E",
+   "stars": true
+  },
+  {
+   "id": "fr",
+   "name": "Francia",
+   "countries": [
+    "fr"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AB-123-CD",
+   "desc": "Blanca con franja azul a los dos lados: izquierda UE con 'F', derecha con el logo de la región y el número de departamento.",
+   "left": "#1b3fa0",
+   "lab": "F",
+   "stars": true,
+   "right": "#1b3fa0",
+   "rlab": "75"
+  },
+  {
+   "id": "it",
+   "name": "Italia",
+   "countries": [
+    "it"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AB 123 CD",
+   "desc": "Dos franjas azules: izquierda UE con 'I', derecha con año y provincia. La matrícula delantera es más corta que la trasera.",
+   "left": "#1b3fa0",
+   "lab": "I",
+   "stars": true,
+   "right": "#1b3fa0",
+   "rlab": "RM"
+  },
+  {
+   "id": "pt",
+   "name": "Portugal (antigua)",
+   "countries": [
+    "pt"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AA-00-AA",
+   "desc": "Hasta 2020: franja azul UE a la izquierda y franja amarilla a la derecha con mes y año. Las nuevas son blancas solo con la franja azul (formato AA-00-AA, dos letras, dos cifras, dos letras).",
+   "left": "#1b3fa0",
+   "lab": "P",
+   "stars": true,
+   "right": "#ffd400",
+   "rlab": "20"
+  },
+  {
+   "id": "nl",
+   "name": "Países Bajos",
+   "countries": [
+    "nl"
+   ],
+   "fmt": "long",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "AB-12-CD",
+   "desc": "Amarilla con franja azul UE y 'NL': la única amarilla por delante y por detrás en Europa continental junto a Luxemburgo.",
+   "left": "#1b3fa0",
+   "lab": "NL",
+   "stars": true
+  },
+  {
+   "id": "lu",
+   "name": "Luxemburgo",
+   "countries": [
+    "lu"
+   ],
+   "fmt": "long",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "AB 1234",
+   "desc": "Amarilla con franja azul UE y 'L'; formato corto de dos letras y cuatro cifras.",
+   "left": "#1b3fa0",
+   "lab": "L",
+   "stars": true
+  },
+  {
+   "id": "gb",
+   "name": "Reino Unido",
+   "countries": [
+    "gb",
+    "gi",
+    "je",
+    "im"
+   ],
+   "fmt": "long",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "AB12 CDE",
+   "desc": "Delantera blanca y trasera amarilla, sin franja (desde 2021 sin estrellas UE; a veces franja verde en eléctricos). Gibraltar, Jersey e Isla de Man usan el mismo sistema blanco/amarillo.",
+   "half": "#fff"
+  },
+  {
+   "id": "ch",
+   "name": "Suiza · Liechtenstein",
+   "countries": [
+    "ch",
+    "li"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ZH 123456",
+   "desc": "Suiza: blanca, sin franja, escudo suizo a la izquierda y del cantón a la derecha; empieza por las letras del cantón (ZH, BE, VD…). Liechtenstein: negra con texto blanco y 'FL'."
+  },
+  {
+   "id": "no",
+   "name": "Noruega",
+   "countries": [
+    "no"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AB 12345",
+   "desc": "Blanca con franja azul con la bandera noruega y 'N' (no es UE pero copia el estilo). Dos letras y cinco cifras. Las verdes con texto negro son furgonetas comerciales.",
+   "left": "#1b3fa0",
+   "lab": "N",
+   "flag": [
+    "#ba0c2f",
+    "#fff",
+    "#00205b"
+   ]
+  },
+  {
+   "id": "is",
+   "name": "Islandia",
+   "countries": [
+    "is"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AB C12",
+   "desc": "Blanca con franja azul con la bandera islandesa e 'IS'. Formato poco habitual: letras, letra y cifras.",
+   "left": "#1b3fa0",
+   "lab": "IS",
+   "flag": [
+    "#02529c",
+    "#fff",
+    "#dc1e35"
+   ]
+  },
+  {
+   "id": "al",
+   "name": "Albania",
+   "countries": [
+    "al"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AA 123 BB",
+   "desc": "Blanca con franja azul y 'AL' (con el águila), tres bloques: letras, cifras, letras.",
+   "left": "#1b3fa0",
+   "lab": "AL"
+  },
+  {
+   "id": "yu",
+   "name": "Balcanes (Serbia y vecinos)",
+   "countries": [
+    "rs",
+    "ba",
+    "me",
+    "mk",
+    "xk"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "BG 123-AB",
+   "desc": "Blancas con franja azul sin estrellas y código del país: SRB (Serbia), BIH (Bosnia), MNE (Montenegro), NMK (Macedonia del Norte), RKS (Kosovo). Serbia, Montenegro y Macedonia empiezan por el código de ciudad (BG, PG, SK); Bosnia mezcla letras y cifras (A12-B-345); Kosovo 01-123-AB.",
+   "left": "#1b3fa0",
+   "lab": "SRB"
+  },
+  {
+   "id": "ua",
+   "name": "Ucrania",
+   "countries": [
+    "ua"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AA 1234 BB",
+   "desc": "Blanca con franja a la izquierda con los colores de la bandera (azul arriba, amarillo abajo), el tridente y 'UA'. Formato dos letras, cuatro cifras, dos letras; la primera pareja indica la región (AA = Kiev).",
+   "left": [
+    "#3b8de0",
+    "#ffd400"
+   ],
+   "lab": "UA"
+  },
+  {
+   "id": "ru",
+   "name": "Rusia",
+   "countries": [
+    "ru"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "A 123 BC",
+   "desc": "Blanca con texto negro y un recuadro a la derecha con el número de región, la bandera y 'RUS'. Solo usa letras que existen igual en cirílico y latino (A, B, C, E, H, K, M, O, P, T, X, Y).",
+   "right": "#fff",
+   "rlab": "77 RUS",
+   "rflag": [
+    "#fff",
+    "#0039a6",
+    "#d52b1e"
+   ]
+  },
+  {
+   "id": "kz",
+   "name": "Kazajistán",
+   "countries": [
+    "kz"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "123 ABC 01",
+   "desc": "Blanca con franja azul con la bandera y 'KZ'; tres cifras, tres letras y el código de región al final.",
+   "left": "#1b3fa0",
+   "lab": "KZ",
+   "flag": [
+    "#00afca",
+    "#00afca",
+    "#00afca"
+   ]
+  },
+  {
+   "id": "ge",
+   "name": "Georgia",
+   "countries": [
+    "ge"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AA-123-AA",
+   "desc": "Blanca con franja azul con la bandera (cruces rojas) y 'GE'; letras, cifras, letras.",
+   "left": "#1b3fa0",
+   "lab": "GE",
+   "flag": [
+    "#fff",
+    "#ff0000",
+    "#fff"
+   ]
+  },
+  {
+   "id": "tr",
+   "name": "Turquía",
+   "countries": [
+    "tr"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "34 ABC 123",
+   "desc": "Blanca con franja azul y 'TR' (sin estrellas); empieza por el código de provincia (34 = Estambul, 06 = Ankara).",
+   "left": "#1b3fa0",
+   "lab": "TR"
+  },
+  {
+   "id": "us",
+   "name": "Estados Unidos",
+   "countries": [
+    "us"
+   ],
+   "fmt": "short",
+   "bg": "#eef4ff",
+   "fg": "#1b3fa0",
+   "text": "ABC 1234",
+   "desc": "Formato americano corto (30×15 cm), una por estado con dibujos, colores y el nombre del estado arriba. Fondo claro con texto azul u oscuro es lo más común. En muchos estados solo hay matrícula trasera.",
+   "ttext": "CALIFORNIA",
+   "btext": "Golden State"
+  },
+  {
+   "id": "ca",
+   "name": "Canadá",
+   "countries": [
+    "ca"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#1b3fa0",
+   "text": "ABCD 123",
+   "desc": "Formato corto americano. Ontario: blanca con texto azul y corona; Quebec: blanca con texto azul y 'Je me souviens'; Columbia Británica: texto azul con banderas. Suele haber solo trasera en Quebec.",
+   "ttext": "ONTARIO",
+   "btext": "YOURS TO DISCOVER"
+  },
+  {
+   "id": "mx",
+   "name": "México",
+   "countries": [
+    "mx"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ABC-12-34",
+   "desc": "Formato corto americano, una por estado, blanca con dibujos de colores y el nombre del estado. Formato letras, cifras, cifras.",
+   "ttext": "JALISCO",
+   "btext": "MÉXICO"
+  },
+  {
+   "id": "br",
+   "name": "Brasil",
+   "countries": [
+    "br"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ABC 1D23",
+   "desc": "Mercosur (2018+): blanca con franja azul arriba con 'BRASIL' y la bandera; letra en 4ª posición. Las antiguas son grises con texto negro y el nombre de la ciudad arriba. Comerciales rojas.",
+   "top": "#1b3fa0",
+   "tlab": "BRASIL"
+  },
+  {
+   "id": "ar",
+   "name": "Argentina",
+   "countries": [
+    "ar"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AB 123 CD",
+   "desc": "Mercosur (2016+): blanca con franja azul arriba con 'ARGENTINA'; dos letras, tres cifras, dos letras.",
+   "top": "#1b3fa0",
+   "tlab": "ARGENTINA"
+  },
+  {
+   "id": "ar-old",
+   "name": "Argentina (antigua)",
+   "countries": [
+    "ar"
+   ],
+   "fmt": "mid",
+   "bg": "#111",
+   "fg": "#fff",
+   "text": "ABC 123",
+   "desc": "Negra con texto blanco, tres letras y tres cifras: solo Argentina (1995-2016), todavía muy común."
+  },
+  {
+   "id": "uy",
+   "name": "Uruguay",
+   "countries": [
+    "uy"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ABC 1234",
+   "desc": "Mercosur: franja azul arriba con 'URUGUAY' y bandera; tres letras y cuatro cifras. Antiguas: blancas con el escudo y texto negro.",
+   "top": "#1b3fa0",
+   "tlab": "URUGUAY"
+  },
+  {
+   "id": "py",
+   "name": "Paraguay",
+   "countries": [
+    "py"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AAAA 123",
+   "desc": "Mercosur (2019+): franja azul arriba con 'PARAGUAY'; cuatro letras y tres cifras. Antiguas: blancas con tres letras y tres cifras.",
+   "top": "#1b3fa0",
+   "tlab": "PARAGUAY"
+  },
+  {
+   "id": "cl",
+   "name": "Chile",
+   "countries": [
+    "cl"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "BC·DF·12",
+   "desc": "Blanca con texto negro y sin franjas: cuatro letras y dos cifras (2007+). Taxis con franja naranja arriba. Formato algo más corto que el europeo."
+  },
+  {
+   "id": "co",
+   "name": "Colombia",
+   "countries": [
+    "co"
+   ],
+   "fmt": "short",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "ABC 123",
+   "desc": "Amarilla con texto negro y el nombre de la ciudad abajo: la única amarilla de Latinoamérica (privados). Formato corto. Servicio público: blanca.",
+   "btext": "BOGOTÁ D.C."
+  },
+  {
+   "id": "pe",
+   "name": "Perú",
+   "countries": [
+    "pe"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "A1B-234",
+   "desc": "Blanca con texto negro, 'PERÚ' y la bandera en la parte superior; formato corto. Letra-cifra-letra, guion, tres cifras.",
+   "ttext": "PERÚ"
+  },
+  {
+   "id": "ec",
+   "name": "Ecuador",
+   "countries": [
+    "ec"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ABC-1234",
+   "desc": "Blanca con texto negro y franja fina con los colores de la bandera (amarillo, azul, rojo) arriba y 'ECUADOR'. Tres letras y cuatro cifras. Comerciales naranjas.",
+   "top": [
+    "#ffd400",
+    "#0033a0",
+    "#ce1126"
+   ],
+   "tlab": "ECUADOR"
+  },
+  {
+   "id": "bo",
+   "name": "Bolivia",
+   "countries": [
+    "bo"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "1234 ABC",
+   "desc": "Blanca con texto negro, formato corto, con 'BOLIVIA' y la bandera arriba; cuatro cifras y tres letras.",
+   "ttext": "BOLIVIA"
+  },
+  {
+   "id": "gt",
+   "name": "Centroamérica y Caribe",
+   "countries": [
+    "gt",
+    "cr",
+    "pa",
+    "do"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "P 123ABC",
+   "desc": "Formato corto americano. Guatemala: blanca con 'P' delante (particular). Costa Rica: blanca con texto negro y marco azul. Panamá: blanca con 'PANAMÁ' y dibujos. Rep. Dominicana: blanca con texto azul y 'G' o 'A' delante.",
+   "ttext": "GUATEMALA C.A."
+  },
+  {
+   "id": "jp",
+   "name": "Japón",
+   "countries": [
+    "jp"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#1b7a3a",
+   "text": "あ 12-34",
+   "desc": "Formato corto. Blanca con texto verde en privados; amarilla con texto negro en coches pequeños (kei). Arriba el nombre de la oficina en kanji y el código; abajo un hiragana y las cifras.",
+   "ttext": "品川 330"
+  },
+  {
+   "id": "kr",
+   "name": "Corea del Sur",
+   "countries": [
+    "kr"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "12가 3456",
+   "desc": "Blanca con texto negro, formato europeo alargado (2006+): cifras, una sílaba hangul, cuatro cifras. Antiguas: verdes con texto blanco y formato corto, aún frecuentes."
+  },
+  {
+   "id": "tw",
+   "name": "Taiwán",
+   "countries": [
+    "tw"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ABC-1234",
+   "desc": "Blanca con texto negro, formato medio: tres letras, guion, cuatro cifras. Muchísimas motos con placa pequeña."
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "countries": [
+    "hk"
+   ],
+   "fmt": "long",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "AB 1234",
+   "desc": "Estilo británico: delantera blanca y trasera amarilla, texto negro, dos letras y cuatro cifras.",
+   "half": "#fff"
+  },
+  {
+   "id": "cn",
+   "name": "China",
+   "countries": [
+    "cn"
+   ],
+   "fmt": "mid",
+   "bg": "#1b3fa0",
+   "fg": "#fff",
+   "text": "京A·12345",
+   "desc": "Azul con texto blanco (privados): carácter de la provincia, letra de la ciudad y cinco cifras. Verdes con texto negro los eléctricos. Formato medio."
+  },
+  {
+   "id": "mn",
+   "name": "Mongolia",
+   "countries": [
+    "mn"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "1234 УБА",
+   "desc": "Blanca con franja azul con la bandera y 'MNG'; cuatro cifras y tres letras cirílicas (УБ = Ulán Bator).",
+   "left": "#1b3fa0",
+   "lab": "MNG",
+   "flag": [
+    "#c4272f",
+    "#015197",
+    "#c4272f"
+   ]
+  },
+  {
+   "id": "th",
+   "name": "Tailandia",
+   "countries": [
+    "th"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "กข 1234",
+   "desc": "Formato corto, blanca con texto negro en tailandés y el nombre de la provincia abajo (privados). Amarillas con texto negro: taxis y comerciales. Verdes: alquiler.",
+   "btext": "กรุงเทพมหานคร"
+  },
+  {
+   "id": "my",
+   "name": "Malasia",
+   "countries": [
+    "my"
+   ],
+   "fmt": "long",
+   "bg": "#111",
+   "fg": "#fff",
+   "text": "ABC 1234",
+   "desc": "Negra con texto blanco, formato alargado: muy reconocible en el sudeste asiático. Letras según el estado (W = Kuala Lumpur, B = Selangor)."
+  },
+  {
+   "id": "sg",
+   "name": "Singapur",
+   "countries": [
+    "sg"
+   ],
+   "fmt": "long",
+   "bg": "#111",
+   "fg": "#fff",
+   "text": "SBA 1234 A",
+   "desc": "Negra con texto blanco delante y detrás (privados); empieza por S y acaba en una letra de control. También se ven blancas delante y amarillas detrás."
+  },
+  {
+   "id": "id",
+   "name": "Indonesia",
+   "countries": [
+    "id"
+   ],
+   "fmt": "mid",
+   "bg": "#111",
+   "fg": "#fff",
+   "text": "B 1234 ABC",
+   "desc": "Negra con texto blanco y la fecha de caducidad debajo (hasta 2022); las nuevas son blancas con texto negro. Letra de región delante (B = Yakarta). Amarillas: transporte público.",
+   "btext": "12·26"
+  },
+  {
+   "id": "ph",
+   "name": "Filipinas",
+   "countries": [
+    "ph"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ABC 1234",
+   "desc": "Blanca con texto negro, formato medio; tres letras y cuatro cifras. Las nuevas con texto verde oscuro. Motos y triciclos por todas partes."
+  },
+  {
+   "id": "vn",
+   "name": "Vietnam",
+   "countries": [
+    "vn"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "30A-123.45",
+   "desc": "Blanca con texto negro y punto en las cifras (30 = Hanói, 51 = Ho Chi Minh). Amarillas: comerciales (2020+). Motos con placa cuadrada de dos líneas."
+  },
+  {
+   "id": "kh",
+   "name": "Camboya",
+   "countries": [
+    "kh"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#1b3fa0",
+   "text": "2A-1234",
+   "desc": "Blanca con texto azul y el nombre de la provincia en jemer arriba (Phnom Penh = ភ្នំពេញ); formato medio con marco.",
+   "ttext": "ភ្នំពេញ"
+  },
+  {
+   "id": "la",
+   "name": "Laos",
+   "countries": [
+    "la"
+   ],
+   "fmt": "mid",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "ກຂ 1234",
+   "desc": "Amarilla con texto negro (privados), formato medio; letras laosianas y cifras, con la provincia debajo.",
+   "btext": "ວຽງຈັນ"
+  },
+  {
+   "id": "in",
+   "name": "India",
+   "countries": [
+    "in"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "MH 12 AB 1234",
+   "desc": "Blanca con texto negro (privados), formato alargado o de dos líneas; empieza por el código del estado (MH, KA, TN, DL…). Amarilla con texto negro: taxis y comerciales."
+  },
+  {
+   "id": "lk",
+   "name": "Sri Lanka",
+   "countries": [
+    "lk"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "WP ABC-1234",
+   "desc": "Blanca con texto negro, alargada; empieza por la provincia (WP, CP, SP…). Los tuk-tuks llevan la misma blanca. Amarilla: vehículos de alquiler."
+  },
+  {
+   "id": "bd",
+   "name": "Bangladés",
+   "countries": [
+    "bd"
+   ],
+   "fmt": "short",
+   "bg": "#1b7a3a",
+   "fg": "#fff",
+   "text": "ঢাকা মেট্রো-গ",
+   "desc": "Verde con texto blanco en bengalí (privados), dos líneas: arriba la ciudad (ঢাকা মেট্রো = Dhaka Metro), abajo las cifras. Antiguas: negras con texto blanco.",
+   "btext": "১১-১২৩৪"
+  },
+  {
+   "id": "np",
+   "name": "Nepal",
+   "countries": [
+    "np"
+   ],
+   "fmt": "short",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "बा १ च १२३४",
+   "desc": "Roja con texto blanco en devanagari (privados), a menudo pintada a mano y de dos líneas. Negra con texto blanco: comerciales. Verde: turismo."
+  },
+  {
+   "id": "bt",
+   "name": "Bután",
+   "countries": [
+    "bt"
+   ],
+   "fmt": "mid",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "BP-1-A1234",
+   "desc": "Roja con texto blanco (privados), letras latinas: BP = privado, BT = taxi (amarilla), BG = gobierno (roja también)."
+  },
+  {
+   "id": "ae",
+   "name": "Emiratos · Catar · Omán",
+   "countries": [
+    "ae",
+    "qa",
+    "om"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "A 12345",
+   "desc": "Blancas con texto negro y cifras grandes. Emiratos: nombre del emirato (DUBAI, ABU DHABI) en pequeño. Catar: franja granate arriba con 'QATAR'. Omán: franja amarilla a la izquierda con 'OMAN'.",
+   "ttext": "DUBAI"
+  },
+  {
+   "id": "jo",
+   "name": "Jordania",
+   "countries": [
+    "jo"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "12-34567",
+   "desc": "Blanca con una franja a la izquierda con la bandera y 'JO'; cifras separadas por guion, con el texto árabe encima.",
+   "left": "#1b3fa0",
+   "lab": "JO",
+   "flag": [
+    "#000",
+    "#fff",
+    "#007a3d"
+   ]
+  },
+  {
+   "id": "il",
+   "name": "Israel",
+   "countries": [
+    "il"
+   ],
+   "fmt": "long",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "12-345-67",
+   "desc": "Amarilla con franja azul con 'IL' y la bandera: la única amarilla de Oriente Medio. Siete u ocho cifras en grupos de dos y tres.",
+   "left": "#1b3fa0",
+   "lab": "IL",
+   "flag": [
+    "#fff",
+    "#0038b8",
+    "#fff"
+   ]
+  },
+  {
+   "id": "lb",
+   "name": "Líbano",
+   "countries": [
+    "lb"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "B 123456",
+   "desc": "Blanca con franja azul con el cedro y 'RL'; una letra y cifras grandes.",
+   "left": "#1b3fa0",
+   "lab": "RL"
+  },
+  {
+   "id": "za",
+   "name": "Sudáfrica",
+   "countries": [
+    "za"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "CA 123-456",
+   "desc": "Alargada, una por provincia: blanca con texto negro y el código de provincia al final (GP, WC, KZN…) o, en el Cabo Occidental, el código de ciudad delante (CA = Ciudad del Cabo). Marco de colores según provincia."
+  },
+  {
+   "id": "ke",
+   "name": "Kenia",
+   "countries": [
+    "ke"
+   ],
+   "fmt": "long",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "KCA 123A",
+   "desc": "Delantera blanca y trasera amarilla con texto negro, estilo británico; empieza por K: tres letras, tres cifras, letra. Las nuevas (2022+) llevan franja con la bandera.",
+   "half": "#fff"
+  },
+  {
+   "id": "ug",
+   "name": "Uganda",
+   "countries": [
+    "ug"
+   ],
+   "fmt": "long",
+   "bg": "#ffd400",
+   "fg": "#111",
+   "text": "UAA 123A",
+   "desc": "Delantera blanca y trasera amarilla con texto negro; empieza por U: tres letras, tres cifras, letra.",
+   "half": "#fff"
+  },
+  {
+   "id": "gh",
+   "name": "Ghana",
+   "countries": [
+    "gh"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "GR 1234-20",
+   "desc": "Blanca con texto negro (privados) o amarilla (comerciales) con región delante (GR = Greater Accra) y año al final; bandera pequeña en el centro."
+  },
+  {
+   "id": "ng",
+   "name": "Nigeria",
+   "countries": [
+    "ng"
+   ],
+   "fmt": "short",
+   "bg": "#fff",
+   "fg": "#1b3fa0",
+   "text": "ABC-123-DE",
+   "desc": "Formato corto americano: blanca con texto azul sobre un mapa verde claro de fondo y el nombre del estado arriba (LAGOS, ABUJA…).",
+   "ttext": "LAGOS",
+   "btext": "Centre of Excellence"
+  },
+  {
+   "id": "sn",
+   "name": "Senegal",
+   "countries": [
+    "sn"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "AA-123-BB",
+   "desc": "Blanca con franja azul a la izquierda estilo francés (bandera y 'SN'); dos letras, tres cifras, dos letras. Las antiguas azules con texto blanco aún se ven.",
+   "left": "#1b3fa0",
+   "lab": "SN",
+   "flag": [
+    "#00853f",
+    "#fdef42",
+    "#e31b23"
+   ]
+  },
+  {
+   "id": "bw",
+   "name": "Botsuana",
+   "countries": [
+    "bw"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "B 123 ABC",
+   "desc": "Blanca con texto negro, alargada; empieza siempre por B."
+  },
+  {
+   "id": "na",
+   "name": "Namibia",
+   "countries": [
+    "na"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "N 12345 W",
+   "desc": "Blanca con texto negro, alargada; N al principio y letra de región al final (W = Windhoek)."
+  },
+  {
+   "id": "rw",
+   "name": "Ruanda",
+   "countries": [
+    "rw"
+   ],
+   "fmt": "long",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "RAB 123 A",
+   "desc": "Blanca con texto negro y bandera pequeña; empieza por RA: tres letras, tres cifras, letra."
+  },
+  {
+   "id": "tn",
+   "name": "Túnez",
+   "countries": [
+    "tn"
+   ],
+   "fmt": "long",
+   "bg": "#111",
+   "fg": "#fff",
+   "text": "123 تونس 4567",
+   "desc": "Negra con texto blanco y la palabra 'تونس' (Túnez) en árabe en medio de las cifras."
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "countries": [
+    "au"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#1b3fa0",
+   "text": "ABC 123",
+   "desc": "Formato medio, una por estado: Nueva Gales del Sur amarilla con texto negro; Victoria blanca con texto azul; Queensland blanca con texto verde oscuro; Australia Occidental con texto azul y 'WA'.",
+   "btext": "VICTORIA · THE EDUCATION STATE"
+  },
+  {
+   "id": "nz",
+   "name": "Nueva Zelanda",
+   "countries": [
+    "nz"
+   ],
+   "fmt": "mid",
+   "bg": "#fff",
+   "fg": "#111",
+   "text": "ABC123",
+   "desc": "Blanca con texto negro, formato medio, seis caracteres sin espacio (3 letras + 3 cifras). También negras con texto blanco (personalizadas) y marcos de concesionario."
+  }
  ],
  "cars": [
-  {"id":"ke","name":"Kenia","countries":["ke"],"type":"pickup","color":"#eee","snorkel":true,"desc":"Camioneta blanca con snorkel (tubo negro) en Gen 4; en Gen 3, barras negras en el techo."},
-  {"id":"ug","name":"Uganda","countries":["ug"],"type":"pickup","color":"#eee","snorkel":true,"desc":"Camioneta con snorkel, igual que Kenia; mira la bandera y las matrículas 'U…'."},
-  {"id":"gh","name":"Ghana","countries":["gh"],"type":"car","color":"#222","rack":"tape","desc":"Coche negro con cinta negra en el techo y a veces un rectángulo rojo en la parte trasera."},
-  {"id":"ng","name":"Nigeria","countries":["ng"],"type":"car","color":"#eee","escort":true,"desc":"Coche seguido de un coche de escolta de policía (visible en muchos giros)."},
-  {"id":"sn","name":"Senegal","countries":["sn"],"type":"car","color":"#eee","rack":"bars","desc":"Coche blanco con barras negras en el techo."},
-  {"id":"mn","name":"Mongolia","countries":["mn"],"type":"car","color":"#222","snorkel":true,"desc":"Gen 4 con snorkel: solo Mongolia y Kenia. Mucha pista de tierra."},
-  {"id":"kg","name":"Kirguistán","countries":["kg"],"type":"car","color":"#333","rack":"rails","mirrors":true,"desc":"Coche con baca y retrovisores visibles en toda la cobertura."},
-  {"id":"ru","name":"Rusia","countries":["ru"],"type":"car","color":"#222","antenna":true,"desc":"Coche negro con antena larga: muy común en Rusia (también Kazajistán)."},
-  {"id":"jp","name":"Japón","countries":["jp"],"type":"car","color":"#222","low":true,"desc":"Cámara más baja: el coche parece más cerca y la carretera más ancha; coche negro y blanco."},
-  {"id":"bw","name":"Botsuana","countries":["bw"],"type":"pickup","color":"#eee","desc":"Camioneta blanca visible a veces; muchos caminos de arena."},
-  {"id":"br","name":"Brasil · Argentina","countries":["br","ar"],"type":"car","color":"#eee","rack":"none","desc":"Coche normalmente invisible; en Gen 3 antigua a veces coche blanco con barras."},
-  {"id":"in","name":"India","countries":["in"],"type":"car","color":"#eee","rack":"bars","desc":"Gen 4 reciente; a veces se ve el techo del coche blanco con barras negras."},
-  {"id":"gt","name":"Guatemala","countries":["gt"],"type":"pickup","color":"#333","desc":"Gen 3 con camioneta oscura visible en muchas rondas."},
-  {"id":"bm","name":"Bermudas","countries":["bm"],"type":"car","color":"#eee","rack":"none","desc":"Gen 3; coche normalmente invisible; carreteras estrechas y casas pastel."}
+  {
+   "id": "ke",
+   "name": "Kenia",
+   "countries": [
+    "ke"
+   ],
+   "type": "pickup",
+   "color": "#eee",
+   "snorkel": true,
+   "desc": "Camioneta blanca con snorkel (tubo negro) en Gen 4; en Gen 3, barras negras en el techo."
+  },
+  {
+   "id": "ug",
+   "name": "Uganda",
+   "countries": [
+    "ug"
+   ],
+   "type": "pickup",
+   "color": "#eee",
+   "snorkel": true,
+   "desc": "Camioneta con snorkel, igual que Kenia; mira la bandera y las matrículas 'U…'."
+  },
+  {
+   "id": "gh",
+   "name": "Ghana",
+   "countries": [
+    "gh"
+   ],
+   "type": "car",
+   "color": "#222",
+   "rack": "tape",
+   "desc": "Coche negro con cinta negra en el techo y a veces un rectángulo rojo en la parte trasera."
+  },
+  {
+   "id": "ng",
+   "name": "Nigeria",
+   "countries": [
+    "ng"
+   ],
+   "type": "car",
+   "color": "#eee",
+   "escort": true,
+   "desc": "Coche seguido de un coche de escolta de policía (visible en muchos giros)."
+  },
+  {
+   "id": "sn",
+   "name": "Senegal",
+   "countries": [
+    "sn"
+   ],
+   "type": "car",
+   "color": "#eee",
+   "rack": "bars",
+   "desc": "Coche blanco con barras negras en el techo."
+  },
+  {
+   "id": "mn",
+   "name": "Mongolia",
+   "countries": [
+    "mn"
+   ],
+   "type": "car",
+   "color": "#222",
+   "snorkel": true,
+   "desc": "Gen 4 con snorkel: solo Mongolia y Kenia. Mucha pista de tierra."
+  },
+  {
+   "id": "kg",
+   "name": "Kirguistán",
+   "countries": [
+    "kg"
+   ],
+   "type": "car",
+   "color": "#333",
+   "rack": "rails",
+   "mirrors": true,
+   "desc": "Coche con baca y retrovisores visibles en toda la cobertura."
+  },
+  {
+   "id": "ru",
+   "name": "Rusia",
+   "countries": [
+    "ru"
+   ],
+   "type": "car",
+   "color": "#222",
+   "antenna": true,
+   "desc": "Coche negro con antena larga: muy común en Rusia (también Kazajistán)."
+  },
+  {
+   "id": "jp",
+   "name": "Japón",
+   "countries": [
+    "jp"
+   ],
+   "type": "car",
+   "color": "#222",
+   "low": true,
+   "desc": "Cámara más baja: el coche parece más cerca y la carretera más ancha; coche negro y blanco."
+  },
+  {
+   "id": "bw",
+   "name": "Botsuana",
+   "countries": [
+    "bw"
+   ],
+   "type": "pickup",
+   "color": "#eee",
+   "desc": "Camioneta blanca visible a veces; muchos caminos de arena."
+  },
+  {
+   "id": "br",
+   "name": "Brasil · Argentina",
+   "countries": [
+    "br",
+    "ar"
+   ],
+   "type": "car",
+   "color": "#eee",
+   "rack": "none",
+   "desc": "Coche normalmente invisible; en Gen 3 antigua a veces coche blanco con barras."
+  },
+  {
+   "id": "in",
+   "name": "India",
+   "countries": [
+    "in"
+   ],
+   "type": "car",
+   "color": "#eee",
+   "rack": "bars",
+   "desc": "Gen 4 reciente; a veces se ve el techo del coche blanco con barras negras."
+  },
+  {
+   "id": "gt",
+   "name": "Guatemala",
+   "countries": [
+    "gt"
+   ],
+   "type": "pickup",
+   "color": "#333",
+   "desc": "Gen 3 con camioneta oscura visible en muchas rondas."
+  },
+  {
+   "id": "bm",
+   "name": "Bermudas",
+   "countries": [
+    "bm"
+   ],
+   "type": "car",
+   "color": "#eee",
+   "rack": "none",
+   "desc": "Gen 3; coche normalmente invisible; carreteras estrechas y casas pastel."
+  }
  ],
  "stops": [
-  {"id":"std","name":"STOP estándar","countries":["es","pt","fr","de","it","gb","us","ca","au","nz","za","jp","kr","ru"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"STOP","desc":"Octógono rojo con STOP en blanco: casi todo el mundo, incluidos países que no hablan inglés (España, Francia, Alemania, Japón)."},
-  {"id":"jp","name":"Japón","countries":["jp"],"shape":"tri","bg":"#e02020","fg":"#fff","text":"止まれ","desc":"Triángulo invertido rojo con 止まれ: solo Japón. Desde 2017 muchos añaden STOP."},
-  {"id":"il","name":"Israel","countries":["il"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"✋","desc":"Octógono rojo con una mano blanca: solo Israel."},
-  {"id":"th","name":"Tailandia","countries":["th"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"หยุด","desc":"Octógono rojo con texto tailandés."},
-  {"id":"my","name":"Malasia","countries":["my"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"BERHENTI","desc":"Octógono rojo con BERHENTI (malayo)."},
-  {"id":"id","name":"Indonesia","countries":["id"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"STOP","desc":"Octógono rojo con STOP; a veces 'BERHENTI'."},
-  {"id":"es-sa","name":"Latinoamérica (PARE / ALTO)","countries":["mx","gt","cr","pa","do","co","pe","cl","ar","uy","py","bo","ec","br"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"PARE","desc":"PARE en Sudamérica y Centroamérica; ALTO en México y Guatemala; PARE en Brasil (portugués)."},
-  {"id":"tr","name":"Turquía","countries":["tr"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"DUR","desc":"DUR: Turquía."},
-  {"id":"gr","name":"Grecia · Chipre","countries":["gr","cy"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"STOP","desc":"STOP en latino (Grecia no usa ΣΤΟΠ en las señales modernas)."},
-  {"id":"ar","name":"Oriente Medio","countries":["ae","qa","om","jo","lb","tn"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"قف","desc":"قف (qif) en árabe, a menudo con STOP debajo."},
-  {"id":"kh","name":"Camboya · Laos · Vietnam","countries":["kh","la","vn"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"STOP","desc":"STOP en latino, a veces con texto local encima."},
-  {"id":"ca-fr","name":"Quebec","countries":["ca"],"shape":"oct","bg":"#e02020","fg":"#fff","text":"ARRÊT","desc":"ARRÊT: Quebec (Canadá). En el resto de Canadá, STOP."}
+  {
+   "id": "std",
+   "name": "STOP estándar",
+   "countries": [
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "gb",
+    "us",
+    "ca",
+    "au",
+    "nz",
+    "za",
+    "jp",
+    "kr",
+    "ru"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "STOP",
+   "desc": "Octógono rojo con STOP en blanco: casi todo el mundo, incluidos países que no hablan inglés (España, Francia, Alemania, Japón)."
+  },
+  {
+   "id": "jp",
+   "name": "Japón",
+   "countries": [
+    "jp"
+   ],
+   "shape": "tri",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "止まれ",
+   "desc": "Triángulo invertido rojo con 止まれ: solo Japón. Desde 2017 muchos añaden STOP."
+  },
+  {
+   "id": "il",
+   "name": "Israel",
+   "countries": [
+    "il"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "✋",
+   "desc": "Octógono rojo con una mano blanca: solo Israel."
+  },
+  {
+   "id": "th",
+   "name": "Tailandia",
+   "countries": [
+    "th"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "หยุด",
+   "desc": "Octógono rojo con texto tailandés."
+  },
+  {
+   "id": "my",
+   "name": "Malasia",
+   "countries": [
+    "my"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "BERHENTI",
+   "desc": "Octógono rojo con BERHENTI (malayo)."
+  },
+  {
+   "id": "id",
+   "name": "Indonesia",
+   "countries": [
+    "id"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "STOP",
+   "desc": "Octógono rojo con STOP; a veces 'BERHENTI'."
+  },
+  {
+   "id": "es-sa",
+   "name": "Latinoamérica (PARE / ALTO)",
+   "countries": [
+    "mx",
+    "gt",
+    "cr",
+    "pa",
+    "do",
+    "co",
+    "pe",
+    "cl",
+    "ar",
+    "uy",
+    "py",
+    "bo",
+    "ec",
+    "br"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "PARE",
+   "desc": "PARE en Sudamérica y Centroamérica; ALTO en México y Guatemala; PARE en Brasil (portugués)."
+  },
+  {
+   "id": "tr",
+   "name": "Turquía",
+   "countries": [
+    "tr"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "DUR",
+   "desc": "DUR: Turquía."
+  },
+  {
+   "id": "gr",
+   "name": "Grecia · Chipre",
+   "countries": [
+    "gr",
+    "cy"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "STOP",
+   "desc": "STOP en latino (Grecia no usa ΣΤΟΠ en las señales modernas)."
+  },
+  {
+   "id": "ar",
+   "name": "Oriente Medio",
+   "countries": [
+    "ae",
+    "qa",
+    "om",
+    "jo",
+    "lb",
+    "tn"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "قف",
+   "desc": "قف (qif) en árabe, a menudo con STOP debajo."
+  },
+  {
+   "id": "kh",
+   "name": "Camboya · Laos · Vietnam",
+   "countries": [
+    "kh",
+    "la",
+    "vn"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "STOP",
+   "desc": "STOP en latino, a veces con texto local encima."
+  },
+  {
+   "id": "ca-fr",
+   "name": "Quebec",
+   "countries": [
+    "ca"
+   ],
+   "shape": "oct",
+   "bg": "#e02020",
+   "fg": "#fff",
+   "text": "ARRÊT",
+   "desc": "ARRÊT: Quebec (Canadá). En el resto de Canadá, STOP."
+  }
  ],
  "chevrons": [
-  {"id":"es","name":"España","countries":["es"],"bg":"#1b3fa0","fg":"#fff","desc":"Azul con flecha blanca."},
-  {"id":"fr","name":"Francia","countries":["fr","sn","ma"],"bg":"#1b3fa0","fg":"#fff","desc":"Azul con flecha blanca, igual que España; Senegal también."},
-  {"id":"de","name":"Alemania","countries":["de"],"bg":"#fff","fg":"#111","desc":"Blanco con flecha negra."},
-  {"id":"it","name":"Italia","countries":["it"],"bg":"#fff","fg":"#111","desc":"Blanco con flecha negra (como Alemania)."},
-  {"id":"pt","name":"Portugal","countries":["pt"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."},
-  {"id":"gb","name":"Reino Unido","countries":["gb","ie"],"bg":"#111","fg":"#fff","desc":"Negro con flecha blanca (Irlanda: negro-amarillo)."},
-  {"id":"ie","name":"Irlanda","countries":["ie"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."},
-  {"id":"nl","name":"Países Bajos · Bélgica","countries":["nl","be"],"bg":"#fff","fg":"#e02020","desc":"Blanco con flecha roja."},
-  {"id":"se","name":"Suecia · Noruega","countries":["se","no"],"bg":"#1b3fa0","fg":"#ffd400","desc":"Azul con flecha amarilla."},
-  {"id":"fi","name":"Finlandia","countries":["fi"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra, a menudo cartel ancho."},
-  {"id":"pl","name":"Polonia","countries":["pl","cz","sk","hu"],"bg":"#fff","fg":"#e02020","desc":"Polonia: rojo con flecha blanca; Chequia y Eslovaquia: blanco con flecha roja; Hungría: blanco-rojo."},
-  {"id":"ru","name":"Rusia","countries":["ru","ua","by","kz","kg"],"bg":"#e02020","fg":"#fff","desc":"Rojo con flecha blanca (toda la ex-URSS)."},
-  {"id":"jp","name":"Japón","countries":["jp"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flechas negras; tableros muy largos en curvas."},
-  {"id":"us","name":"Estados Unidos · Canadá","countries":["us","ca"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra (EE.UU. tablero cuadrado)."},
-  {"id":"au","name":"Australia · Nueva Zelanda","countries":["au","nz"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra; NZ a menudo con fondo amarillo fluorescente."},
-  {"id":"br","name":"Brasil","countries":["br"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."},
-  {"id":"mx","name":"México","countries":["mx"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."},
-  {"id":"za","name":"Sudáfrica","countries":["za"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."},
-  {"id":"tr","name":"Turquía","countries":["tr"],"bg":"#fff","fg":"#111","desc":"Blanco con flecha negra (con borde rojo)."},
-  {"id":"th","name":"Tailandia","countries":["th"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."},
-  {"id":"my","name":"Malasia · Indonesia","countries":["my","id"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."},
-  {"id":"kr","name":"Corea del Sur","countries":["kr"],"bg":"#ffd400","fg":"#111","desc":"Amarillo con flecha negra."}
+  {
+   "id": "es",
+   "name": "España",
+   "countries": [
+    "es"
+   ],
+   "bg": "#1b3fa0",
+   "fg": "#fff",
+   "desc": "Azul con flecha blanca."
+  },
+  {
+   "id": "fr",
+   "name": "Francia",
+   "countries": [
+    "fr",
+    "sn",
+    "ma"
+   ],
+   "bg": "#1b3fa0",
+   "fg": "#fff",
+   "desc": "Azul con flecha blanca, igual que España; Senegal también."
+  },
+  {
+   "id": "de",
+   "name": "Alemania",
+   "countries": [
+    "de"
+   ],
+   "bg": "#fff",
+   "fg": "#111",
+   "desc": "Blanco con flecha negra."
+  },
+  {
+   "id": "it",
+   "name": "Italia",
+   "countries": [
+    "it"
+   ],
+   "bg": "#fff",
+   "fg": "#111",
+   "desc": "Blanco con flecha negra (como Alemania)."
+  },
+  {
+   "id": "pt",
+   "name": "Portugal",
+   "countries": [
+    "pt"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  },
+  {
+   "id": "gb",
+   "name": "Reino Unido",
+   "countries": [
+    "gb",
+    "ie"
+   ],
+   "bg": "#111",
+   "fg": "#fff",
+   "desc": "Negro con flecha blanca (Irlanda: negro-amarillo)."
+  },
+  {
+   "id": "ie",
+   "name": "Irlanda",
+   "countries": [
+    "ie"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  },
+  {
+   "id": "nl",
+   "name": "Países Bajos · Bélgica",
+   "countries": [
+    "nl",
+    "be"
+   ],
+   "bg": "#fff",
+   "fg": "#e02020",
+   "desc": "Blanco con flecha roja."
+  },
+  {
+   "id": "se",
+   "name": "Suecia · Noruega",
+   "countries": [
+    "se",
+    "no"
+   ],
+   "bg": "#1b3fa0",
+   "fg": "#ffd400",
+   "desc": "Azul con flecha amarilla."
+  },
+  {
+   "id": "fi",
+   "name": "Finlandia",
+   "countries": [
+    "fi"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra, a menudo cartel ancho."
+  },
+  {
+   "id": "pl",
+   "name": "Polonia",
+   "countries": [
+    "pl",
+    "cz",
+    "sk",
+    "hu"
+   ],
+   "bg": "#fff",
+   "fg": "#e02020",
+   "desc": "Polonia: rojo con flecha blanca; Chequia y Eslovaquia: blanco con flecha roja; Hungría: blanco-rojo."
+  },
+  {
+   "id": "ru",
+   "name": "Rusia",
+   "countries": [
+    "ru",
+    "ua",
+    "by",
+    "kz",
+    "kg"
+   ],
+   "bg": "#e02020",
+   "fg": "#fff",
+   "desc": "Rojo con flecha blanca (toda la ex-URSS)."
+  },
+  {
+   "id": "jp",
+   "name": "Japón",
+   "countries": [
+    "jp"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flechas negras; tableros muy largos en curvas."
+  },
+  {
+   "id": "us",
+   "name": "Estados Unidos · Canadá",
+   "countries": [
+    "us",
+    "ca"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra (EE.UU. tablero cuadrado)."
+  },
+  {
+   "id": "au",
+   "name": "Australia · Nueva Zelanda",
+   "countries": [
+    "au",
+    "nz"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra; NZ a menudo con fondo amarillo fluorescente."
+  },
+  {
+   "id": "br",
+   "name": "Brasil",
+   "countries": [
+    "br"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  },
+  {
+   "id": "mx",
+   "name": "México",
+   "countries": [
+    "mx"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  },
+  {
+   "id": "za",
+   "name": "Sudáfrica",
+   "countries": [
+    "za"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  },
+  {
+   "id": "tr",
+   "name": "Turquía",
+   "countries": [
+    "tr"
+   ],
+   "bg": "#fff",
+   "fg": "#111",
+   "desc": "Blanco con flecha negra (con borde rojo)."
+  },
+  {
+   "id": "th",
+   "name": "Tailandia",
+   "countries": [
+    "th"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  },
+  {
+   "id": "my",
+   "name": "Malasia · Indonesia",
+   "countries": [
+    "my",
+    "id"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  },
+  {
+   "id": "kr",
+   "name": "Corea del Sur",
+   "countries": [
+    "kr"
+   ],
+   "bg": "#ffd400",
+   "fg": "#111",
+   "desc": "Amarillo con flecha negra."
+  }
  ]
 }
