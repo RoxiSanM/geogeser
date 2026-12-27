@@ -75,3 +75,6 @@ En el PDF cada país muestra hasta 8 fotos de "Cómo reconocerlo" y hasta 4 de "
 ## Créditos
 
 Lista de países, estructura (identificar → zonas → pistas concretas) y fotos tomadas de [Plonk It](https://www.plonkit.net), licencia CC BY-NC-SA 4.0 (uso no comercial, con atribución). Textos resumidos y traducidos al español para estudio personal. Cada página enlaza a su guía completa en plonkit.net.
+
+### Revisar un dibujo contra la foto real
+`python3 build/render_meta.py --kind bollards --id hu --out /tmp/hu.png` renderiza a PNG cualquier entrada de `data/metas.json` (kinds: bollards, poles, roadlines, plates, cars, stops, chevrons); con `--entry archivo.json` renderiza una propuesta sin tocar los datos. Los bolardos (49) y postes (53) se revisaron uno a uno frente a las fotos de Plonkit; los parámetros disponibles están documentados en los propios renderers de `web/src/app.js` (SVG.bollard, SVG.pole).
