@@ -13,68 +13,116 @@
   const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16), f = c => Math.max(0, Math.min(255, Math.round(c * k))); return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`; };
   SVG.bollard = b => {
     const W = 110, H = 150, bot = 126, cx = 48;
-    const spec = { rect: [24, 112], flat: [34, 112], thin: [13, 112], taper: [24, 112], bevel: [26, 112], low: [36, 56] }[b.shape] || [24, 112];
-    const w = spec[0], h = spec[1], y0 = bot - h, x0 = cx - w / 2, x1 = cx + w / 2;
-    const sw = b.shape === "flat" ? 7 : b.shape === "thin" ? 6 : Math.round(w * .45), sk = 4; // side-face width, skew up
-    const tTop = b.shape === "taper" ? 3 : 0;  // taper: narrower top
-    const bev = b.shape === "bevel" || b.shape === "taper" ? 9 : b.shape === "low" ? 0 : 5; // bevel height on front face
-    const body = b.body, side = shade(body, .72), topc = shade(body, 1.08 > 1 && body === "#f4f4f4" ? 1 : .9);
+    const preset = { rect: [24, 112, "bevel"], flat: [34, 112, "bevel"], thin: [13, 112, "flat"], taper: [24, 112, "bevel", 3], bevel: [26, 112, "slant"], low: [36, 56, "flat"] }[b.shape] || [24, 112, "bevel"];
+    const w = b.w || preset[0], h = b.h || preset[1], top = b.top || preset[2], taper = b.taper != null ? b.taper : (preset[3] || 0);
+    const y0 = bot - h, x0 = cx - w / 2, x1 = cx + w / 2;
+    const sw = b.side != null ? b.side : (w <= 14 ? 5 : w >= 30 ? 7 : Math.round(w * .45)), sk = 4;
+    const bev = { flat: 0, bevel: Math.min(6, w * .25), slant: Math.min(12, w * .5), round: 0, point: 0 }[top] || 0;
+    const body = b.body || "#f4f4f4", side = shade(body, .72);
     const uid = "b" + b.id;
-    // front face polygon: top edge slanted (bevel), taper narrows top
-    const fl = x0 + tTop, fr = x1 - tTop;
-    const front = `M${fl} ${y0 + bev} L${fr} ${y0} L${x1} ${bot} L${x0} ${bot} Z`;
-    const sidep = `M${fr} ${y0} L${fr + sw} ${y0 - sk} L${x1 + sw} ${bot - sk} L${x1} ${bot} Z`;
-    const topp = `M${fl} ${y0 + bev} L${fr} ${y0} L${fr + sw} ${y0 - sk} L${fl + sw} ${y0 + bev - sk} Z`;
-    let s = `<defs><linearGradient id="${uid}g" x1="0" x2="1"><stop offset="0" stop-color="${body}"/><stop offset=".7" stop-color="${body}"/><stop offset="1" stop-color="${shade(body, .88)}"/></linearGradient><clipPath id="${uid}f"><path d="${front}"/></clipPath><clipPath id="${uid}s"><path d="${sidep}"/></clipPath></defs>`;
+    const fl = x0 + taper, fr = x1 - taper;
+    let front, sidep, topp;
+    if (top === "round") {
+      front = `M${fl} ${y0 + w / 2} A${(fr - fl) / 2} ${(fr - fl) / 2} 0 0 1 ${fr} ${y0 + w / 2} L${x1} ${bot} L${x0} ${bot} Z`;
+      sidep = `M${fr} ${y0 + w / 2} L${fr + sw} ${y0 + w / 2 - sk} L${x1 + sw} ${bot - sk} L${x1} ${bot} Z`;
+      topp = `M${fl} ${y0 + w / 2} A${(fr - fl) / 2} ${(fr - fl) / 2} 0 0 1 ${fr} ${y0 + w / 2} L${fr + sw} ${y0 + w / 2 - sk} A${(fr - fl) / 2} ${(fr - fl) / 2} 0 0 0 ${fl + sw} ${y0 + w / 2 - sk} Z`;
+    } else if (top === "point") {
+      front = `M${fl} ${y0 + w * .6} L${cx} ${y0} L${fr} ${y0 + w * .6} L${x1} ${bot} L${x0} ${bot} Z`;
+      sidep = `M${fr} ${y0 + w * .6} L${fr + sw} ${y0 + w * .6 - sk} L${x1 + sw} ${bot - sk} L${x1} ${bot} Z`;
+      topp = `M${cx} ${y0} L${fr} ${y0 + w * .6} L${fr + sw} ${y0 + w * .6 - sk} Z`;
+    } else {
+      front = `M${fl} ${y0 + bev} L${fr} ${y0} L${x1} ${bot} L${x0} ${bot} Z`;
+      sidep = `M${fr} ${y0} L${fr + sw} ${y0 - sk} L${x1 + sw} ${bot - sk} L${x1} ${bot} Z`;
+      topp = `M${fl} ${y0 + bev} L${fr} ${y0} L${fr + sw} ${y0 - sk} L${fl + sw} ${y0 + bev - sk} Z`;
+    }
+    const grad = b.round ? `<linearGradient id="${uid}g" x1="0" x2="1"><stop offset="0" stop-color="${shade(body, .78)}"/><stop offset=".35" stop-color="${body}"/><stop offset=".7" stop-color="${body}"/><stop offset="1" stop-color="${shade(body, .62)}"/></linearGradient>` : `<linearGradient id="${uid}g" x1="0" x2="1"><stop offset="0" stop-color="${body}"/><stop offset=".7" stop-color="${body}"/><stop offset="1" stop-color="${shade(body, .88)}"/></linearGradient>`;
+    let s = `<defs>${grad}<clipPath id="${uid}f"><path d="${front}"/></clipPath><clipPath id="${uid}s"><path d="${sidep}"/></clipPath></defs>`;
     s += `<ellipse cx="${cx + 8}" cy="${bot + 4}" rx="${w / 2 + sw + 14}" ry="7" fill="rgba(0,0,0,.35)"/>`;
     s += `<ellipse cx="${cx + 4}" cy="${bot + 2}" rx="${w / 2 + sw + 22}" ry="9" fill="#4e8a3a" opacity=".55"/>` + [...Array(9)].map((_, i) => { const gx = cx - 26 + i * 7, gh = 4 + (i * 5) % 5; return `<path d="M${gx} ${bot + 6} q1 -${gh} 2.5 -${gh + 2}" stroke="#6fb24e" stroke-width="1.2" fill="none" opacity=".8"/>`; }).join("");
-    s += `<path d="${sidep}" fill="${side}"/><path d="${front}" fill="url(#${uid}g)"/><path d="${topp}" fill="${b.cap ? shade(b.cap.color, 1.6) : shade(body, .96)}"/>`;
-    const band = (y, hh, color) => `<rect x="${x0 - 1}" y="${y0 + y}" width="${w + 2}" height="${hh}" fill="${color}" clip-path="url(#${uid}f)"/><path d="M${fr} ${y0 + y} L${fr + sw} ${y0 + y - sk} L${fr + sw} ${y0 + y + hh - sk} L${fr} ${y0 + y + hh} Z" fill="${shade(color, .7)}" clip-path="url(#${uid}s)"/>`;
-    if (b.cap) s += band(-2, b.cap.h + bev + 2, b.cap.color);
-    (b.bands || []).forEach(bd => s += band(bd.y, bd.h, bd.color));
+    if (!b.round) s += `<path d="${sidep}" fill="${side}"/>`;
+    s += `<path d="${front}" fill="url(#${uid}g)"/>`;
+    if (!b.round) s += `<path d="${topp}" fill="${b.cap ? shade(b.cap.color, 1.6) : shade(body, .96)}"/>`;
+    const band = (y, hh, color, sl = 0) => {
+      const yy = y0 + y;
+      const fp = sl ? `M${x0 - 1} ${yy + sl} L${x1 + 1} ${yy} L${x1 + 1} ${yy + hh} L${x0 - 1} ${yy + hh + sl} Z` : `M${x0 - 1} ${yy} L${x1 + 1} ${yy} L${x1 + 1} ${yy + hh} L${x0 - 1} ${yy + hh} Z`;
+      let o = `<path d="${fp}" fill="${color}" clip-path="url(#${uid}f)"/>`;
+      if (!b.round) o += `<path d="M${fr} ${yy} L${fr + sw} ${yy - sk} L${fr + sw} ${yy + hh - sk} L${fr} ${yy + hh} Z" fill="${shade(color, .7)}" clip-path="url(#${uid}s)"/>`;
+      return o;
+    };
+    if (b.cap) s += band(-2, b.cap.h + bev + 2, b.cap.color, b.cap.slant || 0);
+    (b.bands || []).forEach(bd => s += band(bd.y, bd.h, bd.color, bd.slant || 0));
+    if (b.base) s += band(h - b.base.h, b.base.h + 1, b.base.color);
     (b.refl || []).forEach(r => {
-      const rw = r.w || Math.max(6, w - 10), ry = y0 + r.y + bev;
-      if (r.shape === "circle") s += `<circle cx="${cx}" cy="${ry + r.h / 2}" r="${r.h / 2}" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/><circle cx="${cx - r.h / 6}" cy="${ry + r.h / 3}" r="${r.h / 6}" fill="#fff" opacity=".6"/>`;
-      else s += `<rect x="${cx - rw / 2}" y="${ry}" width="${rw}" height="${r.h}" rx="1.2" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/><rect x="${cx - rw / 2 + 1.2}" y="${ry + 1.2}" width="${Math.max(1.5, rw * .25)}" height="${r.h - 2.4}" rx=".8" fill="#fff" opacity=".45"/>`;
+      const rw = r.w || (r.shape === "vrect" ? Math.max(5, w * .3) : Math.max(6, w - 10)), ry = y0 + r.y + bev, rx = cx + (r.dx || 0);
+      const hi = `<rect x="${rx - rw / 2 + 1.2}" y="${ry + 1.2}" width="${Math.max(1.5, rw * .25)}" height="${Math.max(1, r.h - 2.4)}" rx=".8" fill="#fff" opacity=".45"/>`;
+      if (r.shape === "circle") s += `<circle cx="${rx}" cy="${ry + r.h / 2}" r="${r.h / 2}" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/><circle cx="${rx - r.h / 6}" cy="${ry + r.h / 3}" r="${r.h / 6}" fill="#fff" opacity=".6"/>`;
+      else if (r.shape === "dots") s += [-1, 1].map(k => `<circle cx="${rx + k * (rw / 4 + 1)}" cy="${ry + r.h / 2}" r="${Math.min(r.h, rw / 2) / 2}" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/>`).join("");
+      else if (r.shape === "tri") s += `<path d="M${rx} ${ry} L${rx + rw / 2} ${ry + r.h} L${rx - rw / 2} ${ry + r.h} Z" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/>`;
+      else s += `<rect x="${rx - rw / 2}" y="${ry}" width="${rw}" height="${r.h}" rx="1.2" fill="${r.color}" stroke="rgba(0,0,0,.25)" stroke-width=".8"/>${hi}`;
     });
-    s += `<path d="${front}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width=".8"/><path d="${sidep}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width=".8"/>`;
+    s += `<path d="${front}" fill="none" stroke="${b.frame || "rgba(0,0,0,.35)"}" stroke-width="${b.frame ? 2 : .8}"/>`;
+    if (!b.round) s += `<path d="${sidep}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width=".8"/>`;
     return `<svg viewBox="0 0 ${W} ${H}" width="110" height="150">${s}</svg>`;
   };
+  window.SVG = SVG;
   SVG.pole = p => {
-    const W = 110, H = 170, cx = 55, top = 18, bot = 160;
-    let s = `<rect x="6" y="${bot}" width="98" height="6" rx="2" fill="#3b3470"/>`;
-    const w = p.type === "wood" ? 9 : p.type === "round" ? 12 : 13;
-    const holes = (x, kind) => {
-      let o = "";
-      for (let y = top + 24; y < bot - 20; y += 16) {
-        if (kind === "square") o += `<rect x="${x - 3}" y="${y}" width="6" height="7" fill="#2a2260"/>`;
-        else if (kind === "round") o += `<circle cx="${x}" cy="${y + 3}" r="3" fill="#2a2260"/>`;
-        else o += `<rect x="${x - 4}" y="${y}" width="8" height="9" fill="#2a2260"/>`;
+    const W = 120, H = 190, cx = 56, bot = 170;
+    const material = p.material || ({ wood: "wood", concrete: "concrete", round: "concrete", holes: "concrete", double: "concrete", aframe: "concrete", steel: "steel" }[p.type] || "concrete");
+    let shape = p.shape || ({ wood: "round", round: "round", holes: "taper", double: "hpair", aframe: "aframe", concrete: "taper", steel: "round" }[p.type] || "taper");
+    if (p.double && !p.shape) shape = "hpair";
+    const color = p.color || (material === "wood" ? "#8b5a2b" : "#bdbdbd");
+    const top = p.topY != null ? p.topY : 16;
+    const w = p.w || (material === "wood" ? 10 : shape === "round" ? 12 : 14), wt = p.wt != null ? p.wt : (shape === "taper" || material === "wood" ? Math.max(5, w - 4) : w);
+    const uid = "p" + p.id;
+    const dark = shade(color, .62), light = shade(color, 1.12 > 1 ? 1 : 1);
+    let s = `<defs><linearGradient id="${uid}g" x1="0" x2="1"><stop offset="0" stop-color="${shade(color, .82)}"/><stop offset=".3" stop-color="${color}"/><stop offset=".65" stop-color="${color}"/><stop offset="1" stop-color="${dark}"/></linearGradient></defs>`;
+    s += `<ellipse cx="${cx + 6}" cy="${bot + 3}" rx="26" ry="6" fill="rgba(0,0,0,.35)"/><ellipse cx="${cx + 2}" cy="${bot + 2}" rx="40" ry="8" fill="#4e8a3a" opacity=".55"/>`;
+    const trunk = (x, wb, wtop, y0 = top, y1 = bot) => `<path d="M${x - wb / 2} ${y1} L${x - wtop / 2} ${y0} L${x + wtop / 2} ${y0} L${x + wb / 2} ${y1} Z" fill="url(#${uid}g)" stroke="rgba(0,0,0,.3)" stroke-width=".8"/>`;
+    const sideFace = (x, wb, wtop, y0 = top, y1 = bot) => `<path d="M${x + wtop / 2} ${y0} L${x + wtop / 2 + 4} ${y0 - 2} L${x + wb / 2 + 4} ${y1 - 2} L${x + wb / 2} ${y1} Z" fill="${dark}"/>`;
+    const holesOn = (x, kind, from, step, wb) => {
+      let o = "", hw = kind === "slots" ? wb * .45 : kind === "ladder" ? wb * .5 : wb * .38, hh = kind === "square" ? hw : kind === "slots" ? hw * 2.2 : kind === "ladder" ? hw * .9 : hw;
+      for (let y = top + from; y < bot - (p.holesTo != null ? p.holesTo : 24); y += step) {
+        if (kind === "round") o += `<ellipse cx="${x}" cy="${y}" rx="${hw / 2}" ry="${hw / 2 * .9}" fill="#1a1442" opacity=".85"/>`;
+        else o += `<rect x="${x - hw / 2}" y="${y}" width="${hw}" height="${hh}" rx="${kind === "slots" ? 1.5 : .6}" fill="#1a1442" opacity=".85"/>`;
       }
       return o;
     };
-    if (p.type === "double") {
-      s += `<rect x="${cx - 16}" y="${top}" width="9" height="${bot - top}" fill="${p.color}"/><rect x="${cx + 7}" y="${top}" width="9" height="${bot - top}" fill="${p.color}"/>`;
-      for (let y = top + 20; y < bot; y += 28) s += `<rect x="${cx - 8}" y="${y}" width="16" height="4" fill="${p.color}"/>`;
-    } else if (p.type === "aframe") {
-      s += `<path d="M${cx - 2} ${top + 50} L${cx - 18} ${bot} h8 l12 -70 l12 70 h8 z" fill="${p.color}"/><rect x="${cx - 4}" y="${top}" width="8" height="70" fill="#8b5a2b"/>`;
+    const grain = (x, wb) => material === "wood" ? [-.28, 0, .3].map(k => `<path d="M${x + k * wb} ${bot - 2} Q${x + k * wb + 1} ${(top + bot) / 2} ${x + k * wb * .7} ${top + 4}" stroke="rgba(0,0,0,.18)" stroke-width=".8" fill="none"/>`).join("") : "";
+    if (shape === "hpair") {
+      s += trunk(cx - 13, w, wt) + trunk(cx + 13, w, wt) + grain(cx - 13, w) + grain(cx + 13, w);
+      for (let y = top + 24; y < bot - 10; y += 34) s += `<rect x="${cx - 9}" y="${y}" width="18" height="4" fill="${shade(color, .8)}"/>`;
+    } else if (shape === "aframe") {
+      s += `<path d="M${cx - 2} ${top + 60} L${cx - 18} ${bot} h7 l11 -72 l11 72 h7 z" fill="url(#${uid}g)" stroke="rgba(0,0,0,.3)" stroke-width=".8"/><rect x="${cx - 9}" y="${bot - 46}" width="18" height="4" fill="${shade(color, .8)}"/>`;
+      s += `<path d="M${cx - 5} ${top + 70} L${cx - 4} ${top} L${cx + 4} ${top} L${cx + 5} ${top + 70} Z" fill="#8b5a2b" stroke="rgba(0,0,0,.3)" stroke-width=".8"/>` + [top + 56, top + 66].map(y => `<rect x="${cx - 8}" y="${y}" width="16" height="2.5" fill="#333"/>`).join("");
     } else {
-      const shape = p.taper ? `<path d="M${cx - w / 2 + 2} ${top} h${w - 4} l3 ${bot - top} h-${w + 2} z" fill="${p.color}"/>` : `<rect x="${cx - w / 2}" y="${top}" width="${w}" height="${bot - top}" fill="${p.color}"/>`;
-      s += shape;
-      if (p.type === "round") s += `<rect x="${cx - w / 2}" y="${top}" width="4" height="${bot - top}" fill="rgba(255,255,255,.25)"/>`;
-      if (p.type === "holes") s += holes(cx, p.holes);
-      if (p.double) s += `<rect x="${cx + 20}" y="${top}" width="${w}" height="${bot - top}" fill="${p.color}"/><rect x="${cx}" y="${top + 30}" width="24" height="5" fill="${p.color}"/>`;
+      if (shape !== "round") s += sideFace(cx, w, wt);
+      s += trunk(cx, w, wt) + grain(cx, w);
+      if (p.holes && p.holes !== "none") s += holesOn(cx, p.holes, p.holesFrom || 36, p.holeStep || 15, w);
     }
-    if (p.base) s += `<rect x="${cx - w / 2 - 1}" y="${bot - 26}" width="${w + 2}" height="26" fill="${p.base}"/>`;
-    if (p.stripes) for (let y = bot - 40; y < bot; y += 10) s += `<rect x="${cx - w / 2 - 1}" y="${y}" width="${w + 2}" height="5" fill="#111"/>`;
-    if (p.plate) s += `<rect x="${cx - 7}" y="${top + 60}" width="14" height="10" rx="1" fill="${p.plate}"/>`;
-    const ins = (x, y) => `<rect x="${x - 2}" y="${y - 7}" width="4" height="7" rx="1" fill="#cfd8e6"/>`;
-    if (p.top === "cross") s += `<rect x="${cx - 32}" y="${top + 8}" width="64" height="4" fill="${p.type === "wood" ? "#6b4423" : "#9a9a9a"}"/>${ins(cx - 26, top + 8)}${ins(cx - 9, top + 8)}${ins(cx + 9, top + 8)}${ins(cx + 26, top + 8)}`;
-    else if (p.top === "french") s += `<path d="M${cx - 34} ${top + 14} Q${cx} ${top + 2} ${cx + 34} ${top + 14}" stroke="#9a9a9a" stroke-width="4" fill="none"/>` + [-28, -10, 10, 28].map(dx => `<path d="M${cx + dx} ${top + 8 - 6 + (Math.abs(dx) / 34) * 5} l5 5 l-5 5 l-5 -5 z" fill="#cfd8e6"/>`).join("");
-    else if (p.top === "frame5") s += `<rect x="${cx - 36}" y="${top + 6}" width="72" height="3" fill="#777"/><rect x="${cx - 36}" y="${top + 16}" width="72" height="3" fill="#777"/>` + [-30, -15, 0, 15, 30].map(dx => `<rect x="${cx + dx - 2}" y="${top + 1}" width="4" height="20" fill="#cfd8e6"/>`).join("");
+    const stripesN = p.stripes === true ? { n: 4, colors: ["#111", "#f4f4f4"], h: 9 } : p.stripes;
+    if (stripesN && stripesN.vert) { const bh = stripesN.h || 26, by = bot - (stripesN.y != null ? stripesN.y : 0) - bh; s += `<rect x="${cx - w / 2 - 1}" y="${by}" width="${w + 2}" height="${bh}" fill="${stripesN.colors[0]}"/>` + [...Array(stripesN.n)].map((_, i) => `<rect x="${cx - w / 2 + 0.5 + i * (w / stripesN.n)}" y="${by + 2}" width="${w / stripesN.n * .5}" height="${bh - 4}" fill="${stripesN.colors[1]}"/>`).join(""); }
+    else if (stripesN) for (let i = 0; i < stripesN.n; i++) s += `<rect x="${cx - w / 2 - 1}" y="${bot - stripesN.h * (i + 1)}" width="${w + 2}" height="${stripesN.h}" fill="${stripesN.colors[i % stripesN.colors.length]}"/>`;
+    if (p.base) s += `<rect x="${cx - w / 2 - 1}" y="${bot - (p.base.h || 26)}" width="${w + 2}" height="${p.base.h || 26}" fill="${p.base.color || p.base}"/>`;
+    if (p.plate) { const pl = typeof p.plate === "string" ? { color: p.plate } : p.plate; s += `<rect x="${cx - 7}" y="${top + (pl.y || 62)}" width="14" height="${pl.h || 10}" rx="1" fill="${pl.color}" stroke="rgba(0,0,0,.4)" stroke-width=".6"/>${pl.text ? `<text x="${cx}" y="${top + (pl.y || 62) + (pl.h || 10) * .75}" text-anchor="middle" font-size="5" font-family="Arial" font-weight="700" fill="${pl.fg || "#111"}">${esc(pl.text)}</text>` : ""}`; }
+    const insC = p.ins || "#cfd8e6";
+    const ins = (x, y, kind = "pin") => kind === "disc" ? `<ellipse cx="${x}" cy="${y - 3}" rx="3" ry="2" fill="${insC}"/><ellipse cx="${x}" cy="${y - 6}" rx="2.2" ry="1.6" fill="${insC}"/>` : `<rect x="${x - 2}" y="${y - 8}" width="4" height="8" rx="1.2" fill="${insC}" stroke="rgba(0,0,0,.3)" stroke-width=".5"/>`;
+    const armC = material === "wood" ? "#6b4423" : "#8a8a8a";
+    const n = p.insN || 4, span = p.armSpan || 34;
+    const spread = k => [...Array(k)].map((_, i) => -span + i * (2 * span) / (k - 1));
+    const armAt = (y, k) => `<rect x="${cx - span - 4}" y="${y}" width="${2 * span + 8}" height="4" fill="${armC}" stroke="rgba(0,0,0,.3)" stroke-width=".6"/>` + spread(k).map(dx => ins(cx + dx, y)).join("") + (p.brace ? `<path d="M${cx - span + 6} ${y + 4} L${cx - 3} ${y + 26} M${cx + span - 6} ${y + 4} L${cx + 3} ${y + 26}" stroke="${armC}" stroke-width="2"/>` : "");
+    if (p.top === "cross") s += armAt(top + 8, n);
+    else if (p.top === "cross2") s += armAt(top + 6, n) + armAt(top + 22, n);
+    else if (p.top === "french") s += `<path d="M${cx - span} ${top + 12} l0 -5 M${cx + span} ${top + 12} l0 -5" stroke="#8a8a8a" stroke-width="3"/><rect x="${cx - span}" y="${top + 11}" width="${2 * span}" height="3.5" fill="#8a8a8a" stroke="rgba(0,0,0,.3)" stroke-width=".6"/><path d="M${cx - span + 2} ${top + 14} L${cx} ${top + 34} L${cx + span - 2} ${top + 14}" stroke="#8a8a8a" stroke-width="2.5" fill="none"/>` + [-span + 3, 0, span - 3].map(dx => `<rect x="${cx + dx - 2}" y="${top + (dx ? 15 : 4)}" width="4" height="7" rx="1.2" fill="${insC}" stroke="rgba(0,0,0,.3)" stroke-width=".5"/>`).join("");
+    else if (p.top === "frame5") s += `<rect x="${cx - span - 2}" y="${top + 6}" width="${2 * span + 4}" height="3" fill="#777"/><rect x="${cx - span - 2}" y="${top + 16}" width="${2 * span + 4}" height="3" fill="#777"/>` + spread(5).map(dx => `<rect x="${cx + dx - 2}" y="${top + 1}" width="4" height="20" fill="${insC}" stroke="rgba(0,0,0,.3)" stroke-width=".5"/>`).join("");
     else if (p.top === "tri") s += `<path d="M${cx} ${top} l-22 14 h44 z" stroke="#9a9a9a" stroke-width="3" fill="none"/>${ins(cx, top + 2)}${ins(cx - 18, top + 16)}${ins(cx + 18, top + 16)}`;
-    if (p.top !== "none" && p.type !== "double") s += `<path d="M0 ${top + 2} Q${cx} ${top + 26} ${W} ${top + 2}" stroke="#555" stroke-width="1.5" fill="none"/>`;
-    return `<svg viewBox="0 0 ${W} ${H}" width="110" height="170">${s}</svg>`;
+    else if (p.top === "vertical") s += [...Array(p.insN || 3)].map((_, i) => i * 14).map(dy => `<rect x="${cx + wt / 2}" y="${top + 6 + dy}" width="8" height="3" fill="#8a8a8a"/>${ins(cx + wt / 2 + 8, top + 8 + dy)}`).join("");
+    else if (p.top === "bracket") s += `<rect x="${cx - 10}" y="${top + 6}" width="${20}" height="4" fill="${armC}"/>${ins(cx - 8, top + 6)}${ins(cx + 8, top + 6)}`;
+    if (p.steps) for (let y = top + 30, k = 0; y < bot - 20; y += 16, k++) s += `<path d="M${cx + (k % 2 ? 1 : -1) * wt / 2} ${y} l${k % 2 ? 7 : -7} 1.5 l0 2.5" stroke="#444" stroke-width="2" fill="none"/>`;
+    if (p.transformer) s += `<rect x="${cx + wt / 2 + 2}" y="${top + 34}" width="16" height="22" rx="2" fill="#6e6e6e" stroke="#333" stroke-width=".8"/><rect x="${cx + wt / 2 + 5}" y="${top + 30}" width="3" height="5" fill="#333"/><rect x="${cx + wt / 2 + 12}" y="${top + 30}" width="3" height="5" fill="#333"/>`;
+    if (p.lamp) s += `<path d="M${cx + wt / 2} ${top + 20} q14 -6 26 -4" stroke="#777" stroke-width="3" fill="none"/><ellipse cx="${cx + wt / 2 + 27}" cy="${top + 17}" rx="7" ry="3" fill="#aaa" stroke="#555" stroke-width=".8"/>`;
+    const wires = p.wires != null ? p.wires : (p.top && p.top !== "none" ? 2 : 1);
+    if (wires && shape !== "hpair") for (let i = 0; i < wires; i++) s += `<path d="M0 ${top + 2 + i * 5} Q${cx} ${top + 22 + i * 6} ${W} ${top + 2 + i * 5}" stroke="#555" stroke-width="1.2" fill="none"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" width="120" height="190">${s}</svg>`;
   };
   SVG.road = r => {
     const W = 220, H = 130;
